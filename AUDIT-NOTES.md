@@ -128,3 +128,8 @@ Retained the 19 exploratory historical-institution links: 14 profile-backed link
 Removed the unused legacy institutions.js/css renderer to prevent reuse of excluded fields. Added schema checks that reject profiles from other sheets or with unsupported fields, plus checks across all 38 rendered profiles and public JSON/assets. Build and full regression checks pass. The source workbook is unchanged. Prior provenance/review spreadsheets are dated outputs and must not be treated as current profile lineage; use Dashboard data references above and HYBRID-NOTES.md until they are regenerated.
 
 All approved historical corrections, the Article 24(2) quote fix and the approved limitations paragraph remain in this local revision. Publication is pending: connector writes returned 403 and the cloud-browser GitHub login requires user completion. The current machine is the Mac workspace, with canonical project hybrid-dashboard/. Do not publish the older cloud checkout without bringing over this source change. No live deployment has been confirmed.
+
+
+## Approved UNECE source-link replacements — 3 December 2026
+
+Following fellow review and explicit user approval, replaced only the source URLs for UNECE-GTR26-2026 (four clauses) and UNECE-ADS-REG-2026 (five clauses). GTR26 now links to UNECE’s GTR register; ADS links to UNECE’s ECE/TRANS/WP.29/2026/137 document page. These replace the shared third-party tracker URL. Binding classifications, status fields, quotations and applicability dates are unchanged. The GTR register is a register entry point, not a direct full-text PDF. Approval does not resolve the separate entry-into-force question.
