@@ -1,23 +1,31 @@
-# The Commitment Atlas — version 2.5
+# The Commitment Atlas
 
-A comparative research atlas for AI governance. Historical provisions, AI commitments and institutional mechanisms can be explored through a single data dashboard.
+Historical precedents for AI commitments, red-lines and enforceable standards.
 
-Live: https://nekocchi-0417.github.io/The-Commitment-Atlas/
+[Live dashboard](https://nekocchi-0417.github.io/The-Commitment-Atlas/) · [SPAR project](https://sparai.org/projects/f26/reciOUKjBN75LBbF2/) · [Report](https://docs.google.com/document/d/12k_QykMqg8Ruc9hrLZr95Tk0RQXizMHS4BE5QfT7ZWM/edit?usp=sharing)
 
-## Structure
+## Use the atlas
 
-- **Home:** project purpose, audience, sourced signature-to-entry-into-force treaty visual, data entry point and report link.
-- **Data dashboard:** Red lines and Institutions; search, filters, source details and filtered CSV exports.
-- **About:** three-month SPAR project, project-description link and five profile/photo placeholders.
-- **Methodology:** scope, definitions, research process, material limitations and four complementary repositories and dashboards.
+- **Home:** purpose and a six-sector mechanism matrix. Select a cell to inspect its evidence and limitations.
+- **Data dashboard:** search historical provisions, AI clauses and institutions; inspect sources and export filtered results.
+- **Methodology:** definitions, research process, limitations, correction form and complementary resources.
+- **About:** SPAR project and team; biographies and photos are placeholders.
 
-The home visual calculates elapsed time for the NPT, BWC and CWC from official treaty dates. CTBT is shown separately as pending. Entry into force does not establish effective enforcement. AI implications appear with the evidence, not in a separate lesson catalogue. Version-one record and institution bookmarks still resolve.
+The strongest current use is finding and inspecting a precedent while developing or reviewing a governance proposal. The site does not rank sectors, estimate enforcement effectiveness, or provide a validated mapping from each AI commitment to a historical model. See [PARKING-LOT.md](PARKING-LOT.md) for user flows and remaining gaps.
 
-## Data and provenance
+## Evidence and interpretation
 
-The historical dataset contains 32 provisions across six sectors. The institutional dataset contains 93 AI clauses, 162 institution/arrangement entries and 38 detailed studies. Underlying research files and provenance remain in `data/`; internal worksheet labels are not displayed in the public interface. No source records were discarded for this redesign.
+The collections contain 32 historical provisions across six sectors, 93 AI clauses, 162 institutions/arrangements, and 38 detailed institutional studies. These are selected samples with different inclusion criteria.
 
-Provisional historical–institution links remain identified as exploratory. The unresolved Article 24(2) quotation is not replaced by Article 20(1). A legal classification is not evidence of effective enforcement or current applicability.
+Original research fields remain in `data/`. Display summaries in `dist/app.js` may qualify source coding to avoid misleading claims. For example, a source consequence category does not prove that an international body directly imposes sanctions. Original quotations are preserved.
+
+The mechanism matrix is a new editorial synthesis, not a set of ratings supplied in the original spreadsheets. Every cell cites its supporting record IDs and explains its scope. Green means a documented example; amber means qualified or indirect; grey means not established in the sampled provisions. These colours do not measure effectiveness or sector-wide absence.
+
+See [AUDIT-NOTES.md](AUDIT-NOTES.md) for matrix lineage, editorial corrections, known issues and the scope of the publication audit. [HYBRID-NOTES.md](HYBRID-NOTES.md) describes source tables and joins.
+
+## Corrections
+
+Use **Suggest a correction** on a record, matrix cell or Methodology page. The public GitHub form prefills the affected item and requests a proposed change and supporting evidence. GitHub sign-in is required. Do not include private information. Suggestions are reviewed before incorporation; submission does not change the dataset automatically.
 
 ## Build and checks
 
@@ -28,16 +36,12 @@ node scripts/build.mjs
 node scripts/check.mjs
 ```
 
-`dist/index.html`, `dist/styles.css` and `dist/app.js` define the active interface. `dist/data.js` and `dist/institutional-data.js` are generated from the source datasets. The build also creates a self-contained `output/commitment-atlas.html`. The old `dist/institutions.js` and `dist/institutions.css` are retained as version-one assets but are not loaded or bundled in version two.
+`dist/index.html`, `dist/styles.css` and `dist/app.js` define the interface. The build regenerates data assets from `data/`, validates joins, and creates a standalone `output/commitment-atlas.html`. GitHub Pages runs the build and checks before deployment. Automated checks cover all 287 card detail views, 24 matrix cells, source references, correction links, filters, exports, legacy routes, escaping and dialog navigation. Browser checks are separate.
 
-The GitHub Pages workflow runs the build and checks before deployment. Checks cover all 125 provision and 162 institution detail views, filters, parked controls, source matching, legacy links, exports and HTML escaping. Browser smoke checks are separate from these deterministic render checks.
+`dist/institutions.js` and `dist/institutions.css` are legacy assets, not loaded or bundled. Comparisons and copy-link controls remain parked. `.openai/hosting.json` is legacy hosting metadata; its project identifier is not a credential. No licence has yet been selected for original project code or analysis; third-party quotations retain their own rights.
 
-Research by: Zhang Yue & Shagufta Sen (red lines), Sakshi Chaubey & Nnenna Mazi (Institutional models).
+The separate provenance workbook named `Commitment-Atlas-Provenance-v2.5.xlsx` describes the earlier snapshot. Its lineage records remain useful, but its site-copy and treaty-chart tabs do not describe the current interface. The matrix and subsequent presentation corrections are documented in AUDIT-NOTES.md.
+
+Research by: Zhang Yue & Shagufta Sen (Red-lines), Sakshi Chaubey & Nnenna Mazi (Institutional models).
 
 Mentored by: Aryan Agarwal.
-
-## Version 2.5
-
-Comparison presets, selectors, trays and tables, plus clipboard/share controls, have been removed. See [PARKING-LOT.md](PARKING-LOT.md). Legacy comparison URLs resolve to ordinary results.
-
-A separate provenance workbook audits all 287 cards, 4,809 fields/relationships and 3,105 original source cells across the historical v2 tracker, clean tracker and institutional workbook. It distinguishes source text, derived labels, editorial synthesis, external sources and missing assessments. This is a lineage audit, not an independent factual re-verification.
