@@ -9,7 +9,7 @@ Historical precedents for AI commitments, red-lines and enforceable standards.
 - **Home:** purpose and a six-sector mechanism matrix. Select a cell to inspect its evidence and limitations.
 - **Data dashboard:** search historical provisions, AI clauses and institutions; inspect sources and export filtered results.
 - **Methodology:** definitions, research process, limitations, correction form and complementary resources.
-- **About:** SPAR project and team; biographies and photos are placeholders.
+- **About:** SPAR project, two researcher pairs and a separate Mentor row; biographies and photos are placeholders.
 
 The strongest current use is finding and inspecting a precedent while developing or reviewing a governance proposal. The site does not rank sectors, estimate enforcement effectiveness, or provide a validated mapping from each AI commitment to a historical model. See [PARKING-LOT.md](PARKING-LOT.md) for user flows and remaining gaps.
 
