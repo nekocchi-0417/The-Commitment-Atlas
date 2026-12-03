@@ -1,38 +1,22 @@
 <!doctype html>
 <html lang="en" data-theme="light">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="color-scheme" content="light dark">
-  <script>try{document.documentElement.dataset.theme=localStorage.getItem("commitment-atlas-theme")==="dark"?"dark":"light";}catch{document.documentElement.dataset.theme="light";}</script>
-  <meta name="description" content="Explore historical red-line precedents, institutional mechanisms, contemporary AI commitments and transferable lessons for AI governance.">
-  <title>The Commitment Atlas | Rules and institutions</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23182937'/%3E%3Cpath d='M7 7v18h18M13 7v12h12' stroke='%23fff' stroke-width='2' fill='none'/%3E%3Cpath d='M7 14h18' stroke='%23f17872' stroke-width='3'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="institutions.css">
-  <script src="data.js" defer></script>
-  <script src="institutional-data.js" defer></script>
-  <script src="institutions.js" defer></script>
-  <script src="app.js" defer></script>
-</head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <aside class="sidebar" aria-label="Atlas navigation">
-    <a class="brand" href="#sectors"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M7 6v24h23M15 6v16h15"/><path class="brand-line" d="M7 15h23"/></svg><span>The Commitment<br><strong>Atlas</strong></span></a>
-    <p class="sidebar-description">Rules and institutions.<br>Lessons for AI governance.</p>
-    <nav id="navigation" aria-label="Main"></nav>
-    <div class="sidebar-bottom"><p>Research by<br><strong>Zhang Yue & Shagufta Sen</strong></p><p class="inst-credit">Institutional research<br><strong>Sakshi Chaubey & Nnenna Mazi</strong></p><a id="paper-link" target="_blank" rel="noopener noreferrer">Read the midterm paper</a></div>
-  </aside>
-  <div class="page-shell">
-    <header class="topbar"><span id="breadcrumb">Research dashboard / Historical precedents</span><button id="theme-toggle" class="theme-toggle" type="button" data-action="toggle-theme" aria-pressed="false" aria-label="Switch to night mode">Night mode</button></header>
-    <main id="main" tabindex="-1"></main>
-    <footer><span>The Commitment Atlas</span><span>Historical evidence informs design. Transfer to AI remains an argument to test.</span><a href="#methods">Sources & methods</a></footer>
-  </div>
-  <dialog id="record-dialog" aria-labelledby="record-title"><div id="record-content"></div></dialog>
-  <dialog id="institution-dialog" aria-labelledby="institution-dialog-title"><div id="institution-content"></div></dialog>
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <noscript><div class="noscript">This dashboard needs JavaScript to show the dataset. Enable JavaScript or open the original <a href="https://docs.google.com/spreadsheets/d/1kT2igmcThhO0EwrEAmsQuemUioZal_HZ/edit">research workbook</a>.</div></noscript>
-</body>
-</html>
-
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff"><meta name="color-scheme" content="light dark">
+<meta name="description" content="Compare historical red lines, AI commitments and the institutions that support them. A research atlas for AI governance.">
+<title>The Commitment Atlas</title>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('commitment-atlas-theme')==='dark'?'dark':'light'}catch{}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23202e3b'/%3E%3Cpath d='M7 7v18h18M13 7v12h12' stroke='white' stroke-width='2' fill='none'/%3E%3Cpath d='M7 14h18' stroke='%23d65b58' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script src="data.js" defer></script>
+<script src="institutional-data.js" defer></script>
+<script src="app.js" defer></script>
+</head><body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><a class="brand" href="#home" aria-label="The Commitment Atlas home"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M7 6v24h23M15 6v16h15"/><path class="brand-line" d="M7 15h23"/></svg><span>The Commitment Atlas</span></a><nav id="navigation" aria-label="Main navigation"></nav><button id="theme-toggle" class="theme-toggle" data-action="theme" aria-label="Switch to dark mode" aria-pressed="false">Dark mode</button></header>
+<main id="main" tabindex="-1"></main>
+<footer class="site-footer"><div><strong>The Commitment Atlas</strong><p>A SPAR research project · Version 2</p></div><p>Historical precedents inform AI governance.<br>Transfer remains an argument to test.</p><a href="#methods">Methodology</a></footer>
+<dialog id="detail-dialog" aria-labelledby="detail-title"><div id="detail-content"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="noscript">Enable JavaScript to explore this research atlas.</p></noscript>
+</body></html>
