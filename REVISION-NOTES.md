@@ -11,6 +11,7 @@
 - Preserved quotes, source fields, original IDs, unique keys and data notes for retained records.
 - Fixed pointer activation of wrapped provision titles and kept tables horizontally scrollable when space is limited.
 
-The supplied gradual-disempowerment dashboard lessons continue to inform readable citations, clear evidence hierarchy, bounded comparisons and explicit limits on transfer. The user's requested simplification takes precedence over additional explanatory interface copy.
+This is an archived implementation note. For the current interface, see README.md.
 
 Validation is documented in README.md. Source-record verification is separate from these software checks and from review of analytical synthesis.
+
