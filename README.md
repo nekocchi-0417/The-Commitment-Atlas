@@ -6,7 +6,7 @@ Live: https://nekocchi-0417.github.io/The-Commitment-Atlas/
 
 ## Structure
 
-- **Home:** project purpose, audience, coverage chart, data entry point and report link.
+- **Home:** project purpose, audience, interactive six-sector map, data entry point and report link.
 - **Data dashboard:** Red lines and Institutions; search, filters, two-example comparison, source details and filtered CSV exports.
 - **Methodology:** scope, definitions, research process, material limitations and four complementary repositories and dashboards.
 
@@ -31,4 +31,6 @@ node scripts/check.mjs
 
 The GitHub Pages workflow runs the build and checks before deployment. Checks cover all 125 provision and 162 institution detail views, filters, comparison selection, source matching, legacy links, exports and HTML escaping. Browser smoke checks are separate from these deterministic render checks.
 
-Research: Zhang Yue and Shagufta Sen (historical precedents); Sakshi Chaubey and Nnenna Mazi (institutional models and AI commitments).
+Research by: Zhang Yue & Shagufta Sen (red lines), Sakshi Chaubey & Nnenna Mazi (Institutional models).
+
+Mentored by: Aryan Agarwal.
