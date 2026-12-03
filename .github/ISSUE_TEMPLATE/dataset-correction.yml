@@ -1,0 +1,44 @@
+name: Dataset correction or refinement
+description: Propose a sourced correction to a provision, institution, matrix cell or site description.
+title: "Correction: "
+body:
+  - type: markdown
+    attributes:
+      value: "This is a public submission. Do not include private or confidential information. Suggestions require review and do not automatically change the dataset."
+  - type: input
+    id: item
+    attributes:
+      label: Record, matrix cell or page
+      description: Include its ID or title.
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Atlas page link
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of suggestion
+      options:
+        - Factual inaccuracy
+        - Source or quotation problem
+        - Clarification or refinement
+        - Missing or outdated information
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed change and reason
+      description: State the current issue and your suggested wording or correction.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting sources
+      description: Prefer a primary source, with the relevant article, section or quotation. If no source is available, explain why.
+    validations:
+      required: true
