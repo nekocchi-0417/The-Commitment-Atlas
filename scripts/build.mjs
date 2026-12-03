@@ -29,12 +29,11 @@ fs.writeFileSync(path.join(dist,'institutional-data.js'),'window.INSTITUTION_DAT
 fs.writeFileSync(path.join(dist,'institutional-data.json'),JSON.stringify(institutional,null,2));
 let html=fs.readFileSync(path.join(dist,'index.html'),'utf8');
 html=html.replace('<link rel="stylesheet" href="styles.css">','<style>\n'+fs.readFileSync(path.join(dist,'styles.css'),'utf8')+'\n</style>');
-html=html.replace('<link rel="stylesheet" href="institutions.css">','<style>\n'+fs.readFileSync(path.join(dist,'institutions.css'),'utf8')+'\n</style>');
 html=html.replace('<script src="data.js" defer></script>','').replace('<script src="app.js" defer></script>','');
-html=html.replace('<script src="institutional-data.js" defer></script>','').replace('<script src="institutions.js" defer></script>','');
-html=html.replace('</body>','<script>\n'+['data.js','institutional-data.js','institutions.js','app.js'].map(f=>safeScript(fs.readFileSync(path.join(dist,f),'utf8'))).join('\n')+'\n</script>\n</body>');
+html=html.replace('<script src="institutional-data.js" defer></script>','');
+html=html.replace('</body>','<script>\n'+['data.js','institutional-data.js','app.js'].map(f=>safeScript(fs.readFileSync(path.join(dist,f),'utf8'))).join('\n')+'\n</script>\n</body>');
 fs.mkdirSync(path.join(root,'output'),{recursive:true});
 fs.writeFileSync(path.join(root,'output/commitment-atlas.html'),html);
-console.log(`Built a self-contained dashboard with ${data.records.length} provisions, ${data.sectors.length} sectors and ${data.milestones.length} milestones.`);
+console.log(`Built Commitment Atlas v2: ${data.records.length} historical provisions, ${institutional.clauses.length} AI clauses and ${institutional.profiles.length} institutional studies.`);
 console.log('Institutional collection:',institutionalCounts);
 
