@@ -30,7 +30,7 @@ route('#data?q=consent');assert(T.filtered().length>0);assert(T.filtered().every
 route('#data?q=no-match-xyz987');assert.equal(T.filtered().length,0);assert(el('#main').innerHTML.includes('No results match'));
 route('#data?collection=AI&sector=01');assert.equal(T.filtered().length,0);
 T.filter('collection','Historical');assert.equal(T.filtered().length,32);assert(!context.location.hash.includes('sector='));
-route('#data?collection=AI&force=Proposal');assert(T.filtered().every(r=>r.force==='Proposal'));
+route('#data?collection=AI&force=Proposal');assert.equal(T.filtered().length,93);assert(!T.readState().p.has('force'));assert(!el('#main').innerHTML.includes('Filter by legal force'));
 route('#data?view=institutions');assert.equal(T.filtered().length,38);
 route('#data?view=institutions&coverage=all');assert.equal(T.filtered().length,162);
 route('#data?view=institutions&coverage=all&q=FATF');assert.equal(T.filtered().length,1);
@@ -51,7 +51,7 @@ for(const r of ['#home','#methods','#about','#resources','#data','#data?collecti
 const method=route('#methods');assert(method.includes('structured spreadsheets'));assert(method.includes('AI was used to assist with sourcing data'));assert(!method.includes('AI assistance also supported'));assert(!method.includes('Reading the atlas'));assert(method.includes('<details class="limitations section"><summary>Limitations</summary>'));assert(method.indexOf('<summary>Limitations</summary>')>method.indexOf('Complementary resources'));assert(method.includes('not a complete inventory'));
 assert(method.includes('Complementary resources'));assert.equal(route('#resources'),method);assert(!method.includes('Research paper'));assert(!method.includes('arxiv.org'));assert(!method.includes('carnegieendowment.org'));assert.equal(T.resources.length,8);assert(T.resources.every(r=>r.url.startsWith('https://')));
 assert(method.includes('MIT AI Risk Initiative'));assert(method.includes('Shanghai AI Laboratory'));assert(method.includes('Manually checked the data'));assert(!method.includes('Compare and interpret'));
-for(const record of [...T.rules,...T.orgs]){const u=new URLSearchParams(T.correctionURL(record).split('?')[1]);assert.equal(u.get('template'),'dataset-correction.yml');assert(u.get('item').startsWith(record.id+' — '));assert(u.get('page').includes('record='+record.id));assert(T.detailHTML(record).includes('public GitHub form'));}
+for(const record of [...T.rules,...T.orgs]){const u=new URLSearchParams(T.correctionURL(record).split('?')[1]);assert.equal(u.get('template'),'dataset-correction.yml');assert(u.get('item').startsWith(record.id+' — '));assert(u.get('page').includes('record='+record.id));assert(T.detailHTML(record).includes('Suggest a correction'));assert(!T.detailHTML(record).includes('Opens a public GitHub form'));}
 const matrixURL=new URLSearchParams(T.correctionURL({id:'matrix:01-trigger',title:'Example & <test>'}).split('?')[1]);assert(matrixURL.get('page').endsWith('#home?cell=01-trigger'));assert.equal(matrixURL.get('title'),'Correction: Example & <test>');
 for(const raw of H.records)assert.equal(T.rules.find(x=>x.id===raw.uid).quote,raw.quote);
 const form=fs.readFileSync(new URL('../.github/ISSUE_TEMPLATE/dataset-correction.yml',import.meta.url),'utf8');for(const id of ['item','page','evidence','change'])assert(form.includes('id: '+id));
