@@ -28,3 +28,30 @@ These are intended use cases, not findings from user testing.
 Comparison selectors, trays, presets, side-by-side tables and copy-link controls remain removed. Previous code is retained in [Git history](https://github.com/nekocchi-0417/The-Commitment-Atlas/blob/acda25c2f4d4d5dd5862fcca3eba02077f7e731d/dist/app.js).
 
 Do not restore a generic comparison builder before a clear user task and reviewed comparable dimensions exist. A narrowly scoped comparison might become useful after priority 2. Copy-link remains parked until user testing establishes a distinct need. Record URLs still support navigation.
+
+
+## Review run 1–2 triage — 3 December 2026
+
+All 56 issues in the supplied review CSV were triaged. This section is a work queue, not a factual correction or researcher sign-off.
+
+The approved changes are deployed in commit f06917f786943dd8427915523ccbdfcc93425462 (Pages run 47175372583). Build/data checks passed; a fresh visual browser pass was unavailable. The source tracker file was written locally before the workspace disconnected.
+
+### Next priorities requiring research review
+
+1. **Issue 39:** inspect document-level links for 24 AI clauses, starting with Hiroshima Code of Conduct versus Guiding Principles and the shared UNECE tracker link. Verify replacement documents against the quoted clauses.
+2. **Issue 40:** review the applicability and status of vehicle regulations and court judgments before replacing generic binding-law labels.
+3. **Issue 41:** correct the confirmed UNESCO paragraph 68 quotation truncation after approval; retain an explicit omission marker or quote the complete sentence.
+4. **Issues 5, 19, 33, 34 and 44:** review the unsourced NPT country analogy, seven “none” access entries, dated chip/CTBT claims, and institutional claim-level citations.
+5. **Issue 8:** manually confirm the report opens for a signed-out reader. Automated access failure is not proof of a sharing problem.
+
+### Held changes and lower-priority work
+
+- Issue 2: alternative-collection search link; draft prepared, not published.
+- C1–C5: linked Home counts/AI tile, visible related institutions, expanded CSV columns, twelve-card pagination and a citation section; drafts prepared, not published.
+- C6: social preview image and metadata; not implemented.
+- Issues 17, 18, 26 and 32: sector label, matrix draft wording, optional Global Call paraphrase and general historical-status display; hold for approval.
+- Issues 22, 25, 35–38 and 42–43: institutional shorthand, citation/page cleanup, category wording, Oviedo assessment consistency, glossary classification, quotation annotations and dated membership figures.
+- Issue 21: manually check IAEA PDF reader access.
+- Issue 45: 36 overview entries have a source planning flag for a deep dive, but no Dashboard data profile. The UI correctly labels them overview-only. Do not import another sheet or clear the original planning flags.
+
+Do not restore comparison/copy-link controls. Do not publish the new layout, feature or substantive-content proposals without user approval. Previously requested and approved corrections remain authorised.
