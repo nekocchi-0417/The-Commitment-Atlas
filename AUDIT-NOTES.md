@@ -133,3 +133,10 @@ All approved historical corrections, the Article 24(2) quote fix and the approve
 ## Approved UNECE source-link replacements — 3 December 2026
 
 Following fellow review and explicit user approval, replaced only the source URLs for UNECE-GTR26-2026 (four clauses) and UNECE-ADS-REG-2026 (five clauses). GTR26 now links to UNECE’s GTR register; ADS links to UNECE’s ECE/TRANS/WP.29/2026/137 document page. These replace the shared third-party tracker URL. Binding classifications, status fields, quotations and applicability dates are unchanged. The GTR register is a register entry point, not a direct full-text PDF. Approval does not resolve the separate entry-into-force question.
+
+
+## Approved review fixes — 3 December 2026 (2.6.10)
+
+- Review #2: display an explicit link to search matches in the other red-line collection. Preserve the query, clear incompatible sector and pagination filters when following the link, and never switch collections automatically. Institution searches and the all-collections view are unchanged.
+- Review #5: replace record-01's unsupported China example with the approved country-neutral analogy limitation in displayed content and CSV export. The original imported source remains preserved for provenance.
+- No proposed institutional, legal-classification or quotation corrections are included in this release.

@@ -110,3 +110,20 @@ route('#data?collection=AI');T.exportCSV();csv=await blob.text();assert(csv.incl
 assert(!T.detailHTML(verified).split('</div>')[0].includes('24(2)'));
 assert(T.detailHTML(verified).includes('24(2)'));
 console.log('Review checks passed: locator search, compatible filters and omitted unassessed fields.');
+
+
+// Approved search handoff: keep collection selection explicit and clear incompatible filters.
+let hint=route('#data?q=Seoul&sector=01&page=4');
+assert.equal(T.filtered().length,0);assert(hint.includes('2 AI clauses matching this search'));
+assert(hint.includes('href="#data?collection=AI&amp;q=Seoul"'));
+route('#data?collection=AI&q=Seoul');assert.equal(T.filtered().length,2);
+assert(!route('#data?collection=all&q=Seoul').includes('search-alternative'));
+assert(!route('#data?view=institutions&q=Seoul').includes('search-alternative'));
+assert(!route('#data').includes('search-alternative'));
+assert(!route('#data?q=zzznomatches123').includes('search-alternative'));
+assert(route('#data?collection=AI&q=Nuremberg').includes('historical provisions matching this search'));
+route('#data');T.filter('q','Seoul');assert(el('#results').innerHTML.includes('2 AI clauses matching this search'));
+const npt=T.rules.find(r=>r.id==='record-01');
+assert(!npt.limit.includes('China'));assert(npt.limit.includes('Incentives to share'));
+route('#data?q=NPT');T.exportCSV();csv=await blob.text();assert(csv.includes('Incentives to share'));assert(!csv.includes('similar to what China'));
+console.log('Approved #2 and #5 checks passed: search handoff, filters, NPT display and export.');
