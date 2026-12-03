@@ -14,8 +14,9 @@ const T=context.window.ATLAS;
 function route(hash){context.location.hash=hash;T.render();return el('#main').innerHTML;}
 function action(action,extra={}){for(const fn of events.get('click')||[])fn({target:{closest:s=>s==='[data-action]'?{dataset:{action,...extra}}:null}});}
 function assertClean(html){assert(!/undefined(?! term)|\[object Object\]|NaN/.test(html),html.match(/.{0,100}(?:undefined|NaN|\[object Object\]).{0,100}/)?.[0]);assert(!/worksheet|workbook|RedLines_Master|Evidence_Full|Human_Signoff|Double_Coded|midterm/i.test(html),html.match(/.{0,90}(?:worksheet|workbook|RedLines_Master|Evidence_Full|Human_Signoff|Double_Coded|midterm).{0,120}/i)?.[0]);}
-const home=route('#home');assert(home.includes('Read the report'));assert(home.includes(H.meta.paper));assert.equal((home.match(/class="map-node map-node-/g)||[]).length,6);assert(!home.includes('bar-chart'));for(const e of T.sectorExamples){assert(H.records.some(r=>r.uid===e.record&&r.sector===e.sector));assert(home.includes(e.example));}assert(home.includes('32'));assert(home.includes('93'));assert(home.includes('38'));
-assert.equal((el('#navigation').innerHTML.match(/<a /g)||[]).length,3);
+const home=route('#home');assert(home.includes('Read the report'));assert(home.includes(H.meta.paper));assert.equal(T.treatyMilestones.length,3);assert(home.includes('1.7 years'));assert(home.includes('3.0 years'));assert(home.includes('4.3 years'));assert(home.includes('Legally binding does not mean effectively enforced'));assert(!home.includes('map-node'));assert(home.includes('32'));assert(home.includes('93'));assert(home.includes('38'));
+assert.equal((el('#navigation').innerHTML.match(/<a /g)||[]).length,4);
+const about=route('#about');assert.equal(T.team.length,5);assert.equal((about.match(/Biography to come/g)||[]).length,5);assert(about.includes('https://sparai.org/projects/f26/reciOUKjBN75LBbF2/'));
 for(const r of ['data','methods','resources'])assert(route('#'+r).includes('<h1>'));
 route('#data');assert.equal(T.filtered().length,32);assert.equal((el('#main').innerHTML.match(/class="data-card"/g)||[]).length,6);
 route('#data?collection=AI');assert.equal(T.filtered().length,93);
@@ -31,24 +32,18 @@ route('#data?view=institutions&coverage=all');assert.equal(T.filtered().length,1
 route('#data?view=institutions&coverage=all&q=FATF');assert.equal(T.filtered().length,1);
 for(const r of [...T.rules,...T.orgs]){const html=T.detailHTML(r);assertClean(html);assert(html.includes('id="detail-title"'));assert(html.includes('Read source document')||html.includes('Institution website')||html.includes('Source link unavailable'));}
 const unresolved=T.detailHTML(T.rules.find(r=>r.id==='EU-AIA-2024__Art24-2'));assert(unresolved.includes('Quotation pending review'));assert(!unresolved.includes('shall immediately take the necessary corrective actions'));
-for(const p of T.pairs){const html=route('#data?compare='+p.ids.join(','));assert(html.includes('compare-table'));assert(html.includes(p.limit));assertClean(html);}
-const cp=route('#data?view=institutions&compare=A201,A202');assert(cp.includes('no independent sanctions mandate'));assert(cp.includes('Article XII'));assertClean(cp);
-assert(route('#data?compare=unknown').includes('Choose two distinct examples'));
-assert(route('#data?compare=record-01,record-01').includes('Choose two distinct examples'));
-assert(route('#data?view=institutions&compare=record-01,A201').includes('Choose two distinct examples'));
-route('#data?sector=01&page=2');assert(T.selectItem('record-01',true));assert(T.selectItem('EU-AIA-2024__Art16-f',true));assert(!T.selectItem('record-02',true));
-// Cross-collection selection survives filter changes and has a strict two-item cap.
-T.filter('collection','AI');assert(T.filtered().length===93);assert(!T.selectItem('record-02',true));assert(T.selectItem('record-01',false));assert(T.selectItem('record-02',true));
+// Parked comparison links resolve to ordinary results, including old routes.
+for(const h of ['#data?compare=record-01,record-02','#data?compare=unknown','#data?view=institutions&compare=A201,A202']){const html=route(h);assert(html.includes('Data dashboard'));assert(!html.includes('compare-table'));assert(!T.readState().p.has('compare'));}
 route('#data?sector=01&page=2&record=record-02');assert(el('#detail-dialog').open);T.closeDetail();assert(!el('#detail-dialog').open);assert(context.location.hash.includes('sector=01'));assert(context.location.hash.includes('page=2'));assert(!context.location.hash.includes('record='));assert.equal(context.document.body.style.overflow,'');
 route('#data?record=missing');assert(!el('#detail-dialog').open);assert(!context.location.hash.includes('record='));
 // Version-one bookmarks retain record identity and useful sector filters.
 route('#evidence?record=record-09');assert(el('#detail-content').innerHTML.includes('Never use chemical weapons'));
 route('#institutions?view=ai&clause=EU-AIA-2024__Art16-f');assert(el('#detail-content').innerHTML.includes('Conformity assessment'));
 route('#institutions?view=profile&org=A201');assert(el('#detail-content').innerHTML.includes('OPCW'));
-route('#institutions?view=compare&ids=A201,A202');assert(el('#main').innerHTML.includes('compare-table'));
+route('#institutions?view=compare&ids=A201,A202');assert(el('#main').innerHTML.includes('Data dashboard'));assert(!el('#main').innerHTML.includes('compare-table'));
 route('#sector/06?tab=history');assert.equal(T.filtered().length,6);
 for(const r of ['timeline','lessons','compare','sectors'])assert(route('#'+r).includes('Data dashboard'));
-for(const r of ['#home','#methods','#resources','#data','#data?collection=AI','#data?view=institutions'])assertClean(route(r));
+for(const r of ['#home','#methods','#about','#resources','#data','#data?collection=AI','#data?view=institutions'])assertClean(route(r));
 const method=route('#methods');assert(method.includes('structured spreadsheets'));assert(method.includes('AI assistance'));assert(method.includes('not a complete inventory'));
 assert(method.includes('Complementary resources'));assert.equal(route('#resources'),method);assert(!method.includes('Research paper'));assert(!method.includes('arxiv.org'));assert(!method.includes('carnegieendowment.org'));assert.equal(T.resources.length,4);assert(T.resources.every(r=>r.url.startsWith('https://')));
 // Attribute injection is escaped; unknown filters produce a recoverable empty state.
@@ -58,4 +53,8 @@ route('#data?view=institutions&coverage=all&q=FATF');T.exportCSV();csv=await blo
 T.theme('dark');assert.equal(el('html').dataset.theme,'dark');T.theme('light');assert.equal(el('html').dataset.theme,'light');
 const shell=fs.readFileSync(new URL('../dist/index.html',import.meta.url),'utf8');assert(shell.includes('Research by:'));assert(shell.includes('Sakshi Chaubey &amp; Nnenna Mazi (Institutional models)'));assert(shell.includes('Mentored by:</strong> Aryan Agarwal'));
 const bundle=fs.readFileSync(new URL('../output/commitment-atlas.html',import.meta.url),'utf8');assert(!bundle.includes('src="app.js"'));assert(!bundle.includes('href="styles.css"'));assert(!bundle.includes('window.INSTITUTIONS='));assert(bundle.includes('window.ATLAS='));
-console.log('V2 checks passed: 125 provisions, 162 institutions, six-sector totals, all detail views, comparisons, filters, selection cap, legacy links, quote mismatch guard, exports, escaping and standalone bundle.');
+console.log('V2.5 checks passed: 125 provisions, 162 institutions, six-sector totals, all detail views, parked controls, filters, treaty durations, About profiles, legacy links, quote mismatch guard, exports, escaping and standalone bundle.');
+
+for(const h of ['#home','#about','#data','#data?collection=AI','#data?view=institutions'])assert(!/data-action="(?:share|add|clear)"|data-select|data-replace|compare-tray|Copy (?:example|comparison) link|Compare selected/.test(route(h)));
+for(const r of [...T.rules,...T.orgs])assert(!/Add to comparison|Copy example link|Compare:/.test(T.detailHTML(r)));
+if(process.env.ATLAS_AUDIT_OUTPUT)fs.writeFileSync(process.env.ATLAS_AUDIT_OUTPUT,JSON.stringify({rules:T.rules,orgs:T.orgs,brief:T.brief,orgBrief:T.orgBrief,official:T.official,sourceOverrides:T.sourceOverrides,treatyMilestones:T.treatyMilestones,resources:T.resources,team:T.team,pages:{home:T.home(),methods:T.methods(),about:T.about()},details:[...T.rules,...T.orgs].map(r=>({id:r.id,html:T.detailHTML(r)}))},null,2));
