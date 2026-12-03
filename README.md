@@ -8,8 +8,7 @@ Live: https://nekocchi-0417.github.io/The-Commitment-Atlas/
 
 - **Home:** project purpose, audience, coverage chart, data entry point and report link.
 - **Data dashboard:** Red lines and Institutions; search, filters, two-example comparison, source details and filtered CSV exports.
-- **Methodology:** scope, definitions, research process and material limitations.
-- **Other resources:** six selected repositories, policy comparisons, papers and related dashboards.
+- **Methodology:** scope, definitions, research process, material limitations and four complementary repositories and dashboards.
 
 The home chart counts selected historical provisions by sector. It does not score governance quality or effectiveness. AI implications appear with the evidence, not in a separate lesson catalogue. Version-one record and institution bookmarks still resolve.
 
