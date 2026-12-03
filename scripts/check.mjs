@@ -14,7 +14,7 @@ const T=context.window.ATLAS;
 function route(hash){context.location.hash=hash;T.render();return el('#main').innerHTML;}
 function action(action,extra={}){for(const fn of events.get('click')||[])fn({target:{closest:s=>s==='[data-action]'?{dataset:{action,...extra}}:null}});}
 function assertClean(html){assert(!/undefined(?! term)|\[object Object\]|NaN/.test(html),html.match(/.{0,100}(?:undefined|NaN|\[object Object\]).{0,100}/)?.[0]);assert(!/worksheet|workbook|RedLines_Master|Evidence_Full|Human_Signoff|Double_Coded|midterm/i.test(html),html.match(/.{0,90}(?:worksheet|workbook|RedLines_Master|Evidence_Full|Human_Signoff|Double_Coded|midterm).{0,120}/i)?.[0]);}
-const home=route('#home');assert(home.includes('Read the report'));assert(home.includes(H.meta.paper));assert.equal((home.match(/class="bar-row"/g)||[]).length,6);assert(home.includes('32'));assert(home.includes('93'));assert(home.includes('38'));
+const home=route('#home');assert(home.includes('Read the report'));assert(home.includes(H.meta.paper));assert.equal((home.match(/class="map-node map-node-/g)||[]).length,6);assert(!home.includes('bar-chart'));for(const e of T.sectorExamples){assert(H.records.some(r=>r.uid===e.record&&r.sector===e.sector));assert(home.includes(e.example));}assert(home.includes('32'));assert(home.includes('93'));assert(home.includes('38'));
 assert.equal((el('#navigation').innerHTML.match(/<a /g)||[]).length,3);
 for(const r of ['data','methods','resources'])assert(route('#'+r).includes('<h1>'));
 route('#data');assert.equal(T.filtered().length,32);assert.equal((el('#main').innerHTML.match(/class="data-card"/g)||[]).length,6);
@@ -56,5 +56,6 @@ route('#data?q='+encodeURIComponent('\"><img src=x onerror=alert(1)>'));assert(!
 route('#data?sector=03');T.exportCSV();let csv=await blob.text();assert(csv.includes('heritable genetic change'));assert(!csv.includes('Non-Proliferation'));assert.equal(el('download').download,'commitment-atlas-red-lines.csv');
 route('#data?view=institutions&coverage=all&q=FATF');T.exportCSV();csv=await blob.text();assert(csv.includes('FATF'));assert(!csv.includes('IAEA'));assert.equal(el('download').download,'commitment-atlas-institutions.csv');
 T.theme('dark');assert.equal(el('html').dataset.theme,'dark');T.theme('light');assert.equal(el('html').dataset.theme,'light');
+const shell=fs.readFileSync(new URL('../dist/index.html',import.meta.url),'utf8');assert(shell.includes('Research by:'));assert(shell.includes('Sakshi Chaubey &amp; Nnenna Mazi (Institutional models)'));assert(shell.includes('Mentored by:</strong> Aryan Agarwal'));
 const bundle=fs.readFileSync(new URL('../output/commitment-atlas.html',import.meta.url),'utf8');assert(!bundle.includes('src="app.js"'));assert(!bundle.includes('href="styles.css"'));assert(!bundle.includes('window.INSTITUTIONS='));assert(bundle.includes('window.ATLAS='));
 console.log('V2 checks passed: 125 provisions, 162 institutions, six-sector totals, all detail views, comparisons, filters, selection cap, legacy links, quote mismatch guard, exports, escaping and standalone bundle.');
