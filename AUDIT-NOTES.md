@@ -1,3 +1,7 @@
+# Current release: 2.6.8
+
+See RELEASE-NOTES.md for the approved release and held proposals. The 403 publishing failure was resolved after repository access was granted on 3 December 2026. Older dated entries below describe the history and are not current deployment statements.
+
 # Evidence and publication audit — 2 December 2026
 
 ## Scope and limits
@@ -87,3 +91,40 @@ The historical source is **Red-Line Tracker v2.xlsx**, sheet **Red lines (preced
 | 10-response | record-59 → row 62; record-60 → row 63; record-61 → row 64 | qualified | National implementation |
 
 All 24 rationale/limit statements are stored beside these references in `sectorMatrix` in `dist/app.js`. The interface presents primary-source links and record detail links. Mechanism names and AI questions are analytical framing, not extracted quotations.
+
+
+## Article 24(2) quotation resolved in dashboard — 3 December 2026
+
+The European Commission's AI Act Service Desk confirms the distributor non-conformity prohibition as Article 24(2), first sentence:
+https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-24
+
+The dashboard now supplies this exact sentence and primary-source link through an explicit editorial override for `EU-AIA-2024__Art24-2`. The pending-review warning consequently no longer renders for this card. The original imported workbook evidence remains unchanged: its missing Article 24(2) entry and separate Article 20(1) entry still require reconciliation in the source spreadsheet. This correction verifies the quotation and locator, not every other assessment or applicability date. Included in release 2.6.8; see RELEASE-NOTES.md.
+
+
+## Historical red-lines corrections — 3 December 2026 (local revision 2.6.6)
+
+Approved and implemented five corrections:
+- US chip controls, record-63: label the quotation as February 2025 historical text; remove unsupported current worldwide licensing and completed-replacement claims. Current applicability remains unverified.
+- ABM Treaty, record-08: distinguish the original 1972 two-area allowance from the 1974 one-area Protocol; replace “same as above” with a specific limitation; display historical/lapsed status.
+- Oviedo Article 13, record-13: describe interventions aimed at modifying descendants’ genomes, and retain the preventive/diagnostic/therapeutic purpose condition.
+- Oviedo embryo research, record-14: remove the unsupported causal claim about permissive states staying outside the treaty; state that the collection does not establish effects on national policy.
+- Helsinki records: repair source IDs to RL-06-09 (record-31) and RL-06-10 (record-32). RL-06-04 remains Nuremberg withdrawal. IDs 05–08 already occur on excluded source rows, so were not reused. Update Verification log!A52 and For Institution Tracker!D45 accordingly. Stable record-xx routes and institution links are unchanged.
+
+The complete 14-cell before/after record is data/historical-corrections-2026-12-03.json. atlas.json top-level values are corrected; raw retains the original import for provenance. Historical source quotations are unchanged. Previous exported provenance/review files remain dated snapshots and should be regenerated before being used as current sign-off copies.
+
+Corrected workbook copy: outputs/historical-corrections/Red-Line-Tracker-v2-corrected.xlsx (workspace root). The original Downloads workbook was not overwritten. Verified all 41,296 cells: only the approved 14 values change, with original cell styles, sheet dimensions, validation rules and frozen panes preserved. Spreadsheet calculation checks pass. The static dashboard build and full check script pass (125 provisions, 162 institutions, stable routes, detail rendering and the new historical assertions). No browser-based visual test was available in this turn.
+
+Publication retry on 3 December 2026 again failed: GitHub create_blob returned 403 Resource not accessible by integration. This is a connector write-permission failure, not a website build failure. Local revision 2.6.6 and the earlier methodology/Article 24(2) fixes are NOT live. Do not claim deployment until an actual commit and Pages deployment are confirmed. Earlier institutional/automated-driving audit proposals were not included in this approval or edit.
+
+
+## Institutional source change — 3 December 2026 (local revision 2.6.7)
+
+User instruction: remove anything present only in Sakshis Deep Dive and use Dashboard data as the main institutional source. All 38 IDs occur in both sheets, so profile coverage remains 38. Replaced every profile with the Dashboard data row (A:Q, rows 3–40), preserving exact values and row/sheet provenance. Ten deep-dive-only fields were removed from canonical JSON and generated assets: the separate AI-lessons analysis, What doesn’t work, Enforcement antecedent, Where enforcement works or falters, No AI instruments, Existing provisions relevant to AI, Effective?, Absent major states, Funding, and Related red lines. This supersedes earlier notes naming the deep-dive sheet as canonical. Funding-related audit findings about that removed content no longer concern current institutional profiles.
+
+Removed institutional editorial overrides and obsolete editorial-summary payloads. Verification, enforcement and bindingness now display Dashboard data fields directly; potential AI relevance uses its “Could it enforce AI red lines?” field. Institution cards show Structure without a Funding section. No missing profile value falls back to the excluded sheet. Field Mapping still supplies identities, mandates and primary/background URLs; the AI clause/evidence/instrument sheets and historical tracker remain separate sources.
+
+Retained the 19 exploratory historical-institution links: 14 profile-backed links now cite Dashboard data H and J:L cells, and five FATF links retain their separate register/historical-record basis. Manually checked support for IAEA, CTBTO, NSG, OPCW, BWC support unit, UNSGM and ATT Secretariat roles in Dashboard data. These links remain exploratory, not independently validated institutional-enforcement claims.
+
+Removed the unused legacy institutions.js/css renderer to prevent reuse of excluded fields. Added schema checks that reject profiles from other sheets or with unsupported fields, plus checks across all 38 rendered profiles and public JSON/assets. Build and full regression checks pass. The source workbook is unchanged. Prior provenance/review spreadsheets are dated outputs and must not be treated as current profile lineage; use Dashboard data references above and HYBRID-NOTES.md until they are regenerated.
+
+All approved historical corrections, the Article 24(2) quote fix and the approved limitations paragraph remain in this local revision. Publication is pending: connector writes returned 403 and the cloud-browser GitHub login requires user completion. The current machine is the Mac workspace, with canonical project hybrid-dashboard/. Do not publish the older cloud checkout without bringing over this source change. No live deployment has been confirmed.

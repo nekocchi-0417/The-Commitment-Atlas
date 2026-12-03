@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-03",
+  "sourceWorkbook": "Red-Line Tracker v2.xlsx",
+  "corrections": [
+    {
+      "sheet": "Red lines (precedents)",
+      "cell": "R66",
+      "before": "15 CFR 742.6(a)(6)(iii) - licence required for 3A090.a items to or within any destination worldwide",
+      "after": "Current licensing requirements not verified. Consult the applicable EAR rules, destination and end use; the cited February 2025 classification is not evidence of a current worldwide licence requirement.",
+      "uid": "record-63",
+      "field": "parent"
+    },
+    {
+      "sheet": "Red lines (precedents)",
+      "cell": "AD66",
+      "before": "Unilateral (one state), frequently revised and politically contested (Oct 2022, Oct 2023, Jan 2025 rules; the Jan 2025 'AI Diffusion' framework was announced rescinded in May 2025 and replaced, see notes); thresholds are set relative to current frontier chips so they lag technology; circumvention via smuggling, cloud access and chip aggregation is documented.",
+      "after": "Export-control rules have changed since the cited text. Current licensing requirements depend on the applicable rules, destination and end use.",
+      "uid": "record-63",
+      "field": "limit"
+    },
+    {
+      "sheet": "Red lines (precedents)",
+      "cell": "J66",
+      "before": "Active",
+      "after": "Historical provision: February 2025 text; current applicability not verified",
+      "uid": "record-63",
+      "field": "status"
+    },
+    {
+      "sheet": "Red lines (precedents)",
+      "cell": "AH66",
+      "before": "Parent rule: the licence requirement in 15 CFR 742.6(a)(6)(iii) (own row). ECCN 3A090 was created by 87 FR 62186 (published 13 Oct 2022; Supp. No. 1 to Part 774 amendments effective 7 and 21 Oct 2022 per GovInfo), using a bits x TOPS metric; replaced by the TPP metric in 88 FR 73458 (25 Oct 2023, effective 17 Nov 2023), which set the 4800 / 1600+5.92 values; further amended by 90 FR 4544 'Framework for Artificial Intelligence Diffusion' (15 Jan 2025) and the 14 Feb 2025 correction quoted. BIS announced rescission of the AI Diffusion framework in May 2025 (law-firm summaries only; no Federal Register rescission text fetched - UNKNOWN - check the current eCFR 3A090 text directly). Confidence Medium because the quotation comes from a Feb 2025 Federal Register republication rather than the live eCFR text, which could not be fetched to Category 3. Thresholds unchanged as of 2 Oct 2026 (TPP 4800; TPP 1600 + density 5.92; 3A090.b bands 2400-4800 & 1.6-5.92 and 1600+ & 3.2-5.92). Later rules 91 FR 1684 (15 Jan 2026, China/Macau review policy) and 91 FR 43034 (14 Jul 2026, UAE treatment) did not change the thresholds. [Binding status supplied by lead coder: the research pass left the field empty.] [Field detail - Before/after harm: controls access to compute before any misuse; justified by anticipated military/AI end uses]",
+      "after": "Historical quotation: ECCN 3A090.a as republished on 14 February 2025, 90 FR 9604. BIS announced on 12 May 2025 that the AI Diffusion rule would not be enforced and that a replacement rule would follow. This collection does not establish the subsequent replacement or current licensing requirements. Source: https://media.bis.gov/sites/default/files/documents/05.07%20Recission%20of%20AI%20Diffusion%20Press%20Release.pdf. Technical thresholds are retained as a dated historical example, not current compliance guidance.",
+      "uid": "record-63",
+      "field": "notes"
+    },
+    {
+      "sheet": "Red lines (precedents)",
+      "cell": "AC11",
+      "before": "A categorical ban paired with a tightly numbered exception (two sites, 100 launchers each), so the line is clear but not absolute; verification by each side's own means; a standing joint body for compliance questions",
+      "after": "The original 1972 treaty permitted two deployment areas per party; the 1974 Protocol reduced this to one. The treaty paired a prohibition with defined exceptions, national monitoring and a joint body for compliance questions.",
+      "uid": "record-08",
+      "field": "transfer"
+    },
+    {
+      "sheet": "Red lines (precedents)",
+      "cell": "AD11",
+      "before": "same as above",
+      "after": "This bilateral arrangement relied on monitoring physical military infrastructure; monitoring AI activities would require different evidence.",
+      "uid": "record-08",
+      "field": "limit"
+    },
+    {
+      "sheet": "Red lines (precedents)",
+      "cell": "AH11",
+      "before": null,
+      "after": "\nClarification approved 3 December 2026: distinguish the original 1972 arrangement from the 1974 Protocol. Source: https://history.state.gov/historicaldocuments/frus1981-88v44p1/d74 . Historical status: the United States withdrew in June 2002. Source: https://2009-2017.state.gov/t/avc/trty/101888.htm",
+      "uid": "record-08",
+      "field": "notes"
+    },
+    {
+      "sheet": "Red lines (precedents)",
+      "cell": "E16",
+      "before": "No heritable (germline) modification of the human genome",
+      "after": "No intervention aimed at modifying the genome of descendants",
+      "uid": "record-13",
+      "field": "title"
+    },
+    {
+      "sheet": "Red lines (precedents)",
+      "cell": "AC16",
+      "before": "Drafting a categorical line around irreversibility and effect on future generations rather than around a technology per se; coupling a ban (heritable) with a purpose-gate (preventive/diagnostic/therapeutic) in one article; regional treaty open to non-member accession",
+      "after": "Article 13 combines a restriction on the aim of modifying descendants’ genomes with a purpose condition: genome-modifying interventions must be for preventive, diagnostic or therapeutic purposes.",
+      "uid": "record-13",
+      "field": "transfer"
+    },
+    {
+      "sheet": "Red lines (precedents)",
+      "cell": "AD17",
+      "before": "Intent is observable in IVF (clinical records, licensing) in a way that is harder for AI training runs; the ban was only acceptable because states with permissive regimes stayed outside the treaty - it codified a pre-existing divergence rather than converting anyone",
+      "after": "The Convention binds its States Parties; this dataset does not establish whether the prohibition changed national policies.",
+      "uid": "record-14",
+      "field": "limit"
+    },
+    {
+      "sheet": "Red lines (precedents)",
+      "cell": "A34",
+      "before": "RL-06-0",
+      "after": "RL-06-09",
+      "uid": "record-31",
+      "field": "id"
+    },
+    {
+      "sheet": "Red lines (precedents)",
+      "cell": "A35",
+      "before": "RL-06-04",
+      "after": "RL-06-10",
+      "uid": "record-32",
+      "field": "id"
+    },
+    {
+      "sheet": "Verification log",
+      "cell": "A52",
+      "before": "RL-06-04",
+      "after": "RL-06-10"
+    },
+    {
+      "sheet": "For Institution Tracker",
+      "cell": "D45",
+      "before": "RL-06-03, RL-06-04",
+      "after": "RL-06-03, RL-06-10"
+    }
+  ],
+  "identityNote": "Existing record-xx URLs are unchanged. RL-06-04 remains the Nuremberg withdrawal record. New IDs 09 and 10 avoid existing IDs 05–08 on excluded source rows. Original imports remain under raw in atlas.json."
+}

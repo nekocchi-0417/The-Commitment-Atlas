@@ -5,6 +5,10 @@ export function validateInstitutionalData(D,H){
  for(const[name,key]of [['orgs','ID'],['profiles','ID'],['clauses','RL_ID'],['evidence','RL_ID'],['instruments','Instrument_ID']])unique(D[name],key,name);
  const orgs=new Set(D.orgs.map(r=>r.ID)),ins=new Set(D.instruments.map(r=>r.Instrument_ID)),clauses=new Set(D.clauses.map(r=>r.RL_ID)),ev=new Set(D.evidence.map(r=>r.RL_ID)),historical=new Set(H.records.map(r=>r.uid));
  for(const r of D.profiles)if(!orgs.has(r.ID))fail('profile without register entry '+r.ID);
+ if(D.meta.profileSource?.sheet!=='Dashboard data')fail('unexpected institutional profile source');
+ const profileFields=new Set(['row','sheet',...Object.values(D.meta.profileSource.columns)]);
+ for(const r of D.profiles){if(r.sheet!=='Dashboard data')fail('profile from excluded source '+r.ID);for(const key of Object.keys(r))if(!profileFields.has(key))fail('unapproved profile field '+key);}
+ if(Object.keys(D.editorialSummaries).length)fail('institutional summaries must not reintroduce excluded research');
  for(const r of D.clauses)if(!ins.has(r.Instrument_ID))fail('clause without instrument '+r.RL_ID);
  for(const r of D.orgLinks)if(!orgs.has(r.Org_ID)||!ins.has(r.Instrument_ID))fail('broken source association');
  const pairs=D.orgLinks.map(r=>r.Org_ID+'|'+r.Instrument_ID+'|'+r.Link_Type);if(new Set(pairs).size!==pairs.length)fail('duplicate source association');

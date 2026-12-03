@@ -14,7 +14,7 @@ const T=context.window.ATLAS;
 function route(hash){context.location.hash=hash;T.render();return el('#main').innerHTML;}
 function action(action,extra={}){for(const fn of events.get('click')||[])fn({target:{closest:s=>s==='[data-action]'?{dataset:{action,...extra}}:null}});}
 function assertClean(html){assert(!/undefined(?! term)|\[object Object\]|NaN/.test(html),html.match(/.{0,100}(?:undefined|NaN|\[object Object\]).{0,100}/)?.[0]);assert(!/worksheet|workbook|RedLines_Master|Evidence_Full|Human_Signoff|Double_Coded|midterm/i.test(html),html.match(/.{0,90}(?:worksheet|workbook|RedLines_Master|Evidence_Full|Human_Signoff|Double_Coded|midterm).{0,120}/i)?.[0]);}
-const home=route('#home');assert(home.includes('Read the report'));assert(home.includes(H.meta.paper));assert.equal(T.sectorMatrix.length,6);assert.equal(T.matrixColumns.length,4);assert(home.includes('not sector ratings'));assert(!home.includes('treaty-chart'));assert(home.includes('32'));assert(home.includes('93'));assert(home.includes('38'));assert(home.includes('Global Call for AI Red-lines'));assert(home.includes('22 September 2025'));assert(!home.includes('hero-context'));assert(!home.includes('Launch announcement'));
+const home=route('#home');assert(home.includes('Read the report'));assert(home.includes(H.meta.paper));assert.equal(T.sectorMatrix.length,6);assert.equal(T.matrixColumns.length,4);assert(home.includes('not sector ratings'));assert(!home.includes('treaty-chart'));assert(home.includes('32'));assert(home.includes('93'));assert(home.includes('38'));assert(home.includes('Global Call for AI Red Lines'));assert(home.includes('22 September 2025'));assert(!home.includes('hero-context'));assert(!home.includes('Launch announcement'));
 const ids=new Set();
 for(const row of T.sectorMatrix){assert(H.sectors.some(x=>x.id===row.sector));assert.equal(row.cells.length,4);row.cells.forEach((c,i)=>{const id=row.sector+'-'+T.matrixColumns[i].id;assert(!ids.has(id));ids.add(id);assert(T.matrixStatus[c.status]);assert(c.basis&&c.limit&&c.refs.length);for(const ref of c.refs)assert(H.records.some(r=>r.uid===ref&&r.sector===row.sector));const html=T.matrixDetailHTML(id);assertClean(html);assert(html.includes('Supporting records'));assert(html.includes('Suggest a correction'));route('#home?cell='+id);assert(el('#detail-dialog').open);assert.equal(el('#detail-content').innerHTML,html);T.closeDetail();assert(!el('#detail-dialog').open);assert(!context.location.hash.includes('cell='));});}
 route('#home?cell=invalid');assert(!el('#detail-dialog').open);assert(!context.location.hash.includes('cell='));
@@ -28,14 +28,24 @@ route('#data?collection=all');assert.equal(T.filtered().length,125);
 for(const s of H.sectors){route('#data?sector='+s.id);assert.equal(T.filtered().length,s.count);}
 route('#data?q=consent');assert(T.filtered().length>0);assert(T.filtered().every(r=>JSON.stringify(r).toLowerCase().includes('consent')));
 route('#data?q=no-match-xyz987');assert.equal(T.filtered().length,0);assert(el('#main').innerHTML.includes('No results match'));
-route('#data?collection=AI&sector=01');assert.equal(T.filtered().length,0);
+route('#data?collection=AI&sector=01');assert.equal(T.filtered().length,93);
 T.filter('collection','Historical');assert.equal(T.filtered().length,32);assert(!context.location.hash.includes('sector='));
 route('#data?collection=AI&force=Proposal');assert.equal(T.filtered().length,93);assert(!T.readState().p.has('force'));assert(!el('#main').innerHTML.includes('Filter by legal force'));
 route('#data?view=institutions');assert.equal(T.filtered().length,38);
 route('#data?view=institutions&coverage=all');assert.equal(T.filtered().length,162);
 route('#data?view=institutions&coverage=all&q=FATF');assert.equal(T.filtered().length,1);
-for(const r of [...T.rules,...T.orgs]){const html=T.detailHTML(r);assertClean(html);assert(html.includes('id="detail-title"'));assert(html.includes('Read source document')||html.includes('Institution website')||html.includes('Source link unavailable'));}
-const unresolved=T.detailHTML(T.rules.find(r=>r.id==='EU-AIA-2024__Art24-2'));assert(unresolved.includes('Quotation pending review'));assert(!unresolved.includes('shall immediately take the necessary corrective actions'));
+for(const r of [...T.rules,...T.orgs]){const html=T.detailHTML(r);assertClean(html);assert(html.includes('id="detail-title"'));assert(html.includes('Read source document')||html.includes('Institution website')||html.includes('Wikipedia overview')||html.includes('Source link unavailable'));}
+const verified=T.rules.find(r=>r.id==='EU-AIA-2024__Art24-2');const verifiedHTML=T.detailHTML(verified);assert(!verifiedHTML.includes('Quotation pending review'));assert(!verifiedHTML.includes('shall immediately take the necessary corrective actions'));assert.equal(verified.quote,"Where a distributor considers or has reason to consider, on the basis of the information in its possession, that a high-risk AI system is not in conformity with the requirements set out in Section 2, it shall not make the high-risk AI system available on the market until the system has been brought into conformity with those requirements.");assert.equal(verified.source,'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-24');
+// Historical revisions retain bookmarked identities and quoted evidence.
+assert.equal(new Set(H.records.map(r=>r.id)).size,H.records.length);
+assert.equal(H.records.find(r=>r.uid==='record-31').id,'RL-06-09');
+assert.equal(H.records.find(r=>r.uid==='record-32').id,'RL-06-10');
+const abm=T.detailHTML(T.rules.find(r=>r.id==='record-08'));
+assert(abm.includes('1974 Protocol reduced this to one'));assert(abm.includes('no longer in force'));assert(!abm.includes('same as above'));
+const chips=T.detailHTML(T.rules.find(r=>r.id==='record-63'));
+assert(chips.includes('Historical provision: February 2025 text'));assert(chips.includes('destination and end use'));assert(!chips.includes('rescinded in May 2025 and replaced'));
+const oviedo=T.rules.find(r=>r.id==='record-13');assert.equal(oviedo.requirement,'No intervention aimed at modifying the genome of descendants');assert(oviedo.ai.includes('preventive, diagnostic or therapeutic'));
+assert(T.detailHTML(T.rules.find(r=>r.id==='record-14')).includes('does not establish whether the prohibition changed national policies'));
 // Parked comparison links resolve to ordinary results, including old routes.
 for(const h of ['#data?compare=record-01,record-02','#data?compare=unknown','#data?view=institutions&compare=A201,A202']){const html=route(h);assert(html.includes('Data dashboard'));assert(!html.includes('compare-table'));assert(!T.readState().p.has('compare'));}
 route('#data?sector=01&page=2&record=record-02');assert(el('#detail-dialog').open);T.closeDetail();assert(!el('#detail-dialog').open);assert(context.location.hash.includes('sector=01'));assert(context.location.hash.includes('page=2'));assert(!context.location.hash.includes('record='));assert.equal(context.document.body.style.overflow,'');
@@ -48,7 +58,7 @@ route('#institutions?view=compare&ids=A201,A202');assert(el('#main').innerHTML.i
 route('#sector/06?tab=history');assert.equal(T.filtered().length,6);
 for(const r of ['timeline','lessons','compare','sectors'])assert(route('#'+r).includes('Data dashboard'));
 for(const r of ['#home','#methods','#about','#resources','#data','#data?collection=AI','#data?view=institutions'])assertClean(route(r));
-const method=route('#methods');assert(method.includes('structured spreadsheets'));assert(method.includes('AI was used to assist with sourcing data'));assert(!method.includes('AI assistance also supported'));assert(!method.includes('Reading the atlas'));assert(method.includes('<details class="limitations section"><summary>Limitations</summary>'));assert(method.indexOf('<summary>Limitations</summary>')>method.indexOf('Complementary resources'));assert(method.includes('not a complete inventory'));
+const method=route('#methods');assert(method.includes('structured spreadsheets'));assert(method.includes('AI was used to assist with sourcing data'));assert(!method.includes('AI assistance also supported'));assert(!method.includes('Reading the atlas'));assert(!method.includes('<summary>Limitations</summary>'));assert(method.includes('Review depth varies, so consult the cited primary documents'));assert(method.indexOf('Review depth varies')>method.indexOf('Research process'));assert(method.indexOf('Review depth varies')<method.indexOf('How to read the mechanism map'));assert(method.includes('not a complete inventory'));
 assert(method.includes('Complementary resources'));assert.equal(route('#resources'),method);assert(!method.includes('Research paper'));assert(!method.includes('arxiv.org'));assert(!method.includes('carnegieendowment.org'));assert.equal(T.resources.length,8);assert(T.resources.every(r=>r.url.startsWith('https://')));
 assert(method.includes('MIT AI Risk Initiative'));assert(method.includes('Shanghai AI Laboratory'));assert(method.includes('Manually checked the data'));assert(!method.includes('Compare and interpret'));
 for(const record of [...T.rules,...T.orgs]){const u=new URLSearchParams(T.correctionURL(record).split('?')[1]);assert.equal(u.get('template'),'dataset-correction.yml');assert(u.get('item').startsWith(record.id+' — '));assert(u.get('page').includes('record='+record.id));assert(T.detailHTML(record).includes('Suggest a correction'));assert(!T.detailHTML(record).includes('Opens a public GitHub form'));}
@@ -62,8 +72,41 @@ route('#data?view=institutions&coverage=all&q=FATF');T.exportCSV();csv=await blo
 T.theme('dark');assert.equal(el('html').dataset.theme,'dark');T.theme('light');assert.equal(el('html').dataset.theme,'light');
 const shell=fs.readFileSync(new URL('../dist/index.html',import.meta.url),'utf8');assert(shell.includes('Research by:'));assert(shell.includes('(Red-lines)'));assert(!shell.includes('Version 2'));assert(shell.includes('Sakshi Chaubey &amp; Nnenna Mazi (Institutional models)'));assert(shell.includes('Mentored by:</strong> Aryan Agarwal'));
 const bundle=fs.readFileSync(new URL('../output/commitment-atlas.html',import.meta.url),'utf8');assert(!bundle.includes('src="app.js"'));assert(!bundle.includes('href="styles.css"'));assert(!bundle.includes('window.INSTITUTIONS='));assert(bundle.includes('window.ATLAS='));
-console.log('Checks passed: 125 provisions, 162 institutions, six-sector totals, all detail views, parked controls, filters, 24 traceable matrix cells and public correction forms, About profiles, legacy links, quote mismatch guard, exports, escaping and standalone bundle.');
+console.log('Checks passed: 125 provisions, 162 institutions, six-sector totals, all detail views, parked controls, filters, 24 traceable matrix cells and public correction forms, About profiles, legacy links, verified Article 24(2) quotation, exports, escaping and standalone bundle.');
 
 for(const h of ['#home','#about','#data','#data?collection=AI','#data?view=institutions'])assert(!/data-action="(?:share|add|clear)"|data-select|data-replace|compare-tray|Copy (?:example|comparison) link|Compare selected/.test(route(h)));
 for(const r of [...T.rules,...T.orgs])assert(!/Add to comparison|Copy example link|Compare:/.test(T.detailHTML(r)));
 if(process.env.ATLAS_AUDIT_OUTPUT)fs.writeFileSync(process.env.ATLAS_AUDIT_OUTPUT,JSON.stringify({rules:T.rules,orgs:T.orgs,brief:T.brief,orgBrief:T.orgBrief,official:T.official,sourceOverrides:T.sourceOverrides,sectorMatrix:T.sectorMatrix,matrixColumns:T.matrixColumns,resources:T.resources,team:T.team,pages:{home:T.home(),methods:T.methods(),about:T.about()},details:[...T.rules,...T.orgs].map(r=>({id:r.id,html:T.detailHTML(r)}))},null,2));
+
+// Institution display and exports use Dashboard data without deep-dive fallbacks.
+assert.equal(Object.keys(T.orgBrief).length,0);
+for(const p of D.profiles){
+ const r=T.orgs.find(r=>r.id===p.ID);
+ assert.equal(r.profile.sheet,'Dashboard data');
+ assert.equal(r.force,p['Binding?']);
+ assert.equal(r.check,p.Verification);
+ assert.equal(r.response,p['Enforcement mechanisms']);
+ assert.equal(r.ai,p['Could it enforce AI red lines?']);
+ assert.equal(r.limit,'');
+ const html=T.detailHTML(r);
+ assert(!html.includes('Structure and funding'));
+ assert(!html.includes('Constraints identified in the research'));
+}
+for(const f of ['../dist/institutional-data.json','../dist/institutional-data.js']){
+ const text=fs.readFileSync(new URL(f,import.meta.url),'utf8');
+ assert(!text.includes('Sakshis Deep Dive'));
+ for(const k of ['Funding','Where enforcement works or falters','Analysis: What parts are helpful for an AI Red Lines organisation?'])assert(!text.includes(JSON.stringify(k)+':'));
+}
+console.log('Dashboard data profile-source checks passed for all 38 institutions.');
+
+// Search covers locators and displayed mechanism fields without crossing collections silently.
+route('#data?collection=AI&q='+encodeURIComponent('EU AI Act article 24(2)'));assert(T.filtered().some(r=>r.id==='EU-AIA-2024__Art24-2'));
+route('#data?q=Seoul');assert.equal(T.filtered().length,0);
+route('#data?q=sanction');assert(T.filtered().some(r=>r.response?.toLowerCase().includes('sanction')));
+route('#data?sector=ai');assert.equal(T.filtered().length,32);
+for(const r of [...T.rules,...T.orgs]){const html=T.detailHTML(r);assert(!html.includes('Not established in this collection.'));if(!String(r.check||'').trim())assert(!html.includes('<dt>Who checks?</dt>'));if(!String(r.response||'').trim())assert(!html.includes('<dt>What can follow?</dt>'));}
+assert(abm.includes('13 June 2002'));
+route('#data?collection=AI');T.exportCSV();csv=await blob.text();assert(csv.includes('source'));assert(csv.includes('Distributor must not make'));
+assert(!T.detailHTML(verified).split('</div>')[0].includes('24(2)'));
+assert(T.detailHTML(verified).includes('24(2)'));
+console.log('Review checks passed: locator search, compatible filters and omitted unassessed fields.');

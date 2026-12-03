@@ -11,13 +11,13 @@ Institutional source: `RedLines_Workbook_merged_with_Institution_Tracker (2).xls
 | JSON array | Source sheet | Key | Count |
 |---|---|---|---:|
 | orgs | Field Mapping | ID | 162 |
-| profiles | Sakshis Deep Dive | ID | 38 |
+| profiles | Dashboard data | ID | 38 |
 | clauses | RedLines_Master | RL_ID | 93 |
 | evidence | Evidence_Full | RL_ID | 93 |
 | instruments | Instruments | Instrument_ID | 56 |
 | orgLinks | Org_Links | Instrument_ID + Org_ID | 68 |
 
-Dashboard data repeats the 38 profile entries with some different wording. The app uses the deep-dive sheet as the canonical profile source; duplicates are not counted as additional studies. Formula results were read from cached workbook values without recalculation.
+Dashboard data is the canonical source for all 38 institutional profiles. Its 17 columns are imported directly with source row and sheet metadata. Missing profile fields are not filled from Sakshis Deep Dive. Deep-dive-only fields, including Funding and the separate AI-lessons analysis, are excluded from source JSON and public bundles. Institutional identity, mandate and website URLs continue to use Field Mapping. AI clauses, evidence and instruments retain their own source sheets. Formula results were read from cached workbook values without recalculation.
 
 The three Institutional Models Working Doc PDFs informed interpretation. Their content is not automatically treated as equivalent to a clause-level primary source.
 
@@ -29,6 +29,6 @@ The three Institutional Models Working Doc PDFs informed interpretation. Their c
 - There are 124 register-only entries. Missing profiles do not imply missing powers. The 38 supplied detailed profiles are not coverage of every institution selected for further study.
 - The 68 institution–instrument associations indicate issuing or contextual relationships, not enforcement powers. Associated counts overlap.
 - Nineteen historical–institution links are editorial proposals, pending research review. Verification, coordination, administrative support and enforcement remain distinct roles.
-- Original analytical text and source classifications remain available in JSON. Current display qualifications do not silently overwrite the original research record.
+- Dashboard data wording and source classifications remain available in JSON. Excluded deep-dive-only material is not retained in public JSON. Historical record editorial qualifications preserve their own documented source lineage.
 
 No exhaustive current-source legal or institutional audit has been performed. Known presentation corrections and remaining checks are recorded in AUDIT-NOTES.md.

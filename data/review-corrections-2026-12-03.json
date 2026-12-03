@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-03",
+  "scope": "Conservative display corrections from review run 1. Original imported raw records are retained. No source workbook was overwritten.",
+  "changes": [
+    {
+      "record": "record-42",
+      "sourceRow": 45,
+      "field": "pinpoint",
+      "before": "Part I, Section A ('Limits and minima'), paragraph 50, p. 12 (bullets flattened into one quotation). Equivalent consolidated provision: Basel Framework CAP10.1-10.2 (not fetched - JS-rendered page).",
+      "after": "Part I, Section A (Limits and minima), paragraph 50, p. 12",
+      "reason": "Remove internal fetch and formatting notes; retain the imported citation without asserting a new page-number audit.",
+      "source": ""
+    },
+    {
+      "record": "record-32",
+      "sourceRow": 35,
+      "field": "pinpoint",
+      "before": "Declaration of Helsinki (2024 revision), para 25 (full paragraph), under 'Informed Consent'",
+      "after": "Declaration of Helsinki (2024 revision), para 25, under 'Free and Informed Consent'",
+      "reason": "Match the heading in the 2024 WMA text.",
+      "source": "https://www.wma.net/policies-post/wma-declaration-of-helsinki/"
+    },
+    {
+      "record": "record-06",
+      "sourceRow": 9,
+      "field": "pinpoint",
+      "before": "Para. 3.14 (definition); Table II (values: Pu 8 kg; U-233 8 kg; HEU (U-235 >= 20%) 25 kg U-235; U (U-235 < 20%) 75 kg U-235; Th 20 t)",
+      "after": "IAEA Safeguards Glossary (2001 edition), Para. 3.14 (definition); Table II (values: Pu 8 kg; U-233 8 kg; HEU (U-235 >= 20%) 25 kg U-235; U (U-235 < 20%) 75 kg U-235; Th 20 t)",
+      "reason": "Make the cited historical edition explicit; do not silently substitute the 2022 numbering.",
+      "source": ""
+    },
+    {
+      "record": "record-29",
+      "sourceRow": 32,
+      "field": "verifier",
+      "before": "No veriifcation body",
+      "after": "No verification body",
+      "reason": "Correct spelling only; no new claim."
+    }
+  ]
+}
