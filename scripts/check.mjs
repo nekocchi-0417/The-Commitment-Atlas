@@ -15,7 +15,7 @@ function route(hash){context.location.hash=hash;T.render();return el('#main').in
 function action(action,extra={}){for(const fn of events.get('click')||[])fn({target:{closest:s=>s==='[data-action]'?{dataset:{action,...extra}}:null}});}
 function assertClean(html){assert(!/undefined(?! term)|\[object Object\]|NaN/.test(html),html.match(/.{0,100}(?:undefined|NaN|\[object Object\]).{0,100}/)?.[0]);assert(!/worksheet|workbook|RedLines_Master|Evidence_Full|Human_Signoff|Double_Coded|midterm/i.test(html),html.match(/.{0,90}(?:worksheet|workbook|RedLines_Master|Evidence_Full|Human_Signoff|Double_Coded|midterm).{0,120}/i)?.[0]);}
 const home=route('#home');assert(home.includes('Read the report'));assert(home.includes(H.meta.paper));assert.equal((home.match(/class="bar-row"/g)||[]).length,6);assert(home.includes('32'));assert(home.includes('93'));assert(home.includes('38'));
-assert.equal((el('#navigation').innerHTML.match(/<a /g)||[]).length,4);
+assert.equal((el('#navigation').innerHTML.match(/<a /g)||[]).length,3);
 for(const r of ['data','methods','resources'])assert(route('#'+r).includes('<h1>'));
 route('#data');assert.equal(T.filtered().length,32);assert.equal((el('#main').innerHTML.match(/class="data-card"/g)||[]).length,6);
 route('#data?collection=AI');assert.equal(T.filtered().length,93);
@@ -50,7 +50,7 @@ route('#sector/06?tab=history');assert.equal(T.filtered().length,6);
 for(const r of ['timeline','lessons','compare','sectors'])assert(route('#'+r).includes('Data dashboard'));
 for(const r of ['#home','#methods','#resources','#data','#data?collection=AI','#data?view=institutions'])assertClean(route(r));
 const method=route('#methods');assert(method.includes('structured spreadsheets'));assert(method.includes('AI assistance'));assert(method.includes('not a complete inventory'));
-assert.equal(T.resources.length,6);assert(T.resources.every(r=>r.url.startsWith('https://')));
+assert(method.includes('Complementary resources'));assert.equal(route('#resources'),method);assert(!method.includes('Research paper'));assert(!method.includes('arxiv.org'));assert(!method.includes('carnegieendowment.org'));assert.equal(T.resources.length,4);assert(T.resources.every(r=>r.url.startsWith('https://')));
 // Attribute injection is escaped; unknown filters produce a recoverable empty state.
 route('#data?q='+encodeURIComponent('\"><img src=x onerror=alert(1)>'));assert(!el('#main').innerHTML.includes('<img src=x'));assert(el('#main').innerHTML.includes('&lt;img'));
 route('#data?sector=03');T.exportCSV();let csv=await blob.text();assert(csv.includes('heritable genetic change'));assert(!csv.includes('Non-Proliferation'));assert.equal(el('download').download,'commitment-atlas-red-lines.csv');
