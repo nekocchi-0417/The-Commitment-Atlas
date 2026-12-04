@@ -1,15 +1,15 @@
-# The Commitment Atlas
+# Red Lines Observatory
 
 Historical precedents for AI commitments, red-lines and enforceable standards.
 
 [Live dashboard](https://nekocchi-0417.github.io/The-Commitment-Atlas/) · [SPAR project](https://sparai.org/projects/f26/reciOUKjBN75LBbF2/) · [Report](https://docs.google.com/document/d/12k_QykMqg8Ruc9hrLZr95Tk0RQXizMHS4BE5QfT7ZWM/edit?usp=sharing)
 
-## Use the atlas
+## Use the observatory
 
 - **Home:** purpose and a six-sector mechanism matrix. Select a cell to inspect its evidence and limitations.
 - **Data dashboard:** search historical provisions, AI clauses and institutions; inspect sources and export filtered results.
 - **Methodology:** definitions, research process with a short paragraph on how to interpret the evidence, correction form and complementary resources.
-- **About:** SPAR project, two researcher pairs and a separate Mentor row; biographies and photos are placeholders.
+- **About:** SPAR project, a Mentor row above two researcher pairs; biographies and photos are placeholders.
 
 The strongest current use is finding and inspecting a precedent while developing or reviewing a governance proposal. The site does not rank sectors, estimate enforcement effectiveness, or provide a validated mapping from each AI commitment to a historical model. See [PARKING-LOT.md](PARKING-LOT.md) for user flows and remaining gaps.
 
@@ -36,7 +36,7 @@ node scripts/build.mjs
 node scripts/check.mjs
 ```
 
-`dist/index.html`, `dist/styles.css` and `dist/app.js` define the interface. The build regenerates data assets from `data/`, validates joins, and creates a standalone `output/commitment-atlas.html`. GitHub Pages runs the build and checks before deployment. Automated checks cover all 287 card detail views, 24 matrix cells, source references, correction links, filters, exports, legacy routes, escaping and dialog navigation. Browser checks are separate.
+`dist/index.html`, `dist/styles.css` and `dist/app.js` define the interface. The build regenerates data assets from `data/`, validates joins, and creates a standalone `output/red-lines-observatory.html`. GitHub Pages runs the build and checks before deployment. Automated checks cover all 287 card detail views, 24 matrix cells, source references, correction links, filters, exports, legacy routes, escaping and dialog navigation. Browser checks are separate.
 
 The unused legacy institutional renderer and stylesheet have been removed. Comparisons and copy-link controls remain parked. `.openai/hosting.json` is legacy hosting metadata; its project identifier is not a credential. No licence has yet been selected for original project code or analysis; third-party quotations retain their own rights.
 

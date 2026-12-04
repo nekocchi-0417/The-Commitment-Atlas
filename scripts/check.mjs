@@ -67,11 +67,11 @@ for(const raw of H.records)assert.equal(T.rules.find(x=>x.id===raw.uid).quote,ra
 const form=fs.readFileSync(new URL('../.github/ISSUE_TEMPLATE/dataset-correction.yml',import.meta.url),'utf8');for(const id of ['item','page','evidence','change'])assert(form.includes('id: '+id));
 // Attribute injection is escaped; unknown filters produce a recoverable empty state.
 route('#data?q='+encodeURIComponent('\"><img src=x onerror=alert(1)>'));assert(!el('#main').innerHTML.includes('<img src=x'));assert(el('#main').innerHTML.includes('&lt;img'));
-route('#data?sector=03');T.exportCSV();let csv=await blob.text();assert(csv.includes('heritable genetic change'));assert(!csv.includes('Non-Proliferation'));assert.equal(el('download').download,'commitment-atlas-red-lines.csv');
-route('#data?view=institutions&coverage=all&q=FATF');T.exportCSV();csv=await blob.text();assert(csv.includes('FATF'));assert(!csv.includes('IAEA'));assert.equal(el('download').download,'commitment-atlas-institutions.csv');
+route('#data?sector=03');T.exportCSV();let csv=await blob.text();assert(csv.includes('heritable genetic change'));assert(!csv.includes('Non-Proliferation'));assert.equal(el('download').download,'red-lines-observatory-red-lines.csv');
+route('#data?view=institutions&coverage=all&q=FATF');T.exportCSV();csv=await blob.text();assert(csv.includes('FATF'));assert(!csv.includes('IAEA'));assert.equal(el('download').download,'red-lines-observatory-institutions.csv');
 T.theme('dark');assert.equal(el('html').dataset.theme,'dark');T.theme('light');assert.equal(el('html').dataset.theme,'light');
 const shell=fs.readFileSync(new URL('../dist/index.html',import.meta.url),'utf8');assert(shell.includes('Research by:'));assert(shell.includes('(Red-lines)'));assert(!shell.includes('Version 2'));assert(shell.includes('Sakshi Chaubey &amp; Nnenna Mazi (Institutional models)'));assert(shell.includes('Mentored by:</strong> Aryan Agarwal'));
-const bundle=fs.readFileSync(new URL('../output/commitment-atlas.html',import.meta.url),'utf8');assert(!bundle.includes('src="app.js"'));assert(!bundle.includes('href="styles.css"'));assert(!bundle.includes('window.INSTITUTIONS='));assert(bundle.includes('window.ATLAS='));
+const bundle=fs.readFileSync(new URL('../output/red-lines-observatory.html',import.meta.url),'utf8');assert(!bundle.includes('src="app.js"'));assert(!bundle.includes('href="styles.css"'));assert(!bundle.includes('window.INSTITUTIONS='));assert(bundle.includes('window.ATLAS='));
 console.log('Checks passed: 125 provisions, 162 institutions, six-sector totals, all detail views, parked controls, filters, 24 traceable matrix cells and public correction forms, About profiles, legacy links, verified Article 24(2) quotation, exports, escaping and standalone bundle.');
 
 for(const h of ['#home','#about','#data','#data?collection=AI','#data?view=institutions'])assert(!/data-action="(?:share|add|clear)"|data-select|data-replace|compare-tray|Copy (?:example|comparison) link|Compare selected/.test(route(h)));
@@ -127,3 +127,7 @@ const npt=T.rules.find(r=>r.id==='record-01');
 assert(!npt.limit.includes('China'));assert(npt.limit.includes('Incentives to share'));
 route('#data?q=NPT');T.exportCSV();csv=await blob.text();assert(csv.includes('Incentives to share'));assert(!csv.includes('similar to what China'));
 console.log('Approved #2 and #5 checks passed: search handoff, filters, NPT display and export.');
+
+assert(about.indexOf('id="mentor-title"')<about.indexOf('id="team-title"'));
+assert(shell.includes('<title>Red Lines Observatory</title>'));
+for(const page of [shell,T.home(),T.about(),T.methods()])assert(!page.includes('The Commitment Atlas'));
