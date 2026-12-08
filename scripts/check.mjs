@@ -20,7 +20,14 @@ for(const row of T.sectorMatrix){assert(H.sectors.some(x=>x.id===row.sector));as
 route('#home?cell=invalid');assert(!el('#detail-dialog').open);assert(!context.location.hash.includes('cell='));
 route('#home?cell=01-trigger');route('#data?sector=01&record=record-06');assert(el('#detail-content').innerHTML.includes('significant'));assert(el('#detail-dialog').open);T.closeDetail();
 assert.equal((el('#navigation').innerHTML.match(/<a /g)||[]).length,4);
-const about=route('#about');assert.equal(T.team.length,5);assert.equal((about.match(/Biography to come/g)||[]).length,5);assert(about.includes('id="mentor-title">Mentor'));assert(!about.includes('team-role'));assert(about.indexOf('Zhang Yue')<about.indexOf('Shagufta Sen'));assert(about.indexOf('Sakshi Chaubey')<about.indexOf('Nnenna Mazi'));assert(about.includes('https://sparai.org/projects/f26/reciOUKjBN75LBbF2/'));
+const about=route('#about');assert.equal(T.team.length,5);for(const person of T.team){
+ const card=about.split('<article class="team-card">').slice(1).map(s=>s.split('</article>')[0]).find(s=>s.includes('<h3>'+person.name+'</h3>'));
+ assert(card,person.name);
+ const marker={'Shagufta Sen':'University of Delhi','Sakshi Chaubey':'Women Who Do Data'}[person.name];
+ if(marker){assert(card.includes(marker));assert(!card.includes('Biography to come.'));}
+ else assert(card.includes(person.bio||'Biography to come.'));
+}
+assert(about.includes('id="mentor-title">Mentor'));assert(!about.includes('team-role'));assert(about.indexOf('Zhang Yue')<about.indexOf('Shagufta Sen'));assert(about.indexOf('Sakshi Chaubey')<about.indexOf('Nnenna Mazi'));assert(about.includes('https://sparai.org/projects/f26/reciOUKjBN75LBbF2/'));
 for(const r of ['data','methods','resources'])assert(route('#'+r).includes('<h1>'));
 route('#data');assert.equal(T.filtered().length,32);assert.equal((el('#main').innerHTML.match(/class="data-card"/g)||[]).length,6);
 route('#data?collection=AI');assert.equal(T.filtered().length,93);
