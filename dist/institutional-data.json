@@ -54,9 +54,9 @@
         "16": "Harm domain",
         "17": "Type of limit"
       },
-      "policy": "Institutional profiles use only this sheet. Do not fill missing values from the deep-dive sheet. Register identities and URLs still use Field Mapping."
+      "policy": "Institutional profiles use only this sheet. Do not fill missing values from the deep-dive sheet. Register identities and URLs still use Field Mapping. Source-checked amendments to imported cells are recorded in review-corrections-2026-12-08.json."
     },
-    "editorialRevision": "2026-12-03-dashboard-data-profiles"
+    "editorialRevision": "2026-12-08-teammate-corrections"
   },
   "orgs": [
     {
@@ -3009,7 +3009,7 @@
       "sheet": "Dashboard data",
       "ID": "A108",
       "Institution": "Zangger Committee",
-      "Structure": "- 39 members\n- Meets in Vienna; chaired by Denmark since 2015\n- Consensus; no secretariat",
+      "Structure": "- 39 members\n- Meets in Vienna; chaired by Denmark since 2015\n- Consensus; secretariat provided by the United Kingdom Mission to the United Nations Office at Vienna",
       "Level of impact": "- Global but limited membership; nuclear exports\n- Red line: no export of listed items without IAEA safeguards",
       "What works": "- Turns broad treaty language into a concrete 'Trigger List' published by the IAEA (https://zanggercommittee.org/)\n- Includes all nuclear-weapon states",
       "AI instruments": "No",
@@ -3387,7 +3387,7 @@
       "sheet": "Dashboard data",
       "ID": "A505",
       "Institution": "Quadripartite on One Health (FAO, UNEP, WHO, WOAH)",
-      "Structure": "- Four agencies under a 2022 memorandum\n- Joint plan of action 2022–2026; expert panel",
+      "Structure": "- Four agencies under a 2022 memorandum, renewed for 2025–2030\n- Joint plan of action originally 2022–2026, extended through 2029 (announced 14 August 2026); expert panel",
       "Level of impact": "- Global; human, animal, plant and environmental health",
       "What works": "- Coordination across agencies",
       "AI instruments": "No",

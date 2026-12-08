@@ -140,3 +140,15 @@ Following fellow review and explicit user approval, replaced only the source URL
 - Review #2: display an explicit link to search matches in the other red-line collection. Preserve the query, clear incompatible sector and pagination filters when following the link, and never switch collections automatically. Institution searches and the all-collections view are unchanged.
 - Review #5: replace record-01's unsupported China example with the approved country-neutral analogy limitation in displayed content and CSV export. The original imported source remains preserved for provenance.
 - No proposed institutional, legal-classification or quotation corrections are included in this release.
+
+## Teammate corrections — 8 December 2026
+
+Sakshi Chaubey flagged three issues; the project owner requested their correction. The official sources were checked on 8 December 2026.
+
+- Methodology: use Concordia AI's official v1.5 landing page instead of the direct PDF. Both were retrievable during the check, so the reported PDF failure was not reproduced as a persistent outage. The cited version remains v1.5.
+- Zangger Committee (A108, Dashboard data row 8, Structure): replace “no secretariat” with the UK Mission to the United Nations Office at Vienna. Add the official contact page to the profile's source links.
+- One Health Quadripartite (A505, Dashboard data row 26, Structure): retain the original 2022–2026 period and state its extension through 2029, announced by WHO on 14 August 2026. Distinguish the memorandum's renewed 2025–2030 term. Add WHO's announcement to the profile's source links.
+
+`data/review-corrections-2026-12-08.json` records exact before/after values and source URLs. The two corrected cells amend the imported website data; the original source workbook has not been edited. No other profile fields, dataset counts or review statuses were changed. The general snapshot date remains unchanged. Regenerate institutional JSON/JS assets and the standalone HTML through `scripts/build.mjs`; app/data cache versions were bumped together in the shell and standalone builder.
+
+Validation: `node scripts/build.mjs` and `node scripts/check.mjs` passed after these edits, including all provision and institution detail views, source/schema checks and the standalone bundle. Local visual preview was unavailable: loopback server binding was denied and the browser does not permit file URLs. No local visual-browser pass is claimed.

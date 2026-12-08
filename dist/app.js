@@ -14,6 +14,8 @@ const inst=id=>D.instruments.find(i=>i.Instrument_ID===id);
 const evidence=id=>D.evidence.find(e=>e.RL_ID===id);
 const profile=id=>D.profiles.find(p=>p.ID===id);
 const official={
+ A108:[['Zangger Committee: secretariat contact','https://zanggercommittee.org/contact-us.html']],
+ A505:[['One Health Joint Plan of Action: extension through 2029 (14 August 2026)','https://www.who.int/news/item/14-08-2026-quadripartite-collaboration-extends-the-one-health-joint-plan-of-action-to-2029']],
  A101:[['IAEA Statute, Article XII','https://www.iaea.org/about/statute']],
  A102:[['CTBT and Preparatory Commission','https://www.ctbto.org/our-mission/the-treaty']],
  A201:[['CWC Article VIII: the Organization','https://www.opcw.org/chemical-weapons-convention/articles/article-viii-organization'],['CWC Article XII: compliance measures','https://www.opcw.org/chemical-weapons-convention/articles/article-xii-measures-redress-situation-and-ensure-compliance']],
@@ -50,7 +52,7 @@ const resources=[
  {group:'Repositories & policy comparisons',type:'MIT AI Risk Initiative',title:'AI Risk Repository',url:'https://airisk.mit.edu/risks',description:'Explore a taxonomy and database of AI risks. Use it to clarify which risks a proposed red-line is intended to address.'},
  {group:'Repositories & policy comparisons',type:'Research dashboard',title:'AI Risk Observatory',url:'https://www.riskobservatory.ai/',description:'Tracks AI-related disclosures in UK public-company annual reports, adding a view of how organisations describe their exposure to AI risks.'},
  {group:'Repositories & policy comparisons',type:'Future of Life Institute',title:'Global Governance of AI',url:'https://global-governance.ai/',description:'Explore international governance initiatives and components of a possible AI treaty. A policy resource, not an adopted legal framework.'},
- {group:'Frameworks & discussion',type:'Shanghai AI Laboratory, in collaboration with Concordia AI',title:'Frontier AI Risk Management Framework · v1.5',url:'https://concordia-ai.com/wp-content/uploads/2026/02/Frontier-AI-Risk-Management-Framework-v1.5.pdf',description:'Guidance for developers on risk identification, thresholds, evaluation, mitigation and governance. A voluntary framework, not legislation.'},
+ {group:'Frameworks & discussion',type:'Shanghai AI Laboratory, in collaboration with Concordia AI',title:'Frontier AI Risk Management Framework · v1.5',url:'https://concordia-ai.com/research/frontier-ai-risk-management-framework-v1-5/',description:'Guidance for developers on risk identification, thresholds, evaluation, mitigation and governance. A voluntary framework, not legislation.'},
  {group:'Frameworks & discussion',type:'The Future Society · IASEAI workshop report',title:'Where Do We Draw the Line?',url:'https://thefuturesociety.org/wp-content/uploads/2026/05/IASEAI-report-3.pdf',description:'Tereza Zoumpalova’s March 2026 account of the TFS–CeSIA workshop on AI red-lines. Prepared in support of UNESCO; it does not represent official UNESCO policy.'},
  {group:'Frameworks & discussion',type:'OECD.AI Wonk · author commentary',title:'AI governance through global red lines can help prevent unacceptable risks',url:'https://oecd.ai/en/wonk/ai-governance-through-global-red-lines-can-help-prevent-unacceptable-risks',description:'Stuart Russell, Niki Iliadis, Tereza Zoumpalova and Charbel-Raphaël Segerie discuss international AI red-lines. The views are the authors’ and do not necessarily reflect OECD or GPAI positions.'}
 ];

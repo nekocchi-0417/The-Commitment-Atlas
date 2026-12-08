@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-08",
+  "reportedBy": "Sakshi Chaubey",
+  "scope": "Three corrections requested by the project owner. Update website profile cells and the Methodology resource link; preserve original imported values here. No source workbook was overwritten. Other profile fields and review statuses are unchanged.",
+  "changes": [
+    {
+      "record": "Methodology / Frameworks & discussion",
+      "field": "url",
+      "before": "https://concordia-ai.com/wp-content/uploads/2026/02/Frontier-AI-Risk-Management-Framework-v1.5.pdf",
+      "after": "https://concordia-ai.com/research/frontier-ai-risk-management-framework-v1-5/",
+      "reason": "Reported PDF-opening failure. The PDF was retrievable during this check, so a persistent outage was not reproduced. Link to the official v1.5 landing page, which provides context and a Download PDF link; retain the cited version.",
+      "source": "https://concordia-ai.com/research/frontier-ai-risk-management-framework-v1-5/"
+    },
+    {
+      "record": "A108",
+      "sheet": "Dashboard data",
+      "row": 8,
+      "field": "Structure",
+      "before": "- 39 members\n- Meets in Vienna; chaired by Denmark since 2015\n- Consensus; no secretariat",
+      "after": "- 39 members\n- Meets in Vienna; chaired by Denmark since 2015\n- Consensus; secretariat provided by the United Kingdom Mission to the United Nations Office at Vienna",
+      "reason": "The official contact page identifies the committee secretary at the UK Permanent Mission to the United Nations in Vienna; the previous no-secretariat claim was incorrect.",
+      "source": "https://zanggercommittee.org/contact-us.html"
+    },
+    {
+      "record": "A505",
+      "sheet": "Dashboard data",
+      "row": 26,
+      "field": "Structure",
+      "before": "- Four agencies under a 2022 memorandum\n- Joint plan of action 2022–2026; expert panel",
+      "after": "- Four agencies under a 2022 memorandum, renewed for 2025–2030\n- Joint plan of action originally 2022–2026, extended through 2029 (announced 14 August 2026); expert panel",
+      "reason": "WHO confirms the plan's extension through 2029 and distinguishes it from the renewed memorandum's 2025–2030 term.",
+      "source": "https://www.who.int/news/item/14-08-2026-quadripartite-collaboration-extends-the-one-health-joint-plan-of-action-to-2029"
+    }
+  ]
+}
