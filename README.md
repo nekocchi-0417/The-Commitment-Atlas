@@ -9,7 +9,7 @@ Historical precedents for AI commitments, red-lines and enforceable standards.
 - **Home:** purpose and a six-sector mechanism matrix. Select a cell to inspect its evidence and limitations.
 - **Data dashboard:** search historical provisions, AI clauses and institutions; inspect sources and export filtered results.
 - **Methodology:** definitions, research process with a short paragraph on how to interpret the evidence, correction form and complementary resources.
-- **About:** SPAR project, a Mentor row above two researcher pairs; Zhang Yue, Shagufta Sen and Sakshi Chaubey have biographies. Other biographies and all photos are pending.
+- **About:** SPAR project, a Mentor row above two researcher pairs; Zhang Yue, Shagufta Sen and Sakshi Chaubey have biographies. Sakshi Chaubey also has a portrait. Other biographies and photos are pending.
 
 The strongest current use is finding and inspecting a precedent while developing or reviewing a governance proposal. The site does not rank sectors, estimate enforcement effectiveness, or provide a validated mapping from each AI commitment to a historical model. See [PARKING-LOT.md](PARKING-LOT.md) for user flows and remaining gaps.
 
@@ -49,3 +49,5 @@ Mentored by: Aryan Agarwal.
 Institutional profile source: Dashboard data is authoritative. All 38 profiles use its fields; missing values are not supplemented from the deep-dive sheet. Field Mapping continues to supply institution identities and source URLs.
 
 Release details and validation limits: [RELEASE-NOTES.md](RELEASE-NOTES.md).
+
+Team portraits are stored in `dist/assets/portraits/` and referenced by the team entries in `dist/app.js`. The standalone build embeds these images so it works offline.

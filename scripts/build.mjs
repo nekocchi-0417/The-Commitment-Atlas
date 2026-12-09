@@ -28,10 +28,16 @@ fs.writeFileSync(path.join(dist,'atlas-data.json'),JSON.stringify(data,null,2));
 fs.writeFileSync(path.join(dist,'institutional-data.js'),'window.INSTITUTION_DATA = '+JSON.stringify(institutional)+';\n');
 fs.writeFileSync(path.join(dist,'institutional-data.json'),JSON.stringify(institutional,null,2));
 let html=fs.readFileSync(path.join(dist,'index.html'),'utf8');
-html=html.replace('<link rel="stylesheet" href="styles.css?v=2.6.8">','<style>\n'+fs.readFileSync(path.join(dist,'styles.css'),'utf8')+'\n</style>');
-html=html.replace('<script src="data.js?v=2.6.11" defer></script>','').replace('<script src="app.js?v=2.6.15" defer></script>','');
+html=html.replace('<link rel="stylesheet" href="styles.css?v=2.6.16">','<style>\n'+fs.readFileSync(path.join(dist,'styles.css'),'utf8')+'\n</style>');
+html=html.replace('<script src="data.js?v=2.6.11" defer></script>','').replace('<script src="app.js?v=2.6.16" defer></script>','');
 html=html.replace('<script src="institutional-data.js?v=2.6.13" defer></script>','');
-html=html.replace('</body>','<script>\n'+['data.js','institutional-data.js','app.js'].map(f=>safeScript(fs.readFileSync(path.join(dist,f),'utf8'))).join('\n')+'\n</script>\n</body>');
+// Embed team photos in the portable HTML while keeping separate assets on the hosted site.
+const inlinePortraits=code=>code.replace(/photo:"(assets\/portraits\/[^"]+)"/g,(_,asset)=>{
+  const mime={'.webp':'image/webp','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png'}[path.extname(asset).toLowerCase()];
+  if(!mime||asset.includes('..'))throw new Error('Unsupported portrait asset: '+asset);
+  return 'photo:'+JSON.stringify('data:'+mime+';base64,'+fs.readFileSync(path.join(dist,asset)).toString('base64'));
+});
+html=html.replace('</body>','<script>\n'+['data.js','institutional-data.js','app.js'].map(f=>safeScript(inlinePortraits(fs.readFileSync(path.join(dist,f),'utf8')))).join('\n')+'\n</script>\n</body>');
 fs.mkdirSync(path.join(root,'output'),{recursive:true});
 fs.writeFileSync(path.join(root,'output/red-lines-observatory.html'),html);
 console.log(`Built Red Lines Observatory: ${data.records.length} historical provisions, ${institutional.clauses.length} AI clauses and ${institutional.profiles.length} institutional studies.`);

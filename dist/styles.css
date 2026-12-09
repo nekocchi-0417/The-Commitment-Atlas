@@ -29,3 +29,5 @@
 
 /* Review fixes: discoverability and comfortable touch targets. */
 .stats>a{color:var(--ink);text-decoration:none;min-height:64px}.stats>a:hover span{text-decoration:underline}.card-bottom>a,.workflow>div>a{display:inline-flex;align-items:center;min-height:44px}.button.small{min-height:44px}summary{min-height:44px;padding:9px 0}.dialog-top .button{flex-shrink:0}.dialog-top span{overflow-wrap:anywhere}.search-alternative{padding:12px 16px;background:var(--soft-blue);border-radius:6px;font-size:.9375rem}.related-preview{margin:22px 0}.related-preview p{margin-bottom:6px}.related a{min-height:44px;display:inline-flex;align-items:center}.matrix-scroll-hint{display:none}@media(max-width:800px){.matrix-scroll-hint{display:block}}@media(max-width:700px){.workflow{grid-template-columns:1fr}}
+
+.team-portrait{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center top;border-radius:8px;background:var(--panel)}
