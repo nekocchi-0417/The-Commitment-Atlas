@@ -1,0 +1,23 @@
+/* Shared page headings, collection tabs and site navigation.
+   Keep these rules common to Key findings and the data dashboard. */
+body .site-header{display:flex;align-items:center;gap:34px;width:100%;max-width:none;margin:0;padding:0 max(28px,calc((100% - 1200px)/2));min-height:84px;border-bottom:1px solid var(--line);background:var(--bg);line-height:1.6;flex-wrap:nowrap}
+body .site-header .brand{display:flex;align-items:center;gap:10px;padding:0;color:var(--ink);text-decoration:none;font-size:1.05rem;font-weight:650;line-height:1.6;white-space:nowrap}
+body .site-header .brand svg{width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:1.6}
+body .site-header .brand-line{stroke:var(--accent);stroke-width:2.6}
+body .site-header #navigation{display:flex;order:0;width:auto;height:auto;gap:26px;align-self:stretch;align-items:stretch;justify-content:normal;margin-left:auto;flex-wrap:wrap;font-size:1rem}
+body .site-header #navigation a{display:flex;align-items:center;min-height:0;padding:3px 0 0;color:var(--muted);font-size:.9375rem;font-weight:400;line-height:1.6;text-decoration:none;border-bottom:3px solid transparent;white-space:nowrap}
+body .site-header #navigation a[aria-current=page]{color:var(--accent);border-color:var(--accent);font-weight:600}
+body .site-header .theme-toggle{font-size:.875rem;line-height:1.6;font-weight:400;min-height:0;margin:0;background:none;border:1px solid var(--line);border-radius:6px;padding:8px 10px;white-space:nowrap}
+body .page-head{max-width:850px;margin:0 0 30px}
+body .page-head h1{font-size:2.5rem;font-weight:650;line-height:1.2;letter-spacing:-.025em;margin:0 0 20px;color:var(--ink);text-wrap:balance}
+body .page-head .lede{font-size:1.0625rem;font-weight:400;line-height:1.75;letter-spacing:normal;color:var(--muted);max-width:800px;margin:0 0 16px}
+body .data-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:0;margin:0 0 28px;border-bottom:1px solid var(--line);font-size:1rem;line-height:1.6}
+body .data-tabs a{display:flex;align-items:center;justify-content:center;text-align:center;min-width:0;min-height:0;padding:12px 0;margin:0;font-size:1rem;font-weight:550;line-height:1.4;letter-spacing:normal;color:var(--muted);background:none;text-decoration:none;border:0;border-bottom:3px solid transparent;border-radius:0}
+body .data-tabs a[aria-current=page]{border-bottom-color:var(--accent);color:var(--accent);font-weight:550}
+body .data-tabs a:hover{text-decoration-thickness:2px;background:none}
+body .findings-heading{max-width:1200px;margin:auto;padding:56px 28px 0}
+body .story{max-width:1200px;padding-inline:28px}
+body .intro>p:not(.nonlinear),body .definition{font-size:1.0625rem;line-height:1.75;color:var(--muted)}
+@media(max-width:1050px){body .site-header{gap:20px;padding:0 24px;flex-wrap:wrap}body .site-header .brand{padding:18px 0}body .site-header #navigation{order:3;width:100%;justify-content:center;gap:38px;height:52px}body .site-header .theme-toggle{margin-left:auto}}
+@media(max-width:700px){body .site-header{padding:0 18px;gap:10px}body .site-header .brand{font-size:.9375rem}body .site-header .brand svg{width:28px}body .site-header #navigation{gap:0;justify-content:space-between;height:50px}body .site-header #navigation a{font-size:.8125rem}body .site-header .theme-toggle{font-size:.8125rem;padding:7px}body .page-head h1{font-size:2rem}body .data-tabs{gap:8px}body .data-tabs a{font-size:.875rem}body .findings-heading{padding:32px 20px 0}body .story{padding-inline:20px}}
+@media print{body .site-header,body .data-tabs{display:none!important}body .findings-heading{padding:0}body .story{padding:0}}

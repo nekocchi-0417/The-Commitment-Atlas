@@ -57,5 +57,6 @@ e.els['[data-theme-toggle]'].handlers.click();assert.equal(e.doc.documentElement
 const denied=env('#access',true);denied.flush();denied.els['[data-theme-toggle]'].handlers.click();assert.equal(denied.doc.documentElement.dataset.theme,'dark');
 e.els['[data-print]'].handlers.click();assert.equal(e.win.printed,true);
 assert.ok(html.includes('prefers-reduced-motion:reduce'));
-assert.ok(!/<script[^>]+src=|<link[^>]+stylesheet/.test(html),'Standalone has no external assets');
+assert.ok(html.includes('href="page-chrome.css?v=1"'),'Findings uses shared page chrome');
+assert.ok(!/<(?:script|link)[^>]+(?:src|href)="https?:/.test(html),'No third-party script or stylesheet dependencies');
 console.log('Key findings checks passed: three collections, five stages, ten findings, nineteen source mappings, anchors, legacy links, theme and print state.');

@@ -55,3 +55,9 @@ The approved changes are deployed in commit f06917f786943dd8427915523ccbdfcc9342
 - Issue 45: 36 overview entries have a source planning flag for a deep dive, but no Dashboard data profile. The UI correctly labels them overview-only. Do not import another sheet or clear the original planning flags.
 
 Do not restore comparison/copy-link controls. Do not publish the new layout, feature or substantive-content proposals without user approval. Previously requested and approved corrections remain authorised.
+
+
+
+## Visual consistency review — parked, 9 December 2026
+
+Later: review typography, font sizes and weights, colours, headings, descriptions, navigation, tabs and spacing throughout the site, including mobile and dark mode. The current change aligns Key findings with Data dashboard only; the wider audit has not been started. Shared page heading, description, tab and header rules are in `dist/page-chrome.css`.
