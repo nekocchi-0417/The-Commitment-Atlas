@@ -28,8 +28,8 @@ fs.writeFileSync(path.join(dist,'atlas-data.json'),JSON.stringify(data,null,2));
 fs.writeFileSync(path.join(dist,'institutional-data.js'),'window.INSTITUTION_DATA = '+JSON.stringify(institutional)+';\n');
 fs.writeFileSync(path.join(dist,'institutional-data.json'),JSON.stringify(institutional,null,2));
 let html=fs.readFileSync(path.join(dist,'index.html'),'utf8');
-html=html.replace('<link rel="stylesheet" href="styles.css?v=2.6.21">','<style>\n'+fs.readFileSync(path.join(dist,'styles.css'),'utf8')+'\n</style>');
-html=html.replace('<script src="data.js?v=2.6.11" defer></script>','').replace('<script src="app.js?v=2.6.21" defer></script>','');
+html=html.replace('<link rel="stylesheet" href="styles.css?v=2.6.22">','<style>\n'+fs.readFileSync(path.join(dist,'styles.css'),'utf8')+'\n</style>');
+html=html.replace('<script src="data.js?v=2.6.11" defer></script>','').replace('<script src="app.js?v=2.6.22" defer></script>','');
 html=html.replace('<script src="institutional-data.js?v=2.6.13" defer></script>','');
 // Embed team photos in the portable HTML while keeping separate assets on the hosted site.
 const inlinePortraits=code=>code.replace(/photo:"(assets\/portraits\/[^"]+)"/g,(_,asset)=>{
