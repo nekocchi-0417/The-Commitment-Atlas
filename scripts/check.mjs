@@ -25,7 +25,10 @@ const about=route('#about');assert.equal(T.team.length,5);for(const person of T.
  assert(card,person.name);
  const marker={'Shagufta Sen':'University of Delhi','Sakshi Chaubey':'Women Who Do Data'}[person.name];
  if(marker){assert(card.includes(marker));assert(!card.includes('Biography to come.'));}
- else assert(card.includes(person.bio||'Biography to come.'));
+ else {
+  const visibleCard=card.replace(/&(?:amp|lt|gt|quot|#39);/g,entity=>({'&amp;':'&','&lt;':'<','&gt;':'>','&quot;':'"','&#39;':"'"})[entity]);
+  assert(visibleCard.includes(person.bio||'Biography to come.'));
+}
 }
 assert(about.includes('id="mentor-title">Mentor'));assert(!about.includes('team-role'));assert(about.indexOf('Zhang Yue')<about.indexOf('Shagufta Sen'));assert(about.indexOf('Sakshi Chaubey')<about.indexOf('Nnenna Mazi'));assert(about.includes('https://sparai.org/projects/f26/reciOUKjBN75LBbF2/'));
 for(const r of ['data','methods','resources'])assert(route('#'+r).includes('<h1>'));
