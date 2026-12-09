@@ -31,3 +31,7 @@
 .stats>a{color:var(--ink);text-decoration:none;min-height:64px}.stats>a:hover span{text-decoration:underline}.card-bottom>a,.workflow>div>a{display:inline-flex;align-items:center;min-height:44px}.button.small{min-height:44px}summary{min-height:44px;padding:9px 0}.dialog-top .button{flex-shrink:0}.dialog-top span{overflow-wrap:anywhere}.search-alternative{padding:12px 16px;background:var(--soft-blue);border-radius:6px;font-size:.9375rem}.related-preview{margin:22px 0}.related-preview p{margin-bottom:6px}.related a{min-height:44px;display:inline-flex;align-items:center}.matrix-scroll-hint{display:none}@media(max-width:800px){.matrix-scroll-hint{display:block}}@media(max-width:700px){.workflow{grid-template-columns:1fr}}
 
 .team-portrait{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center top;border-radius:8px;background:var(--panel)}
+
+/* Keep all three dataset tabs visible on narrow screens. */
+.data-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.data-tabs a{display:flex;align-items:center;justify-content:center;text-align:center;min-width:0;line-height:1.4}.filter-bar.rule-filters{grid-template-columns:minmax(200px,1.7fr) minmax(140px,1fr)}.rule-filters .field:only-child{grid-column:1/-1}@media(max-width:700px){.data-tabs{gap:8px}.data-tabs a{font-size:.875rem}.filter-bar.rule-filters{grid-template-columns:1fr}.rule-filters .field{grid-column:1/-1}}
+@media print{.data-tabs{display:none}}

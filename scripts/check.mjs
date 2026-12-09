@@ -34,7 +34,7 @@ assert(about.includes('id="mentor-title">Mentor'));assert(!about.includes('team-
 for(const r of ['data','methods','resources'])assert(route('#'+r).includes('<h1>'));
 route('#data');assert.equal(T.filtered().length,32);assert.equal((el('#main').innerHTML.match(/class="data-card"/g)||[]).length,6);
 route('#data?collection=AI');assert.equal(T.filtered().length,93);
-route('#data?collection=all');assert.equal(T.filtered().length,125);
+route('#data?collection=all');assert.equal(T.filtered().length,32);
 for(const s of H.sectors){route('#data?sector='+s.id);assert.equal(T.filtered().length,s.count);}
 route('#data?q=consent');assert(T.filtered().length>0);assert(T.filtered().every(r=>JSON.stringify(r).toLowerCase().includes('consent')));
 route('#data?q=no-match-xyz987');assert.equal(T.filtered().length,0);assert(el('#main').innerHTML.includes('No results match'));
@@ -77,7 +77,7 @@ for(const raw of H.records)assert.equal(T.rules.find(x=>x.id===raw.uid).quote,ra
 const form=fs.readFileSync(new URL('../.github/ISSUE_TEMPLATE/dataset-correction.yml',import.meta.url),'utf8');for(const id of ['item','page','evidence','change'])assert(form.includes('id: '+id));
 // Attribute injection is escaped; unknown filters produce a recoverable empty state.
 route('#data?q='+encodeURIComponent('\"><img src=x onerror=alert(1)>'));assert(!el('#main').innerHTML.includes('<img src=x'));assert(el('#main').innerHTML.includes('&lt;img'));
-route('#data?sector=03');T.exportCSV();let csv=await blob.text();assert(csv.includes('heritable genetic change'));assert(!csv.includes('Non-Proliferation'));assert.equal(el('download').download,'red-lines-observatory-red-lines.csv');
+route('#data?sector=03');T.exportCSV();let csv=await blob.text();assert(csv.includes('heritable genetic change'));assert(!csv.includes('Non-Proliferation'));assert.equal(el('download').download,'red-lines-observatory-historical-red-lines.csv');
 route('#data?view=institutions&coverage=all&q=FATF');T.exportCSV();csv=await blob.text();assert(csv.includes('FATF'));assert(!csv.includes('IAEA'));assert.equal(el('download').download,'red-lines-observatory-institutions.csv');
 T.theme('dark');assert.equal(el('html').dataset.theme,'dark');T.theme('light');assert.equal(el('html').dataset.theme,'light');
 const shell=fs.readFileSync(new URL('../dist/index.html',import.meta.url),'utf8');assert(shell.includes('Research by:'));assert(shell.includes('(Red-lines)'));assert(!shell.includes('Version 2'));assert(shell.includes('Sakshi Chaubey &amp; Nnenna Mazi (Institutional models)'));assert(shell.includes('Mentored by:</strong> Aryan Agarwal'));
@@ -127,7 +127,7 @@ let hint=route('#data?q=Seoul&sector=01&page=4');
 assert.equal(T.filtered().length,0);assert(hint.includes('2 AI clauses matching this search'));
 assert(hint.includes('href="#data?collection=AI&amp;q=Seoul"'));
 route('#data?collection=AI&q=Seoul');assert.equal(T.filtered().length,2);
-assert(!route('#data?collection=all&q=Seoul').includes('search-alternative'));
+assert(route('#data?collection=all&q=Seoul').includes('search-alternative'));
 assert(!route('#data?view=institutions&q=Seoul').includes('search-alternative'));
 assert(!route('#data').includes('search-alternative'));
 assert(!route('#data?q=zzznomatches123').includes('search-alternative'));
@@ -141,3 +141,38 @@ console.log('Approved #2 and #5 checks passed: search handoff, filters, NPT disp
 assert(about.indexOf('id="mentor-title"')<about.indexOf('id="team-title"'));
 assert(shell.includes('<title>Red Lines Observatory</title>'));
 for(const page of [shell,T.home(),T.about(),T.methods()])assert(!page.includes('The Commitment Atlas'));
+
+// Three separate datasets: selection, resets, searches, pagination and legacy record links.
+const datasetCases=[
+ ['#data','Historical Red Lines',32,'Historical'],
+ ['#data?collection=AI','AI Red Lines',93,'AI'],
+ ['#data?view=institutions','Institutions',38,'Institution']
+];
+for(const [hash,label,count,kind] of datasetCases){
+ const html=route(hash),tabs=html.match(/<nav id="dataset-tabs"[^>]*>([\s\S]*?)<\/nav>/)[1];
+ assert.equal((tabs.match(/<a /g)||[]).length,3);
+ assert.equal((tabs.match(/aria-current="page"/g)||[]).length,1);
+ assert(tabs.includes('class="active" aria-current="page">'+label+'</a>'));
+ assert(!html.includes('data-filter="collection"'));
+ assert.equal(T.filtered().length,count);
+ assert(T.filtered().every(r=>r.kind===kind));
+ const next=html.match(/href="([^"]+)">Next<\/a>/)[1].replaceAll('&amp;','&');
+ assert(route(next).includes('Showing 7–12'));
+ assert(T.filtered().every(r=>r.kind===kind));
+ const reset=el('#main').innerHTML.match(/class="text-button" href="([^"]+)">Reset/)[1];
+ route(reset);assert.equal(T.filtered().length,count);assert(T.filtered().every(r=>r.kind===kind));
+}
+let aiEmpty=route('#data?collection=AI&q=zzznomatches123');
+assert(aiEmpty.includes('href="#data?collection=AI">Reset filters'));
+route('#data?sector=01&page=3');T.filter('q','Seoul');
+const aiTab=el('#dataset-tabs').innerHTML.match(/href="([^"]+)"[^>]*>AI Red Lines/)[1].replaceAll('&amp;','&');
+assert(!aiTab.includes('sector=')&&!aiTab.includes('page='));
+route(aiTab);assert.equal(T.filtered().length,2);assert(T.filtered().every(r=>r.kind==='AI'));
+route('#data?record=EU-AIA-2024__Art24-2');assert.equal(T.filtered().length,93);assert(el('#detail-dialog').open);
+assert(el('#main').innerHTML.includes('class="active" aria-current="page">AI Red Lines'));
+T.closeDetail();assert(context.location.hash.includes('collection=AI'));
+route('#data?collection=all&record=EU-AIA-2024__Art24-2');assert.equal(T.filtered().length,93);
+route('#data?record=A201');assert.equal(T.filtered().length,38);assert(el('#main').innerHTML.includes('class="active" aria-current="page">Institutions'));
+route('#data?collection=AI');T.exportCSV();csv=await blob.text();assert.equal(el('download').download,'red-lines-observatory-ai-red-lines.csv');
+assert(!csv.includes('Never use chemical weapons'));
+console.log('Three dataset tabs passed: independent results, resets, search handoff, pagination, record bookmarks and exports.');
