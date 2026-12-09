@@ -1,0 +1,541 @@
+{
+  "meta": {
+    "title": "Lessons across the red-line lifecycle",
+    "reportTitle": "The Commitment Atlas: A Comparative Study of Precedents for Building Enforceable AI Red-lines",
+    "reportUrl": "https://docs.google.com/document/d/1Dy3qgh0-cQTOYL6E_e3VyC_vHPw-aWnclB1T6V8EC7c/edit",
+    "reportReadDate": "2026-12-09",
+    "reportModified": "2026-11-02T21:21:54.576Z",
+    "sourceCommit": "ae4538862b4132615cf39e15db14b0cdfb9eedd5",
+    "status": "Exploratory synthesis of the midterm report and selected dashboard records; no new outcome coding.",
+    "frameworkNote": "An organising framework: stages can overlap and recur. This does not establish an inevitable sequence or causal effectiveness.",
+    "version": "2.0",
+    "reviewStatus": "AI-assisted synthesis; separate human review not recorded.",
+    "designNote": "Equal-sized segments represent stages, not measurements or ratings."
+  },
+  "stages": [
+    {
+      "id": "emergence",
+      "name": "Emergence",
+      "prompt": "Build agreement",
+      "headline": "First, agree on what is unacceptable.",
+      "definition": "A risk becomes a shared concern. Scientists, states or other actors build support for a boundary.",
+      "reportSection": "Stage 1: Emergence",
+      "from": "Concern",
+      "to": "Shared boundary",
+      "bridge": "Hardening begins when support becomes specific duties: what is prohibited, for whom, and under which conditions.",
+      "overview": "Build support for a boundary."
+    },
+    {
+      "id": "hardening",
+      "name": "Hardening",
+      "prompt": "Define the rule",
+      "headline": "Turn agreement into a rule people can apply.",
+      "definition": "Specify the prohibited conduct, who is bound, and the conditions that trigger a duty.",
+      "reportSection": "Stage 2: Hardening",
+      "from": "Shared boundary",
+      "to": "Explicit duties",
+      "bridge": "Detection asks a different question: what evidence would establish whether those duties are being met?",
+      "overview": "Specify the rule and its scope."
+    },
+    {
+      "id": "detection",
+      "name": "Detection",
+      "prompt": "Find a breach",
+      "headline": "A rule needs a way to see a breach.",
+      "definition": "Give a verifier the mandate, access and methods needed to assess compliance.",
+      "reportSection": "Stage 3: Detection",
+      "from": "Explicit duties",
+      "to": "Assessable evidence",
+      "bridge": "Evidence does not create a response by itself. Consequence connects a finding to an authority with power to act.",
+      "overview": "Obtain and assess evidence."
+    },
+    {
+      "id": "consequence",
+      "name": "Consequence",
+      "prompt": "Enable a response",
+      "headline": "Connect a finding to the power to act.",
+      "definition": "Define who can prevent, remedy or penalise a breach, and how their decision can be challenged.",
+      "reportSection": "Stage 4: Consequence",
+      "from": "Evidence of a breach",
+      "to": "Authorised response",
+      "bridge": "Survival asks whether participation, monitoring and the rule itself can be sustained beyond an individual response.",
+      "overview": "Enable a credible response."
+    },
+    {
+      "id": "survival",
+      "name": "Survival",
+      "prompt": "Keep it working",
+      "headline": "Keep the commitment working as risks change.",
+      "definition": "Sustain participation and oversight. Review technical rules without losing the underlying boundary.",
+      "reportSection": "Stage 5: Survival",
+      "from": "An operating commitment",
+      "to": "Continued relevance",
+      "bridge": "Review can reopen earlier stages: a new risk may require renewed agreement, revised duties or better detection.",
+      "overview": "Sustain, review and adapt."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "early-norms",
+      "stage": "Emergence",
+      "title": "Agree on the boundary while building the machinery",
+      "history": "The Geneva Protocol prohibited wartime chemical and biological use. Later BWC and CWC obligations extended beyond use to activities such as development and production.",
+      "ai": "An early agreement can specify unacceptable conduct and commission the work needed for verification and response.",
+      "limit": "Early agreement is not evidence of compliance. Do not assume a voluntary norm will inevitably become enforceable.",
+      "refs": [
+        "record-12",
+        "record-11",
+        "record-09"
+      ],
+      "basis": "Midterm paper: Emergence",
+      "sectors": [
+        "02"
+      ],
+      "applicationQuestion": "Which actors could endorse the proposed boundary, and what concrete work would turn that endorsement into compliance?",
+      "synthesisReview": "AI-assisted interpretation; separate human review not recorded.",
+      "shortTitle": "Agree before the machinery is complete",
+      "historyShort": "The Geneva Protocol set a wartime-use ban. The BWC and CWC later added broader obligations.",
+      "aiShort": "Agree on unacceptable conduct while developing verification and response.",
+      "stageId": "emergence"
+    },
+    {
+      "id": "purpose",
+      "stage": "Hardening",
+      "title": "Separate prohibited conduct from permitted uses",
+      "history": "The CWC distinguishes weapons purposes from permitted purposes. Oviedo Article 13 combines a purpose condition with a restriction on interventions aimed at modifying descendants’ genomes.",
+      "ai": "Define prohibited behaviours or outcomes, then specify permitted activities and safeguards.",
+      "limit": "Intent-based rules alone do not cover unintentional loss of control; ambiguous purpose also complicates proof.",
+      "refs": [
+        "record-09",
+        "record-10",
+        "record-13"
+      ],
+      "basis": "Midterm paper: Hardening",
+      "sectors": [
+        "02",
+        "03"
+      ],
+      "applicationQuestion": "Can the prohibited behaviour or outcome be specified and evidenced even when harmful intent is absent or disputed?",
+      "synthesisReview": "AI-assisted interpretation; separate human review not recorded.",
+      "shortTitle": "Separate harmful uses from legitimate ones",
+      "historyShort": "The CWC and Oviedo Convention distinguish prohibited purposes or effects from permitted activities.",
+      "aiShort": "Specify prohibited conduct or outcomes, alongside safeguards for permitted use.",
+      "stageId": "hardening"
+    },
+    {
+      "id": "thresholds",
+      "stage": "Hardening",
+      "title": "Give each threshold a specific job",
+      "history": "IAEA significant quantities inform verification effort; FATF transaction thresholds trigger due diligence; MTCR capability thresholds define sensitive transfer categories.",
+      "ai": "Say whether a compute or capability threshold triggers reporting, evaluation, approval or prohibition.",
+      "limit": "A proxy is not a harm threshold. Historical numerical values cannot be transplanted into AI safety.",
+      "refs": [
+        "record-06",
+        "record-38",
+        "record-59"
+      ],
+      "basis": "Synthesis of workbook transfer and limitation fields",
+      "sectors": [
+        "01",
+        "07",
+        "10"
+      ],
+      "applicationQuestion": "What risk does the threshold approximate, what duty does crossing it trigger, and how will that relationship be rechecked?",
+      "synthesisReview": "AI-assisted interpretation; separate human review not recorded.",
+      "shortTitle": "Give each threshold a job",
+      "historyShort": "IAEA quantities guide safeguards; FATF thresholds trigger checks; MTCR thresholds define controlled exports.",
+      "aiShort": "State whether crossing a threshold triggers reporting, evaluation, approval or a restriction.",
+      "stageId": "hardening"
+    },
+    {
+      "id": "prior-review",
+      "stage": "Hardening",
+      "title": "Make approval an explicit gate",
+      "history": "Helsinki requires an independent ethics committee to approve a research protocol before work begins and to approve amendments. Consent remains a separate requirement.",
+      "ai": "Define who can approve a high-risk activity, what evidence they need and what changes require a new review.",
+      "limit": "AI systems and their uses change after release; evidence standards and product boundaries need their own justification.",
+      "refs": [
+        "record-31",
+        "record-32"
+      ],
+      "basis": "Synthesis of workbook transfer and limitation fields",
+      "sectors": [
+        "06"
+      ],
+      "applicationQuestion": "What evidence would justify approval, and which changes to a system or its use would require another review?",
+      "synthesisReview": "AI-assisted interpretation; separate human review not recorded.",
+      "shortTitle": "Make approval a real gate",
+      "historyShort": "Helsinki requires ethics approval before research; participant consent is a separate condition.",
+      "aiShort": "Name the approver, the evidence required and the changes that trigger another review.",
+      "stageId": "hardening"
+    },
+    {
+      "id": "access",
+      "stage": "Detection",
+      "title": "Give verification an owner and access to evidence",
+      "history": "NPT safeguards and the CWC assign checking functions to institutions. The BWC lacks a comparable standing inspection body.",
+      "ai": "Assign responsibility for obtaining and assessing model evaluations, relevant records and suspected undeclared activity.",
+      "limit": "Access rights, confidentiality, technical validity and the detection of concealed activity require separate solutions.",
+      "refs": [
+        "record-02",
+        "record-09",
+        "record-11"
+      ],
+      "basis": "Midterm paper: Detection",
+      "sectors": [
+        "01",
+        "02"
+      ],
+      "applicationQuestion": "Which evidence would reveal prohibited or undeclared activity, and can an independent evaluator legally and technically obtain it?",
+      "synthesisReview": "AI-assisted interpretation; separate human review not recorded.",
+      "shortTitle": "Pair a mandate with evidence access",
+      "historyShort": "IAEA safeguards and OPCW arrangements assign checking functions. The BWC lacks a comparable standing inspectorate.",
+      "aiShort": "Specify who can obtain which evidence, including evidence of unreported activity.",
+      "stageId": "detection"
+    },
+    {
+      "id": "authority",
+      "stage": "Consequence",
+      "title": "Connect a finding to a power to act",
+      "history": "CWC implementation requires domestic prohibitions. NPT safeguards connect Board findings to a wider international response process.",
+      "ai": "Name the authority able to investigate, pause prohibited activity, impose remedies and hear challenges.",
+      "limit": "An institutional route does not guarantee a timely response. National implementation and political agreement can remain incomplete.",
+      "refs": [
+        "record-09",
+        "record-02",
+        "record-13"
+      ],
+      "basis": "Midterm paper: Consequence",
+      "sectors": [
+        "01",
+        "02",
+        "03"
+      ],
+      "applicationQuestion": "Can a specific authority act on a finding quickly enough, with powers, remedies and a workable route to challenge its decision?",
+      "synthesisReview": "AI-assisted interpretation; separate human review not recorded.",
+      "shortTitle": "Name who can act on a finding",
+      "historyShort": "The CWC requires domestic implementation; IAEA findings can enter a wider response process.",
+      "aiShort": "Identify who can investigate, pause activity, impose remedies and hear challenges.",
+      "stageId": "consequence"
+    },
+    {
+      "id": "market",
+      "stage": "Consequence",
+      "title": "Use access conditions with a defined escalation path",
+      "history": "FATF high-risk-jurisdiction calls distinguish enhanced due diligence from countermeasures; grey-list monitoring does not itself call for either. NSG guidelines condition some supply on IAEA safeguards.",
+      "ai": "Explore proportionate conditions on access to compute, chips or services, linked to specified evidence and remedial steps.",
+      "limit": "Effects depend on supplier participation and alternatives; opaque restrictions can exclude legitimate users or shift activity elsewhere.",
+      "refs": [
+        "record-41",
+        "record-66",
+        "record-03"
+      ],
+      "basis": "Midterm paper: Consequence; workbook synthesis",
+      "sectors": [
+        "01",
+        "07",
+        "10"
+      ],
+      "applicationQuestion": "Would the participating suppliers control a meaningful share of access, and what routes for evasion or unintended exclusion would remain?",
+      "synthesisReview": "AI-assisted interpretation; separate human review not recorded.",
+      "shortTitle": "Set conditions for access",
+      "historyShort": "FATF high-risk calls distinguish extra checks from countermeasures. NSG rules condition some supply on safeguards.",
+      "aiShort": "Link compute, chip or service restrictions to specified evidence and remedial steps.",
+      "stageId": "consequence"
+    },
+    {
+      "id": "coverage",
+      "stage": "Survival",
+      "title": "Track whether the relevant actors remain bound",
+      "history": "The NPT allocates different obligations to recognised nuclear-weapon states and other parties. The TPNW offers a broader prohibition without participation by nuclear-armed states in the mapped snapshot.",
+      "ai": "Track obligations and participation among frontier developers, key states and infrastructure providers rather than counting signatures alone.",
+      "limit": "Differentiated obligations may attract participation while entrenching asymmetry; participation does not prove compliance.",
+      "refs": [
+        "record-01",
+        "record-02",
+        "record-05"
+      ],
+      "basis": "Midterm paper: Survival",
+      "sectors": [
+        "01"
+      ],
+      "applicationQuestion": "Do the participating actors include those able to create the risk, and what happens if they remain outside or withdraw?",
+      "synthesisReview": "AI-assisted interpretation; separate human review not recorded.",
+      "shortTitle": "Bind the actors who create the risk",
+      "historyShort": "The NPT differentiates obligations. The mapped TPNW snapshot does not include nuclear-armed states.",
+      "aiShort": "Track participation by frontier developers, key states and infrastructure providers.",
+      "stageId": "survival"
+    },
+    {
+      "id": "updates",
+      "stage": "Survival",
+      "title": "Separate the boundary from its technical tests",
+      "history": "The CWC defines prohibited purposes broadly, while MTCR and EAR entries use specific technical parameters to identify controlled items. These are different ways to specify a boundary.",
+      "ai": "Keep the policy objective explicit and define how technical thresholds or evaluations can be reviewed as capabilities change.",
+      "limit": "The mapped provisions do not demonstrate that updates stay effective. Any revision process for AI needs its own authority, evidence and safeguards against weakening the boundary.",
+      "refs": [
+        "record-09",
+        "record-59",
+        "record-63"
+      ],
+      "basis": "Midterm paper: Survival; synthesis of verified workbook entries",
+      "sectors": [
+        "02",
+        "10"
+      ],
+      "applicationQuestion": "Who can revise the technical rules, on what evidence, and how would the process catch a novel risk outside the current list?",
+      "synthesisReview": "AI-assisted interpretation; separate human review not recorded.",
+      "shortTitle": "Separate the boundary from its tests",
+      "historyShort": "The CWC defines prohibited purposes broadly; export controls also use specific technical parameters.",
+      "aiShort": "Keep the policy objective explicit while defining how thresholds and tests can change.",
+      "stageId": "survival"
+    },
+    {
+      "id": "monitoring",
+      "stage": "Survival",
+      "title": "Maintain monitoring before a full treaty is in force",
+      "history": "CTBT monitoring developed while entry into force remained pending. FATF relies on recurring assessment rather than a treaty-based global inspectorate.",
+      "ai": "Shared evaluation and incident-reporting arrangements can be developed alongside negotiations.",
+      "limit": "Nuclear tests have physical signatures that AI activities often lack. Monitoring capacity is not equivalent to enforceable inspection rights.",
+      "refs": [
+        "record-04",
+        "record-37"
+      ],
+      "basis": "Midterm paper: Survival",
+      "sectors": [
+        "01",
+        "07"
+      ],
+      "applicationQuestion": "What activity can actually be detected, at what reliability, and what response is possible before binding inspection rights exist?",
+      "synthesisReview": "AI-assisted interpretation; separate human review not recorded.",
+      "shortTitle": "Keep monitoring while talks continue",
+      "historyShort": "CTBT monitoring developed before entry into force. FATF uses recurring assessments.",
+      "aiShort": "Develop joint evaluations and incident reporting alongside negotiations.",
+      "stageId": "survival"
+    }
+  ],
+  "records": [
+    {
+      "uid": "record-01",
+      "title": "NPT: nuclear-weapon States not to transfer nuclear weapons or assist others to acquire them",
+      "citationLabel": "Non-Proliferation Treaty: non-transfer duty",
+      "instrument": "Treaty on the Non-Proliferation of Nuclear Weapons (NPT)",
+      "source": "https://www.iaea.org/sites/default/files/publications/documents/infcircs/1970/infcirc140.pdf",
+      "pinpoint": "Art. I",
+      "status": "Active",
+      "sector": "01"
+    },
+    {
+      "uid": "record-02",
+      "title": "NPT: non-nuclear-weapon States not to receive, manufacture or acquire nuclear weapons",
+      "citationLabel": "Non-Proliferation Treaty: non-acquisition duty",
+      "instrument": "Treaty on the Non-Proliferation of Nuclear Weapons (NPT)",
+      "source": "https://www.iaea.org/sites/default/files/publications/documents/infcircs/1970/infcirc140.pdf",
+      "pinpoint": "Art. II",
+      "status": "Active",
+      "sector": "01"
+    },
+    {
+      "uid": "record-03",
+      "title": "NPT: no supply of fissionable material or related equipment to a non-nuclear-weapon State unless under IAEA safeguards (e.g. IAEA inspections)",
+      "citationLabel": "Non-Proliferation Treaty: supply safeguards",
+      "instrument": "Treaty on the Non-Proliferation of Nuclear Weapons (NPT)",
+      "source": "https://www.iaea.org/sites/default/files/publications/documents/infcircs/1970/infcirc140.pdf",
+      "pinpoint": "Art. III(2)",
+      "status": "Active",
+      "sector": "01"
+    },
+    {
+      "uid": "record-04",
+      "title": "CTBT: no nuclear weapon test explosion or any other nuclear explosion",
+      "citationLabel": "Nuclear-Test-Ban Treaty: explosion ban",
+      "instrument": "Comprehensive Nuclear-Test-Ban Treaty (CTBT)",
+      "source": "https://cil.nus.edu.sg/wp-content/uploads/2019/02/1996-Comprehensive-Nuclear-Test-Ban-Treaty-1-1.pdf",
+      "pinpoint": "Art. I(1)",
+      "status": "Not yet in force",
+      "sector": "01"
+    },
+    {
+      "uid": "record-05",
+      "title": "TPNW: never develop, test, produce, possess, use or threaten to use nuclear weapons",
+      "citationLabel": "Nuclear Weapons Prohibition Treaty",
+      "instrument": "Treaty on the Prohibition of Nuclear Weapons (TPNW)",
+      "source": "https://treaties.un.org/doc/Treaties/2017/07/20170707%2003-42%20PM/Ch_XXVI_9.pdf",
+      "pinpoint": "Art. 1(1)(a)-(d) (sub-paras (e)-(g) on assistance and stationing omitted)",
+      "status": "Active",
+      "sector": "01"
+    },
+    {
+      "uid": "record-06",
+      "title": "IAEA significant quantities: reference amounts for safeguards detection goals",
+      "citationLabel": "IAEA safeguards: significant quantities",
+      "instrument": "IAEA Safeguards Glossary, 2001 Edition (International Nuclear Verification Series No. 3)",
+      "source": "https://www-pub.iaea.org/MTCD/publications/PDF/nvs-3-cd/PDF/NVS3_prn.pdf",
+      "pinpoint": "IAEA Safeguards Glossary (2001 edition), Para. 3.14 (definition); Table II (values: Pu 8 kg; U-233 8 kg; HEU (U-235 >= 20%) 25 kg U-235; U (U-235 < 20%) 75 kg U-235; Th 20 t)",
+      "status": "Superseded",
+      "sector": "01"
+    },
+    {
+      "uid": "record-09",
+      "title": "CWC: never use chemical weapons",
+      "citationLabel": "Chemical Weapons Convention: use ban",
+      "instrument": "Convention on the Prohibition of the Development, Production, Stockpiling and Use of Chemical Weapons and on their Destruction (Chemical Weapons Convention, CWC)",
+      "source": "https://www.opcw.org/chemical-weapons-convention/articles/article-i-general-obligations",
+      "pinpoint": "Art. I(1)(b)",
+      "status": "Active",
+      "sector": "02"
+    },
+    {
+      "uid": "record-10",
+      "title": "CWC: no use of riot control agents as a method of warfare",
+      "citationLabel": "Chemical Weapons Convention: riot-control agents",
+      "instrument": "Convention on the Prohibition of the Development, Production, Stockpiling and Use of Chemical Weapons and on their Destruction (Chemical Weapons Convention, CWC)",
+      "source": "https://www.opcw.org/chemical-weapons-convention/articles/article-i-general-obligations",
+      "pinpoint": "Art. I(5)",
+      "status": "Active",
+      "sector": "02"
+    },
+    {
+      "uid": "record-11",
+      "title": "BWC: never develop, produce, stockpile, acquire or retain biological agents or toxins without peaceful justification (general purpose criterion)",
+      "citationLabel": "Biological Weapons Convention: Article I",
+      "instrument": "Convention on the Prohibition of the Development, Production and Stockpiling of Bacteriological (Biological) and Toxin Weapons and on Their Destruction (Biological Weapons Convention, BWC)",
+      "source": "https://treaties.un.org/doc/Publication/UNTS/Volume%201015/volume-1015-I-14860-English.pdf",
+      "pinpoint": "Art. I(1)-(2)",
+      "status": "Active",
+      "sector": "02"
+    },
+    {
+      "uid": "record-12",
+      "title": "1925 Geneva Protocol: no use in war of asphyxiating, poisonous or other gases, or bacteriological methods of warfare",
+      "citationLabel": "Geneva Protocol: wartime use ban",
+      "instrument": "Protocol for the Prohibition of the Use in War of Asphyxiating, Poisonous or Other Gases, and of Bacteriological Methods of Warfare (Geneva Protocol)",
+      "source": "https://treaties.unoda.org/t/1925",
+      "pinpoint": "Operative paragraphs (preambular recitals and the 'Declare' clause); the Protocol has no numbered articles",
+      "status": "Active",
+      "sector": "02"
+    },
+    {
+      "uid": "record-13",
+      "title": "No intervention aimed at modifying the genome of descendants",
+      "citationLabel": "Oviedo Convention: heritable genetic change",
+      "instrument": "Convention for the Protection of Human Rights and Dignity of the Human Being with regard to the Application of Biology and Medicine: Convention on Human Rights and Biomedicine (Oviedo Convention), ETS No. 164",
+      "source": "https://rm.coe.int/168007cf98",
+      "pinpoint": "Art. 13",
+      "status": "Active",
+      "sector": "03"
+    },
+    {
+      "uid": "record-31",
+      "title": "Declaration of Helsinki para 23: protocol must be approved by a research ethics committee before research begins",
+      "citationLabel": "Declaration of Helsinki: ethics review",
+      "instrument": "WMA Declaration of Helsinki - Ethical Principles for Medical Research Involving Human Participants (as amended by the 75th WMA General Assembly, Helsinki, October 2024)",
+      "source": "https://www.wma.net/policies-post/wma-declaration-of-helsinki/",
+      "pinpoint": "Declaration of Helsinki (2024 revision), para 23 (sentences 1-2 and the penultimate sentence), under 'Research Ethics Committees'",
+      "status": "Active",
+      "sector": "06"
+    },
+    {
+      "uid": "record-32",
+      "title": "Declaration of Helsinki para 25: no enrolment of capable individuals without their free agreement",
+      "citationLabel": "Declaration of Helsinki: consent",
+      "instrument": "WMA Declaration of Helsinki - Ethical Principles for Medical Research Involving Human Participants (as amended by the 75th WMA General Assembly, Helsinki, October 2024)",
+      "source": "https://www.wma.net/policies-post/wma-declaration-of-helsinki/",
+      "pinpoint": "Declaration of Helsinki (2024 revision), para 25, under 'Free and Informed Consent'",
+      "status": "Active",
+      "sector": "06"
+    },
+    {
+      "uid": "record-37",
+      "title": "FATF R.10: ban on anonymous accounts and accounts in obviously fictitious names",
+      "citationLabel": "FATF: anonymous-account prohibition",
+      "instrument": "International Standards on Combating Money Laundering and the Financing of Terrorism & Proliferation - The FATF Recommendations (adopted 16 February 2012, updated June 2026)",
+      "source": "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/fatf-recommendations-2012.pdf",
+      "pinpoint": "Recommendation 10 (Customer due diligence), first sentence, p. 14 of the June 2026 PDF",
+      "status": "Active",
+      "sector": "07"
+    },
+    {
+      "uid": "record-38",
+      "title": "FATF R.10: USD/EUR 15,000 occasional-transaction threshold for customer due diligence",
+      "citationLabel": "FATF: due-diligence threshold",
+      "instrument": "International Standards on Combating Money Laundering and the Financing of Terrorism & Proliferation - The FATF Recommendations (adopted 16 February 2012, updated June 2026)",
+      "source": "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/fatf-recommendations-2012.pdf",
+      "pinpoint": "Recommendation 10, second paragraph, item (ii)(i), p. 14",
+      "status": "Active",
+      "sector": "07"
+    },
+    {
+      "uid": "record-41",
+      "title": "FATF R.19: countermeasures against jurisdictions 'when called upon to do so by the FATF' (black-list consequence rule)",
+      "citationLabel": "FATF: high-risk-country responses",
+      "instrument": "International Standards on Combating Money Laundering and the Financing of Terrorism & Proliferation - The FATF Recommendations (adopted 16 February 2012, updated June 2026)",
+      "source": "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/fatf-recommendations-2012.pdf",
+      "pinpoint": "Recommendation 19 (Higher-risk countries), paragraphs 1-2, pp. 18-19",
+      "status": "Active",
+      "sector": "07"
+    },
+    {
+      "uid": "record-59",
+      "title": "MTCR Category I threshold: rocket/UAV systems capable of 500 kg payload to 300 km range",
+      "citationLabel": "Missile Technology Control Regime: threshold",
+      "instrument": "Missile Technology Control Regime Equipment, Software and Technology Annex (MTCR/TEM/2024/Annex, 14 March 2024)",
+      "source": "https://www.mtcr.info/en/mtcr-annex",
+      "pinpoint": "Category I, Item 1, sub-items 1.A.1 and 1.A.2",
+      "status": "Active",
+      "sector": "10"
+    },
+    {
+      "uid": "record-63",
+      "title": "US EAR ECCN 3A090.a: advanced-computing integrated circuits with TPP >= 4800, or TPP >= 1600 and performance density >= 5.92",
+      "citationLabel": "US chip export controls: technical threshold",
+      "instrument": "Export Administration Regulations, 15 CFR Part 774, Supplement No. 1 (Commerce Control List), ECCN 3A090",
+      "source": "https://www.govinfo.gov/content/pkg/FR-2025-02-14/html/2025-02655.htm",
+      "pinpoint": "15 CFR Part 774, Supp. No. 1, ECCN 3A090, List of Items Controlled, Items para. a (a.1, a.2); as republished in 90 FR 9604 (14 Feb 2025), amendatory instruction 'Supplement no. 1 to part 774 is amended by revising ECCN 3A090 to read as follows'",
+      "status": "Historical provision: February 2025 text; current applicability not verified",
+      "sector": "10"
+    },
+    {
+      "uid": "record-66",
+      "title": "NSG Guidelines Part 1 para 4(a): trigger-list transfers to non-nuclear-weapon States only if comprehensive IAEA safeguards are in force",
+      "citationLabel": "Nuclear Suppliers Group: safeguards condition",
+      "instrument": "Guidelines for Nuclear Transfers (NSG Guidelines Part 1), IAEA INFCIRC/254/Rev.15/Part 1",
+      "source": "https://www.nuclearsuppliersgroup.org/images/Files%20and%20Documents/Documents/Publications/infcirc254r15p1.pdf",
+      "pinpoint": "Guidelines for Nuclear Transfers, para 4(a) (first sentence)",
+      "status": "Active",
+      "sector": "10"
+    }
+  ],
+  "sectors": [
+    {
+      "id": "01",
+      "name": "Nuclear",
+      "short": "Nuclear"
+    },
+    {
+      "id": "02",
+      "name": "Chemical & biological weapons",
+      "short": "Chemical & biological"
+    },
+    {
+      "id": "03",
+      "name": "Biotech & human genetics",
+      "short": "Biotech & genetics"
+    },
+    {
+      "id": "06",
+      "name": "Pharmaceuticals & human research",
+      "short": "Pharma & human research"
+    },
+    {
+      "id": "07",
+      "name": "Finance & anti-money laundering",
+      "short": "Finance & AML"
+    },
+    {
+      "id": "10",
+      "name": "Export controls",
+      "short": "Export controls"
+    }
+  ]
+}

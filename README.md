@@ -7,6 +7,7 @@ Historical precedents for AI commitments, red-lines and enforceable standards.
 ## Use the observatory
 
 - **Home:** purpose and a six-sector mechanism matrix. Select a cell to inspect its evidence and limitations.
+- **Key findings:** three collection tabs. Historical Red Lines contains the five-stage lifecycle and ten source-linked findings; AI Red Lines and Institutions findings are pending.
 - **Data dashboard:** search historical provisions, AI clauses and institutions; inspect sources and export filtered results.
 - **Methodology:** definitions, research process with a short paragraph on how to interpret the evidence, correction form and complementary resources.
 - **About:** SPAR project, a Mentor row above two researcher pairs; Zhang Yue, Shagufta Sen and Sakshi Chaubey have biographies. Zhang Yue, Shagufta Sen and Sakshi Chaubey also have portraits. Other biographies and photos are pending.
@@ -34,6 +35,7 @@ Requires Node.js 18 or later; no package installation is needed.
 ```sh
 node scripts/build.mjs
 node scripts/check.mjs
+node scripts/check-key-findings.mjs
 ```
 
 `dist/index.html`, `dist/styles.css` and `dist/app.js` define the interface. The build regenerates data assets from `data/`, validates joins, and creates a standalone `output/red-lines-observatory.html`. GitHub Pages runs the build and checks before deployment. Automated checks cover all 287 card detail views, 24 matrix cells, source references, correction links, filters, exports, legacy routes, escaping and dialog navigation. Browser checks are separate.
@@ -51,3 +53,10 @@ Institutional profile source: Dashboard data is authoritative. All 38 profiles u
 Release details and validation limits: [RELEASE-NOTES.md](RELEASE-NOTES.md).
 
 Team portraits are stored in `dist/assets/portraits/` and referenced by the team entries in `dist/app.js`. The standalone build embeds these images so it works offline.
+
+
+## Key findings lifecycle
+
+The page is maintained in `dist/key-findings.html`, a self-contained HTML/CSS/JavaScript document. `data/lifecycle-findings.json` records the editorial content, source references and review status. The historical lifecycle is an organising framework, not a sequence that all commitments must follow or a measure of effectiveness. Direct stage and finding links are supported.
+
+The portable build now includes `output/key-findings.html` beside `output/red-lines-observatory.html`; retain both files when using the portable version.

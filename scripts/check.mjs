@@ -19,7 +19,7 @@ const ids=new Set();
 for(const row of T.sectorMatrix){assert(H.sectors.some(x=>x.id===row.sector));assert.equal(row.cells.length,4);row.cells.forEach((c,i)=>{const id=row.sector+'-'+T.matrixColumns[i].id;assert(!ids.has(id));ids.add(id);assert(T.matrixStatus[c.status]);assert(c.basis&&c.limit&&c.refs.length);for(const ref of c.refs)assert(H.records.some(r=>r.uid===ref&&r.sector===row.sector));const html=T.matrixDetailHTML(id);assertClean(html);assert(html.includes('Supporting records'));assert(html.includes('Suggest a correction'));route('#home?cell='+id);assert(el('#detail-dialog').open);assert.equal(el('#detail-content').innerHTML,html);T.closeDetail();assert(!el('#detail-dialog').open);assert(!context.location.hash.includes('cell='));});}
 route('#home?cell=invalid');assert(!el('#detail-dialog').open);assert(!context.location.hash.includes('cell='));
 route('#home?cell=01-trigger');route('#data?sector=01&record=record-06');assert(el('#detail-content').innerHTML.includes('significant'));assert(el('#detail-dialog').open);T.closeDetail();
-assert.equal((el('#navigation').innerHTML.match(/<a /g)||[]).length,4);
+assert.equal((el('#navigation').innerHTML.match(/<a /g)||[]).length,5);
 const about=route('#about');assert.equal(T.team.length,5);for(const person of T.team){
  const card=about.split('<article class="team-card">').slice(1).map(s=>s.split('</article>')[0]).find(s=>s.includes('<h3>'+person.name+'</h3>'));
  assert(card,person.name);
@@ -176,3 +176,5 @@ route('#data?record=A201');assert.equal(T.filtered().length,38);assert(el('#main
 route('#data?collection=AI');T.exportCSV();csv=await blob.text();assert.equal(el('download').download,'red-lines-observatory-ai-red-lines.csv');
 assert(!csv.includes('Never use chemical weapons'));
 console.log('Three dataset tabs passed: independent results, resets, search handoff, pagination, record bookmarks and exports.');
+
+assert(el('#navigation').innerHTML.indexOf('>Key findings</a>') < el('#navigation').innerHTML.indexOf('>Data dashboard</a>'));

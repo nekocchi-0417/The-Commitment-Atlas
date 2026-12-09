@@ -1,0 +1,61 @@
+import fs from 'node:fs';
+import vm from 'node:vm';
+import assert from 'node:assert/strict';
+const html=fs.readFileSync(new URL('../dist/key-findings.html',import.meta.url),'utf8');
+const stages=JSON.parse(html.match(/id="stage-data">([\s\S]*?)<\/script>/)[1]);
+const source=JSON.parse(fs.readFileSync(new URL('../data/lifecycle-findings.json',import.meta.url),'utf8'));
+const records=JSON.parse(fs.readFileSync(new URL('../data/atlas.json',import.meta.url),'utf8')).records;
+const lifecycleJS=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].at(-1)[1];
+assert.equal(stages.length,5);
+assert.equal((html.match(/class="finding"/g)||[]).length,10);
+for(const lesson of source.lessons) for(const id of lesson.refs) {
+  const current=records.find(r=>r.uid===id); assert.ok(current,id);
+  const inherited=source.records.find(r=>r.uid===id);
+  for(const field of ['source','pinpoint','citationLabel']) assert.equal(inherited[field],current[field],id+': '+field);
+  assert.ok(html.includes('#data?record='+id));
+}
+function env(hash='',storageFails=false){
+ const events={},frames=[];
+ const node=(attrs={})=>({attrs,handlers:{},textContent:'',open:false,focused:false,scrolled:false,
+  addEventListener(e,fn){this.handlers[e]=fn},setAttribute(k,v){this.attrs[k]=v},removeAttribute(k){delete this.attrs[k]},getAttribute(k){return this.attrs[k]},focus(){this.focused=true},scrollIntoView(){this.scrolled=true}});
+ const details=Array.from({length:11},()=>node());
+ const sections=stages.map((s,i)=>Object.assign(node(),{dataset:{stage:s.id},top:900+i*900,getBoundingClientRect(){return {top:this.top}},matches:()=>true}));
+ const links=Array.from({length:3},()=>stages.map(s=>node({href:'#'+s.id}))).flat();
+ const els={'[data-core-label]':node(),'[data-core-title]':node(),'[data-theme-toggle]':node(),'[data-print]':node()};
+ const overview=Object.assign(node(),{matches:sel=>sel!=='.finding'});
+ const panels=['historical-findings','ai-findings','institution-findings'].map(id=>Object.assign(node(),{id}));
+ const collectionLinks=panels.map(p=>node({href:'#'+p.id}));
+ const ids={overview,'stage-data':{textContent:JSON.stringify(stages)}};
+ panels.forEach(p=>{ids[p.id]=p});
+ stages.forEach((s,i)=>{ids[s.id]=sections[i];sections[i].matches=sel=>sel!=='.finding'});
+ source.lessons.forEach((l,i)=>{ids[l.id]=Object.assign(node(),{matches:()=>true,querySelector:()=>details[i]})});
+ const doc={documentElement:{dataset:{},classList:{add(){}}},querySelector:s=>els[s],getElementById:id=>ids[id],querySelectorAll:s=>s==='[data-findings-panel]'?panels:s==='[data-findings-link]'?collectionLinks:s==='[data-stage]'?sections:s==='.stage-link'?links:details};
+ const loc={hash};const storage={};
+ const win={innerHeight:900,scrollTo(){},addEventListener(e,fn){events[e]=fn},print(){win.printed=true}};
+ const ctx=vm.createContext({document:doc,window:win,location:loc,history:{replaceState(_a,_b,url){loc.hash=url}},localStorage:{getItem(k){if(storageFails)throw Error('storage denied');return storage[k]},setItem(k,v){if(storageFails)throw Error('storage denied');storage[k]=v}},URLSearchParams,requestAnimationFrame(fn){frames.push(fn);return frames.length}});
+ vm.runInContext(lifecycleJS,ctx);
+ function flush(){while(frames.length)frames.shift()()}
+ return {events,flush,els,panels,collectionLinks,details,sections,links,ids,doc,loc,win};
+}
+const e=env();e.flush();
+for(const id of ['ai-findings','institution-findings','historical-findings']){e.loc.hash='#'+id;e.events.hashchange();e.flush();assert.deepEqual(e.panels.filter(p=>!p.hidden).map(p=>p.id),[id]);assert.equal(e.collectionLinks.filter(l=>l.attrs['aria-current']==='page')[0].attrs.href,'#'+id)}
+e.loc.hash='#access';e.events.hashchange();assert.equal(e.panels[0].hidden,false);e.flush();assert.equal(e.els['[data-core-title]'].textContent,'A commitment, over time');
+for(let i=0;i<5;i++){
+ e.sections.forEach((s,j)=>{s.top=(j-i)*900});e.events.scroll();e.flush();
+ assert.equal(e.els['[data-core-title]'].textContent,stages[i].prompt);
+ assert.equal(e.links.filter(l=>l.attrs['aria-current']==='step').length,3);
+ assert.ok(e.links.filter(l=>l.attrs['aria-current']).every(l=>l.attrs.href==='#'+stages[i].id));
+}
+e.sections.forEach((s,j)=>{s.top=900+j*900});e.events.scroll();e.flush();assert.equal(e.links.filter(l=>l.attrs['aria-current']).length,0);
+for(const s of stages){e.loc.hash='#'+s.id;e.events.hashchange();assert.equal(e.ids[s.id].focused,true);assert.equal(e.ids[s.id].scrolled,true)}
+for(const l of source.lessons){e.loc.hash='#'+l.id;e.events.hashchange();assert.equal(e.ids[l.id].focused,true);assert.equal(e.ids[l.id].querySelector().open,true)}
+e.loc.hash='#stage=hardening&lesson=purpose';e.events.hashchange();assert.equal(e.loc.hash,'#purpose');
+e.loc.hash='#missing';e.events.hashchange();e.loc.hash='#%invalid';e.events.hashchange();
+e.details.forEach((d,i)=>d.open=i%2===0);const previous=e.details.map(d=>d.open);
+e.events.beforeprint();e.events.beforeprint();assert.ok(e.details.every(d=>d.open));e.events.afterprint();assert.deepEqual(e.details.map(d=>d.open),previous);
+e.els['[data-theme-toggle]'].handlers.click();assert.equal(e.doc.documentElement.dataset.theme,'dark');e.els['[data-theme-toggle]'].handlers.click();assert.equal(e.doc.documentElement.dataset.theme,'light');
+const denied=env('#access',true);denied.flush();denied.els['[data-theme-toggle]'].handlers.click();assert.equal(denied.doc.documentElement.dataset.theme,'dark');
+e.els['[data-print]'].handlers.click();assert.equal(e.win.printed,true);
+assert.ok(html.includes('prefers-reduced-motion:reduce'));
+assert.ok(!/<script[^>]+src=|<link[^>]+stylesheet/.test(html),'Standalone has no external assets');
+console.log('Key findings checks passed: three collections, five stages, ten findings, nineteen source mappings, anchors, legacy links, theme and print state.');
