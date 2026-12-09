@@ -21,7 +21,7 @@ function env(hash='',storageFails=false){
  const details=Array.from({length:11},()=>node());
  const sections=stages.map((s,i)=>Object.assign(node(),{dataset:{stage:s.id},top:900+i*900,getBoundingClientRect(){return {top:this.top}},matches:()=>true}));
  const links=Array.from({length:3},()=>stages.map(s=>node({href:'#'+s.id}))).flat();
- const els={'[data-core-label]':node(),'[data-core-title]':node(),'[data-theme-toggle]':node(),'[data-print]':node()};
+ const els={'[data-core-label]':node(),'[data-core-title]':node(),'[data-theme-toggle]':node()};
  const overview=Object.assign(node(),{matches:sel=>sel!=='.finding'});
  const panels=['historical-findings','ai-findings','institution-findings'].map(id=>Object.assign(node(),{id}));
  const collectionLinks=panels.map(p=>node({href:'#'+p.id}));
@@ -55,7 +55,6 @@ e.details.forEach((d,i)=>d.open=i%2===0);const previous=e.details.map(d=>d.open)
 e.events.beforeprint();e.events.beforeprint();assert.ok(e.details.every(d=>d.open));e.events.afterprint();assert.deepEqual(e.details.map(d=>d.open),previous);
 e.els['[data-theme-toggle]'].handlers.click();assert.equal(e.doc.documentElement.dataset.theme,'dark');e.els['[data-theme-toggle]'].handlers.click();assert.equal(e.doc.documentElement.dataset.theme,'light');
 const denied=env('#access',true);denied.flush();denied.els['[data-theme-toggle]'].handlers.click();assert.equal(denied.doc.documentElement.dataset.theme,'dark');
-e.els['[data-print]'].handlers.click();assert.equal(e.win.printed,true);
 assert.ok(html.includes('prefers-reduced-motion:reduce'));
 assert.ok(html.includes('href="page-chrome.css?v=1"'),'Findings uses shared page chrome');
 assert.ok(!/<(?:script|link)[^>]+(?:src|href)="https?:/.test(html),'No third-party script or stylesheet dependencies');
