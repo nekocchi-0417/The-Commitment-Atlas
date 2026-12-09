@@ -7,10 +7,11 @@
     "reportModified": "2026-11-02T21:21:54.576Z",
     "sourceCommit": "ae4538862b4132615cf39e15db14b0cdfb9eedd5",
     "status": "Exploratory synthesis of the midterm report and selected dashboard records; no new outcome coding.",
-    "frameworkNote": "An organising framework: stages can overlap and recur. This does not establish an inevitable sequence or causal effectiveness.",
-    "version": "2.0",
+    "frameworkNote": "Note: A transition from one stage to the next often marks a progression in how binding and verifiable a red-line is. Not all red-lines cover all stages.",
+    "version": "2.1",
     "reviewStatus": "AI-assisted synthesis; separate human review not recorded.",
-    "designNote": "Equal-sized segments represent stages, not measurements or ratings."
+    "designNote": "Equal-sized segments represent stages, not measurements or ratings.",
+    "frameworkIntroduction": "Based on previous literatures, we proposed an integrative theoretical framework for analysing red lines, organised around five stages:"
   },
   "stages": [
     {
@@ -18,60 +19,134 @@
       "name": "Emergence",
       "prompt": "Build agreement",
       "headline": "First, agree on what is unacceptable.",
-      "definition": "A risk becomes a shared concern. Scientists, states or other actors build support for a boundary.",
+      "definition": "Defining the unacceptable harm, initiating discussions, and garnering support among actors.",
       "reportSection": "Stage 1: Emergence",
       "from": "Concern",
       "to": "Shared boundary",
       "bridge": "Hardening begins when support becomes specific duties: what is prohibited, for whom, and under which conditions.",
-      "overview": "Build support for a boundary."
+      "overview": "Defining the unacceptable harm, initiating discussions, and garnering support among actors.",
+      "elaboration": {
+        "title": "Who starts a red line—and why start early?",
+        "points": [
+          {
+            "title": "Initiating red lines",
+            "text": "Researchers and smaller states can put a boundary on the agenda before they have the power to enforce it. The report traces this through the scientists behind Asilomar and Ireland’s initiative preceding the NPT."
+          },
+          {
+            "title": "Purpose of early agreements",
+            "text": "An initial agreement can establish a norm while implementation is still being built. The Geneva Protocol, BWC and CWC illustrate different combinations of prohibitions and institutional support."
+          }
+        ],
+        "ai": "Researchers and willing states can build agreement on unacceptable AI conduct while developing verification and response arrangements."
+      }
     },
     {
       "id": "hardening",
       "name": "Hardening",
       "prompt": "Define the rule",
       "headline": "Turn agreement into a rule people can apply.",
-      "definition": "Specify the prohibited conduct, who is bound, and the conditions that trigger a duty.",
+      "definition": "Turning shared concern into explicit commitments, setting out what is banned, who must comply, and what level of risk triggers a response.",
       "reportSection": "Stage 2: Hardening",
       "from": "Shared boundary",
       "to": "Explicit duties",
       "bridge": "Detection asks a different question: what evidence would establish whether those duties are being met?",
-      "overview": "Specify the rule and its scope."
+      "overview": "Turning shared concern into explicit commitments, setting out what is banned, who must comply, and what level of risk triggers a response.",
+      "elaboration": {
+        "title": "Draw the boundary. Scale the safeguards.",
+        "points": [
+          {
+            "title": "Drawing the line",
+            "text": "Separate prohibited applications from legitimate uses. The CWC distinguishes weapons purposes from peaceful uses; the Oviedo Convention sets limits on the purposes and inherited effects of genetic interventions."
+          },
+          {
+            "title": "Regulating below the line",
+            "text": "Permitted activity can still require safeguards proportionate to risk. The report compares tiered oversight in the CWC, NIH Guidelines and FATF standards."
+          }
+        ],
+        "ai": "Specify prohibited conduct or outcomes and scale reporting, review and approval duties with risk. Purpose-based bans also need safeguards against unintended loss of control."
+      }
     },
     {
       "id": "detection",
       "name": "Detection",
       "prompt": "Find a breach",
       "headline": "A rule needs a way to see a breach.",
-      "definition": "Give a verifier the mandate, access and methods needed to assess compliance.",
+      "definition": "Giving a verifying body access to evidence, monitoring activity, and assessing compliance independently.",
       "reportSection": "Stage 3: Detection",
       "from": "Explicit duties",
       "to": "Assessable evidence",
       "bridge": "Evidence does not create a response by itself. Consequence connects a finding to an authority with power to act.",
-      "overview": "Obtain and assess evidence."
+      "overview": "Giving a verifying body access to evidence, monitoring activity, and assessing compliance independently.",
+      "elaboration": {
+        "title": "Give someone the mandate—and the evidence.",
+        "points": [
+          {
+            "title": "Assigning clear responsibilities",
+            "text": "Verification can sit internationally, nationally or across both levels. The report contrasts the OPCW’s international role, national implementation in export-control regimes, and FATF peer review."
+          },
+          {
+            "title": "Prerequisites to effective checks",
+            "text": "Checking declarations alone can miss unreported activity. Wider information and access rights, such as those in the IAEA Additional Protocol, help a verifier investigate beyond what an actor chooses to report."
+          }
+        ],
+        "ai": "Name who can obtain and assess each kind of evidence, and pair reporting duties with independent checks and procedures for investigating unreported activity."
+      }
     },
     {
       "id": "consequence",
       "name": "Consequence",
       "prompt": "Enable a response",
       "headline": "Connect a finding to the power to act.",
-      "definition": "Define who can prevent, remedy or penalise a breach, and how their decision can be challenged.",
+      "definition": "Assigning a clear authority to prevent, fix or penalise breaches, providing ways to review decisions, and allowing immediate action to stop catastrophic risks.",
       "reportSection": "Stage 4: Consequence",
       "from": "Evidence of a breach",
       "to": "Authorised response",
       "bridge": "Survival asks whether participation, monitoring and the rule itself can be sustained beyond an individual response.",
-      "overview": "Enable a credible response."
+      "overview": "Assigning a clear authority to prevent, fix or penalise breaches, providing ways to review decisions, and allowing immediate action to stop catastrophic risks.",
+      "elaboration": {
+        "title": "Make a breach actionable.",
+        "points": [
+          {
+            "title": "Enforcing penalties domestically",
+            "text": "Treaty commitments reach firms and researchers through domestic law. Authorities need powers to investigate, stop prohibited activity and impose penalties; treaty membership alone does not establish those powers."
+          },
+          {
+            "title": "Enforcing penalties internationally",
+            "text": "Access to shared systems can provide another form of leverage. FATF high-risk-country responses range from enhanced checks to countermeasures; these differ from grey-list monitoring."
+          }
+        ],
+        "ai": "Assign a national authority, legal duties and review procedures. Define when evidence warrants intervention or restrictions on access to chips, compute or other services."
+      }
     },
     {
       "id": "survival",
       "name": "Survival",
       "prompt": "Keep it working",
       "headline": "Keep the commitment working as risks change.",
-      "definition": "Sustain participation and oversight. Review technical rules without losing the underlying boundary.",
+      "definition": "Sustaining the red line over time, keeping key actors involved, and updating the technical rules where needed.",
       "reportSection": "Stage 5: Survival",
       "from": "An operating commitment",
       "to": "Continued relevance",
       "bridge": "Review can reopen earlier stages: a new risk may require renewed agreement, revised duties or better detection.",
-      "overview": "Sustain, review and adapt."
+      "overview": "Sustaining the red line over time, keeping key actors involved, and updating the technical rules where needed.",
+      "elaboration": {
+        "title": "Keep actors, oversight and rules in place.",
+        "points": [
+          {
+            "title": "Binding actors that matter",
+            "text": "Coverage depends on who participates, not just how many join. The report contrasts the TPNW and NPT and examines the trade-off between demanding commitments and securing key actors’ participation."
+          },
+          {
+            "title": "Sustaining monitoring",
+            "text": "Oversight can continue before a treaty enters into force or without binding treaty obligations. The CTBT monitoring system and FATF’s recurring evaluations illustrate these possibilities."
+          },
+          {
+            "title": "Updating technical specifics",
+            "text": "Update technical lists and procedures without renegotiating the core prohibition. The CWC illustrates why a broad weapons ban must still cover harmful uses absent from a specific chemical list."
+          }
+        ],
+        "ai": "Include frontier developers and infrastructure providers, sustain joint evaluations and incident reporting, and keep technical tests and thresholds updatable."
+      }
     }
   ],
   "lessons": [
