@@ -1,0 +1,729 @@
+{
+  "source": "https://docs.google.com/spreadsheets/d/1TUzO8nwQbe-9XPm_W4WxT9yAbb6cptCE/edit",
+  "sheet": "Red lines (precedents)",
+  "sourceModified": "2026-12-09T15:25:22.462Z",
+  "importedOn": "2026-12-10",
+  "sha256": "7e2dcf9c3d972dd236c726391574e867382c7848270e29f1b3b1da5e7e51d256",
+  "count": 43,
+  "sectorCounts": {
+    "01": 8,
+    "02": 4,
+    "03": 5,
+    "04": 6,
+    "06": 6,
+    "07": 6,
+    "10": 8
+  },
+  "changes": [
+    {
+      "uid": "record-01",
+      "id": "RL-01-01",
+      "row": 2,
+      "added": false,
+      "changedFields": [
+        "consequence",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-02",
+      "id": "RL-01-02",
+      "row": 3,
+      "added": false,
+      "changedFields": [
+        "parties",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-03",
+      "id": "RL-01-03",
+      "row": 4,
+      "added": false,
+      "changedFields": [
+        "parties",
+        "consequence",
+        "breaches",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-04",
+      "id": "RL-01-04",
+      "row": 5,
+      "added": false,
+      "changedFields": [
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-05",
+      "id": "RL-01-05",
+      "row": 6,
+      "added": false,
+      "changedFields": [
+        "consequence",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-06",
+      "id": "RL-01-06",
+      "row": 7,
+      "added": false,
+      "changedFields": [
+        "title",
+        "pinpoint",
+        "consequence",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-07",
+      "id": "RL-01-07",
+      "row": 8,
+      "added": false,
+      "changedFields": [
+        "consequence"
+      ]
+    },
+    {
+      "uid": "record-08",
+      "id": "RL-01-08",
+      "row": 9,
+      "added": false,
+      "changedFields": [
+        "consequence",
+        "transfer",
+        "limit"
+      ]
+    },
+    {
+      "uid": "record-09",
+      "id": "RL-02-01",
+      "row": 10,
+      "added": false,
+      "changedFields": []
+    },
+    {
+      "uid": "record-10",
+      "id": "RL-02-02",
+      "row": 11,
+      "added": false,
+      "changedFields": [
+        "issuer",
+        "actorType",
+        "parties"
+      ]
+    },
+    {
+      "uid": "record-11",
+      "id": "RL-02-03",
+      "row": 12,
+      "added": false,
+      "changedFields": [
+        "consequence"
+      ]
+    },
+    {
+      "uid": "record-12",
+      "id": "RL-02-04",
+      "row": 13,
+      "added": false,
+      "changedFields": [
+        "consequence"
+      ]
+    },
+    {
+      "uid": "record-13",
+      "id": "RL-03-01",
+      "row": 14,
+      "added": false,
+      "changedFields": [
+        "title",
+        "consequence",
+        "transfer",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-14",
+      "id": "RL-03-02",
+      "row": 15,
+      "added": false,
+      "changedFields": [
+        "issuer",
+        "actorType",
+        "verifier",
+        "consequence",
+        "limit",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-15",
+      "id": "RL-03-03",
+      "row": 16,
+      "added": true,
+      "changedFields": [
+        "sectorLabel",
+        "title",
+        "issuer",
+        "actorType",
+        "instrument",
+        "instrumentType",
+        "status",
+        "quote",
+        "pinpoint",
+        "source",
+        "type",
+        "trigger",
+        "precision",
+        "threshold",
+        "parent",
+        "scope",
+        "binding",
+        "parties",
+        "verifier",
+        "access",
+        "consequence",
+        "breaches",
+        "origin",
+        "initiator",
+        "analogue",
+        "transfer",
+        "limit",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-17",
+      "id": "RL-03-05",
+      "row": 17,
+      "added": true,
+      "changedFields": [
+        "sectorLabel",
+        "title",
+        "issuer",
+        "actorType",
+        "instrument",
+        "instrumentType",
+        "status",
+        "quote",
+        "pinpoint",
+        "source",
+        "type",
+        "trigger",
+        "precision",
+        "threshold",
+        "parent",
+        "scope",
+        "binding",
+        "parties",
+        "verifier",
+        "access",
+        "consequence",
+        "breaches",
+        "origin",
+        "initiator",
+        "analogue",
+        "transfer",
+        "limit",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-18",
+      "id": "RL-03-06",
+      "row": 18,
+      "added": true,
+      "changedFields": [
+        "sectorLabel",
+        "title",
+        "issuer",
+        "actorType",
+        "instrument",
+        "instrumentType",
+        "status",
+        "quote",
+        "pinpoint",
+        "source",
+        "type",
+        "trigger",
+        "precision",
+        "threshold",
+        "parent",
+        "scope",
+        "binding",
+        "parties",
+        "verifier",
+        "access",
+        "consequence",
+        "breaches",
+        "origin",
+        "initiator",
+        "analogue",
+        "transfer",
+        "limit",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-19",
+      "id": "RL-04-01",
+      "row": 19,
+      "added": true,
+      "changedFields": [
+        "sectorLabel",
+        "title",
+        "issuer",
+        "actorType",
+        "instrument",
+        "instrumentType",
+        "status",
+        "quote",
+        "pinpoint",
+        "source",
+        "type",
+        "trigger",
+        "precision",
+        "threshold",
+        "parent",
+        "scope",
+        "binding",
+        "parties",
+        "verifier",
+        "access",
+        "consequence",
+        "breaches",
+        "origin",
+        "initiator",
+        "analogue",
+        "transfer",
+        "limit",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-20",
+      "id": "RL-04-02",
+      "row": 20,
+      "added": true,
+      "changedFields": [
+        "sectorLabel",
+        "title",
+        "issuer",
+        "actorType",
+        "instrument",
+        "instrumentType",
+        "status",
+        "quote",
+        "pinpoint",
+        "source",
+        "type",
+        "trigger",
+        "precision",
+        "threshold",
+        "parent",
+        "scope",
+        "binding",
+        "parties",
+        "verifier",
+        "access",
+        "consequence",
+        "breaches",
+        "origin",
+        "initiator",
+        "analogue",
+        "transfer",
+        "limit",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-21",
+      "id": "RL-04-03",
+      "row": 21,
+      "added": true,
+      "changedFields": [
+        "sectorLabel",
+        "title",
+        "issuer",
+        "actorType",
+        "instrument",
+        "instrumentType",
+        "status",
+        "quote",
+        "pinpoint",
+        "source",
+        "type",
+        "trigger",
+        "precision",
+        "threshold",
+        "parent",
+        "scope",
+        "binding",
+        "parties",
+        "verifier",
+        "access",
+        "consequence",
+        "breaches",
+        "origin",
+        "initiator",
+        "analogue",
+        "transfer",
+        "limit",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-22",
+      "id": "RL-04-04",
+      "row": 22,
+      "added": true,
+      "changedFields": [
+        "sectorLabel",
+        "title",
+        "issuer",
+        "actorType",
+        "instrument",
+        "instrumentType",
+        "status",
+        "quote",
+        "pinpoint",
+        "source",
+        "type",
+        "trigger",
+        "precision",
+        "threshold",
+        "parent",
+        "scope",
+        "binding",
+        "parties",
+        "verifier",
+        "access",
+        "consequence",
+        "breaches",
+        "origin",
+        "initiator",
+        "analogue",
+        "transfer",
+        "limit",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-23",
+      "id": "RL-04-05",
+      "row": 23,
+      "added": true,
+      "changedFields": [
+        "sectorLabel",
+        "title",
+        "issuer",
+        "actorType",
+        "instrument",
+        "instrumentType",
+        "status",
+        "quote",
+        "pinpoint",
+        "source",
+        "type",
+        "trigger",
+        "precision",
+        "threshold",
+        "parent",
+        "scope",
+        "binding",
+        "parties",
+        "verifier",
+        "access",
+        "consequence",
+        "breaches",
+        "origin",
+        "initiator",
+        "analogue",
+        "transfer",
+        "limit",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-24",
+      "id": "RL-04-06",
+      "row": 24,
+      "added": true,
+      "changedFields": [
+        "sectorLabel",
+        "title",
+        "issuer",
+        "actorType",
+        "instrument",
+        "instrumentType",
+        "status",
+        "quote",
+        "pinpoint",
+        "source",
+        "type",
+        "trigger",
+        "precision",
+        "threshold",
+        "parent",
+        "scope",
+        "binding",
+        "parties",
+        "verifier",
+        "access",
+        "consequence",
+        "breaches",
+        "origin",
+        "initiator",
+        "analogue",
+        "transfer",
+        "limit",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-27",
+      "id": "RL-06-01",
+      "row": 25,
+      "added": false,
+      "changedFields": [
+        "consequence",
+        "breaches",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-28",
+      "id": "RL-06-02",
+      "row": 26,
+      "added": false,
+      "changedFields": [
+        "consequence",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-29",
+      "id": "RL-06-03",
+      "row": 27,
+      "added": false,
+      "changedFields": [
+        "verifier",
+        "consequence",
+        "transfer",
+        "limit",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-30",
+      "id": "RL-06-04",
+      "row": 28,
+      "added": false,
+      "changedFields": [
+        "limit",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-31",
+      "id": "RL-06-09",
+      "row": 29,
+      "added": false,
+      "changedFields": [
+        "breaches",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-32",
+      "id": "RL-06-10",
+      "row": 30,
+      "added": false,
+      "changedFields": [
+        "pinpoint",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-37",
+      "id": "RL-07-01",
+      "row": 31,
+      "added": false,
+      "changedFields": [
+        "verifier"
+      ]
+    },
+    {
+      "uid": "record-38",
+      "id": "RL-07-02",
+      "row": 32,
+      "added": false,
+      "changedFields": []
+    },
+    {
+      "uid": "record-39",
+      "id": "RL-07-03",
+      "row": 33,
+      "added": false,
+      "changedFields": []
+    },
+    {
+      "uid": "record-40",
+      "id": "RL-07-04",
+      "row": 34,
+      "added": false,
+      "changedFields": []
+    },
+    {
+      "uid": "record-41",
+      "id": "RL-07-05",
+      "row": 35,
+      "added": false,
+      "changedFields": []
+    },
+    {
+      "uid": "record-42",
+      "id": "RL-07-06",
+      "row": 36,
+      "added": false,
+      "changedFields": [
+        "pinpoint"
+      ]
+    },
+    {
+      "uid": "record-59",
+      "id": "RL-10-01",
+      "row": 37,
+      "added": false,
+      "changedFields": [
+        "breaches"
+      ]
+    },
+    {
+      "uid": "record-60",
+      "id": "RL-10-02",
+      "row": 38,
+      "added": false,
+      "changedFields": [
+        "breaches",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-61",
+      "id": "RL-10-03",
+      "row": 39,
+      "added": false,
+      "changedFields": [
+        "breaches"
+      ]
+    },
+    {
+      "uid": "record-62",
+      "id": "RL-10-04",
+      "row": 40,
+      "added": false,
+      "changedFields": [
+        "breaches"
+      ]
+    },
+    {
+      "uid": "record-63",
+      "id": "RL-10-05",
+      "row": 41,
+      "added": false,
+      "changedFields": [
+        "status",
+        "parent",
+        "limit"
+      ]
+    },
+    {
+      "uid": "record-64",
+      "id": "RL-10-06",
+      "row": 42,
+      "added": true,
+      "changedFields": [
+        "sectorLabel",
+        "title",
+        "issuer",
+        "actorType",
+        "instrument",
+        "instrumentType",
+        "status",
+        "quote",
+        "pinpoint",
+        "source",
+        "type",
+        "trigger",
+        "precision",
+        "threshold",
+        "parent",
+        "scope",
+        "binding",
+        "parties",
+        "verifier",
+        "access",
+        "consequence",
+        "breaches",
+        "origin",
+        "initiator",
+        "analogue",
+        "transfer",
+        "limit",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-65",
+      "id": "RL-10-07",
+      "row": 43,
+      "added": true,
+      "changedFields": [
+        "sectorLabel",
+        "title",
+        "issuer",
+        "actorType",
+        "instrument",
+        "instrumentType",
+        "status",
+        "quote",
+        "pinpoint",
+        "source",
+        "type",
+        "trigger",
+        "precision",
+        "threshold",
+        "parent",
+        "scope",
+        "binding",
+        "parties",
+        "verifier",
+        "access",
+        "consequence",
+        "breaches",
+        "origin",
+        "initiator",
+        "analogue",
+        "transfer",
+        "limit",
+        "proposedAIRedLine"
+      ]
+    },
+    {
+      "uid": "record-66",
+      "id": "RL-10-08",
+      "row": 44,
+      "added": false,
+      "changedFields": []
+    }
+  ],
+  "displayCorrections": {
+    "record-01": "The previously reviewed limitation is retained in the display; the source wording remains available in the exported source fields.",
+    "record-06": "The source short name describes a prohibition on holding nuclear material. Its scope and quotation instead describe an inspection-goal reference amount; it is not a possession ban."
+  }
+}

@@ -1,0 +1,1879 @@
+{
+  "source": {
+    "url": "https://docs.google.com/spreadsheets/d/1qTCrK8NpIS77aPfqtmi0EjLPIqzYsCpj/edit",
+    "filename": "Workbook - AI RedLines (Published Version).xlsx",
+    "importedOn": "2026-12-10",
+    "modifiedTime": "2026-12-10T11:23:52.575Z",
+    "sha256": "4d8c33d284e18a1db28abaf424cfe8901ed7fdec74c5e1c6551555dad611f755",
+    "headerRow": 2,
+    "evidenceSheet": "Evidence_Full",
+    "article24EvidenceRow": 24,
+    "article24MasterRow": 24
+  },
+  "changes": [
+    {
+      "sheet": "Evidence_Full",
+      "row": 3,
+      "id": "EU-AIA-2024__Art5-1-a",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original (full)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 4,
+      "id": "EU-AIA-2024__Art5-1-b",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original (full)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 5,
+      "id": "EU-AIA-2024__Art5-1-c",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original (full)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 6,
+      "id": "EU-AIA-2024__Art5-1-d",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original (full)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 7,
+      "id": "EU-AIA-2024__Art5-1-e",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original (full)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 8,
+      "id": "EU-AIA-2024__Art5-1-f",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original (full)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 9,
+      "id": "EU-AIA-2024__Art5-1-g",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original (full)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 10,
+      "id": "EU-AIA-2024__Art5-1-h",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original (full)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 14,
+      "id": "EU-AIA-2024__Art5-3-sub2",
+      "added": false,
+      "changedFields": [
+        "Coder_Notes (full evidence per code)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 16,
+      "id": "EU-AIA-2024__Art5-5",
+      "added": false,
+      "changedFields": [
+        "Coder_Notes (full evidence per code)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 17,
+      "id": "EU-AIA-2024__Art2-8-s3",
+      "added": false,
+      "changedFields": [
+        "Coder_Notes (full evidence per code)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 20,
+      "id": "EU-AIA-2024__Art14-1",
+      "added": false,
+      "changedFields": [
+        "Coder_Notes (full evidence per code)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 22,
+      "id": "EU-AIA-2024__Art16-f",
+      "added": false,
+      "changedFields": [
+        "Coder_Notes (full evidence per code)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 23,
+      "id": "EU-AIA-2024__Art20-1",
+      "added": false,
+      "changedFields": [
+        "Coder_Notes (full evidence per code)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 24,
+      "id": "EU-AIA-2024__Art24-2",
+      "added": true,
+      "changedFields": [
+        "RL_ID",
+        "Locator",
+        "Verbatim_Original (full)",
+        "Coder_Notes (full evidence per code)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 30,
+      "id": "EU-DOAI-2026__Art1-7-a-ba",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original (full)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 31,
+      "id": "EU-DOAI-2026__Art1-7-a-bb",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original (full)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 34,
+      "id": "COE-FC-2024__Art5-2",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original (full)",
+        "Coder_Notes (full evidence per code)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 36,
+      "id": "COE-FC-2024__Art16-2-g",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original (full)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 41,
+      "id": "UNESCO-REC-2021__para26-human-determination",
+      "added": false,
+      "changedFields": [
+        "Coder_Notes (full evidence per code)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 43,
+      "id": "UNESCO-REC-2021__para57",
+      "added": false,
+      "changedFields": [
+        "Coder_Notes (full evidence per code)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 44,
+      "id": "UNESCO-REC-2021__para68",
+      "added": false,
+      "changedFields": [
+        "Coder_Notes (full evidence per code)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 66,
+      "id": "ICRC-AWS-2021__rec3",
+      "added": false,
+      "changedFields": [
+        "Coder_Notes (full evidence per code)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 74,
+      "id": "ECHR-GLUKHIN-2023__para82",
+      "added": false,
+      "changedFields": [
+        "Coder_Notes (full evidence per code)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 77,
+      "id": "G7-HIROSHIMA-COC-2023__action1",
+      "added": false,
+      "changedFields": [
+        "Coder_Notes (full evidence per code)"
+      ]
+    },
+    {
+      "sheet": "Evidence_Full",
+      "row": 96,
+      "id": "UNECE-GTR26-2026__4-2-2-1-6",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original (full)"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 3,
+      "id": "EU-AIA-2024__Art5-1-a",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 4,
+      "id": "EU-AIA-2024__Art5-1-b",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 5,
+      "id": "EU-AIA-2024__Art5-1-c",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 6,
+      "id": "EU-AIA-2024__Art5-1-d",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 7,
+      "id": "EU-AIA-2024__Art5-1-e",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 8,
+      "id": "EU-AIA-2024__Art5-1-f",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 9,
+      "id": "EU-AIA-2024__Art5-1-g",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 10,
+      "id": "EU-AIA-2024__Art5-1-h",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 11,
+      "id": "EU-AIA-2024__Art5-2-sub1",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 12,
+      "id": "EU-AIA-2024__Art5-2-sub2",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 13,
+      "id": "EU-AIA-2024__Art5-3-sub1",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 14,
+      "id": "EU-AIA-2024__Art5-3-sub2",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 15,
+      "id": "EU-AIA-2024__Art5-4",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 16,
+      "id": "EU-AIA-2024__Art5-5",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 17,
+      "id": "EU-AIA-2024__Art2-8-s3",
+      "added": false,
+      "changedFields": [
+        "Force and bindingness",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 18,
+      "id": "EU-AIA-2024__Art9-8",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 19,
+      "id": "EU-AIA-2024__Art10-5",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 20,
+      "id": "EU-AIA-2024__Art14-1",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 21,
+      "id": "EU-AIA-2024__Art14-5",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 22,
+      "id": "EU-AIA-2024__Art16-f",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 23,
+      "id": "EU-AIA-2024__Art20-1",
+      "added": true,
+      "changedFields": [
+        "RL_ID",
+        "Instrument_ID",
+        "Instrument_Title",
+        "Issuing_Body",
+        "Locator",
+        "Linked_Locators",
+        "Canonical_RL",
+        "Verbatim_Original",
+        "Type of limit",
+        "Harm domain",
+        "Force and bindingness",
+        "Specificity and operability",
+        "Actor and scope",
+        "Human_Signoff",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 24,
+      "id": "EU-AIA-2024__Art24-2",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 25,
+      "id": "EU-AIA-2024__Art26-5",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 26,
+      "id": "EU-AIA-2024__Art26-7",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 27,
+      "id": "EU-AIA-2024__Art26-10",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 28,
+      "id": "EU-AIA-2024__Art27-1",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 29,
+      "id": "EU-AIA-2024__Art57-11",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 30,
+      "id": "EU-DOAI-2026__Art1-7-a-ba",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 31,
+      "id": "EU-DOAI-2026__Art1-7-a-bb",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 32,
+      "id": "COE-FC-2024__Art4",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 33,
+      "id": "COE-FC-2024__Art5-1",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 34,
+      "id": "COE-FC-2024__Art5-2",
+      "added": false,
+      "changedFields": [
+        "Verbatim_Original",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 35,
+      "id": "COE-FC-2024__Art10-1",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 36,
+      "id": "COE-FC-2024__Art16-2-g",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 37,
+      "id": "COE-FC-2024__Art16-4",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 38,
+      "id": "OECD-AI-2019__1-4-b",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 39,
+      "id": "OECD-AI-2019__1-2-b",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 40,
+      "id": "UNESCO-REC-2021__para26-scoring",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 41,
+      "id": "UNESCO-REC-2021__para26-human-determination",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 42,
+      "id": "UNESCO-REC-2021__para36",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 43,
+      "id": "UNESCO-REC-2021__para57",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 44,
+      "id": "UNESCO-REC-2021__para68",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 45,
+      "id": "UNESCO-REC-2021__para86",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 46,
+      "id": "UNESCO-REC-2021__para123-e",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 47,
+      "id": "UNGA-78-265__OP5",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 48,
+      "id": "SEOUL-FAISC-2024__O1-IV",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 49,
+      "id": "SEOUL-FAISC-2024__O1-I",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 50,
+      "id": "UNGA-79-62__PP6",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 51,
+      "id": "UNGA-80-57__PP6",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 52,
+      "id": "UNGA-79-175__OP12",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 53,
+      "id": "UNGA-79-175__OP8-r",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 54,
+      "id": "HRC-48-4__OP6-e",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 55,
+      "id": "HRC-54-21__OP10-f",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 56,
+      "id": "HRC-54-21__OP10-g",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 57,
+      "id": "HRC-59-11__OP4",
+      "added": false,
+      "changedFields": [
+        "Linked_Locators",
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 58,
+      "id": "OHCHR-48-31__para59-c",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 59,
+      "id": "OHCHR-48-31__para59-d",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 60,
+      "id": "OHCHR-48-31__para45-scoring",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 61,
+      "id": "OHCHR-48-31__para45-human",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 62,
+      "id": "SR-RACISM-56-68__para68-e",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 63,
+      "id": "SR-EJE-23-47__para113",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 64,
+      "id": "ICRC-AWS-2021__rec1",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 65,
+      "id": "ICRC-AWS-2021__rec2",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 66,
+      "id": "ICRC-AWS-2021__rec3",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 67,
+      "id": "ICRC-AWS-IHL-2025__VII-C-1",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 68,
+      "id": "ICRC-AWS-IHL-2025__VII-C-2",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 69,
+      "id": "ICRC-AWS-IHL-2025__VII-C-3",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 70,
+      "id": "UNSG-ICRC-2023__human-life",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 71,
+      "id": "UNSG-ICRC-2023__unpredictable",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 72,
+      "id": "UNSG-ICRC-2023__restrictions-2026",
+      "added": false,
+      "changedFields": [
+        "Linked_Locators",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 73,
+      "id": "ECHR-GLUKHIN-2023__para90",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 74,
+      "id": "ECHR-GLUKHIN-2023__para82",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 75,
+      "id": "ILO-C193-2026__Art15",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 76,
+      "id": "G7-HIROSHIMA-COC-2023__intro-not-acceptable",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 77,
+      "id": "G7-HIROSHIMA-COC-2023__action1",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 78,
+      "id": "G7-HIROSHIMA-GP-2023__intro-not-acceptable",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 79,
+      "id": "UNECE-R171-2024__5-3-7-2-2-2",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 80,
+      "id": "UNECE-R171-2024__5-5-4-2-1-2",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 81,
+      "id": "UNECE-R171-2024__5-3-7-4-4",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 82,
+      "id": "UNECE-R171-2024__5-5-3-4-1-4",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 83,
+      "id": "UNECE-R171-2024__5-6-marketing",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 84,
+      "id": "UNECE-R157-2021__5-1-1",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 85,
+      "id": "UNECE-R157-2021__5-1-5",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 86,
+      "id": "UNECE-R157-2021__5-1-9",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 87,
+      "id": "UNECE-R157-2021__5-2-3-1",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 88,
+      "id": "UNECE-ADS-REG-2026__6-1-2-1",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 89,
+      "id": "UNECE-ADS-REG-2026__6-1-5-3",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 90,
+      "id": "UNECE-ADS-REG-2026__6-1-4-4",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 91,
+      "id": "UNECE-ADS-REG-2026__6-2-2-1-6",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 92,
+      "id": "UNECE-ADS-REG-2026__6-1-3-3-1",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 93,
+      "id": "UNECE-GTR26-2026__4-1-2-1",
+      "added": false,
+      "changedFields": [
+        "Specificity and operability",
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 94,
+      "id": "UNECE-GTR26-2026__4-1-5-3",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 95,
+      "id": "UNECE-GTR26-2026__4-1-4-4",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "RedLines_Master",
+      "row": 96,
+      "id": "UNECE-GTR26-2026__4-2-2-1-6",
+      "added": false,
+      "changedFields": [
+        "Same_As"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 3,
+      "id": "EU-AIA-2024",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Exclusion_Reason",
+        "Sweep_Date",
+        "N_RedLines",
+        "N_Verified"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 4,
+      "id": "EU-DOAI-2026",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Exclusion_Reason"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 5,
+      "id": "COE-FC-2024",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 6,
+      "id": "OECD-AI-2019",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 7,
+      "id": "UNESCO-REC-2021",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 8,
+      "id": "UNGA-78-265",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 9,
+      "id": "SEOUL-FAISC-2024",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 10,
+      "id": "BLETCHLEY-2023",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 11,
+      "id": "SEOUL-DECL-2024",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 12,
+      "id": "SEOUL-MIN-2024",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 13,
+      "id": "PARIS-STMT-2025",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 14,
+      "id": "UNGA-78-241",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 15,
+      "id": "UNGA-79-62",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 16,
+      "id": "UNGA-80-57",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 17,
+      "id": "UNGA-79-175",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 18,
+      "id": "HRC-48-4",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 19,
+      "id": "HRC-54-21",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 20,
+      "id": "HRC-59-11",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 21,
+      "id": "OHCHR-48-31",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 22,
+      "id": "SR-RACISM-56-68",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 23,
+      "id": "SR-EJE-23-47",
+      "added": false,
+      "changedFields": [
+        "URL",
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 24,
+      "id": "ICRC-AWS-2021",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 25,
+      "id": "ICRC-AWS-IHL-2025",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 26,
+      "id": "UNSG-ICRC-2023",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 27,
+      "id": "ECHR-GLUKHIN-2023",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 28,
+      "id": "ILO-C193-2026",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 29,
+      "id": "ICC-OTP-CYBER-2025",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Default_Force",
+        "Entry_into_force",
+        "Applicable_from"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 30,
+      "id": "G7-HIROSHIMA-COC-2023",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 31,
+      "id": "G7-HIROSHIMA-GP-2023",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 32,
+      "id": "ITU-T-RES101-2024",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 33,
+      "id": "ITU-D-RES91-2025",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 34,
+      "id": "AIIS-NEWDELHI-2026",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 35,
+      "id": "UNGA-79-1-PACT-GDC",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 36,
+      "id": "UNGA-79-325",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 37,
+      "id": "AU-CAIS-2024",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 38,
+      "id": "G20-NEWDELHI-2023",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 39,
+      "id": "G20-RIO-2024",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 40,
+      "id": "GPAI-NEWDELHI-2024",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 41,
+      "id": "GPAI-BELGRADE-2024",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 42,
+      "id": "UNGGE-A-70-174",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 43,
+      "id": "UNGGE-A-76-135",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 44,
+      "id": "OEWG-2025-FINAL",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 45,
+      "id": "UNGA-80-16",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 46,
+      "id": "FATF-AI-DEEPFAKES-2026",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 47,
+      "id": "FATF-NEWTECH-2021",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Notes"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 48,
+      "id": "UNECE-R171-2024",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 49,
+      "id": "UNECE-GTR26-2026",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 50,
+      "id": "UNECE-R157-2021",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 51,
+      "id": "ICAO-AI",
+      "added": false,
+      "changedFields": [
+        "Date_Issued",
+        "Language",
+        "URL",
+        "Archive_URL",
+        "Default_Force",
+        "Default_Status",
+        "Entry_into_force",
+        "Applicable_from"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 52,
+      "id": "BIS-BCBS-AI",
+      "added": false,
+      "changedFields": [
+        "Date_Issued",
+        "Language",
+        "URL",
+        "Archive_URL",
+        "Default_Force",
+        "Default_Status",
+        "Entry_into_force",
+        "Applicable_from"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 53,
+      "id": "FSB-AI",
+      "added": false,
+      "changedFields": [
+        "Date_Issued",
+        "Language",
+        "URL",
+        "Archive_URL",
+        "Default_Force",
+        "Default_Status",
+        "Entry_into_force",
+        "Applicable_from"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 54,
+      "id": "WTO-AI",
+      "added": false,
+      "changedFields": [
+        "Date_Issued",
+        "Language",
+        "URL",
+        "Archive_URL",
+        "Default_Force",
+        "Default_Status",
+        "Entry_into_force",
+        "Applicable_from"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 55,
+      "id": "ISO-IEC-SC42",
+      "added": false,
+      "changedFields": [
+        "Date_Issued",
+        "Language",
+        "URL",
+        "Archive_URL",
+        "Default_Force",
+        "Default_Status",
+        "Entry_into_force",
+        "Applicable_from"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 56,
+      "id": "ITSO-AI",
+      "added": false,
+      "changedFields": [
+        "Date_Issued",
+        "Language",
+        "URL",
+        "Archive_URL",
+        "Default_Force",
+        "Default_Status",
+        "Entry_into_force",
+        "Applicable_from"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 57,
+      "id": "ICANN-AI",
+      "added": false,
+      "changedFields": [
+        "Date_Issued",
+        "Language",
+        "URL",
+        "Archive_URL",
+        "Default_Force",
+        "Default_Status",
+        "Entry_into_force",
+        "Applicable_from"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 58,
+      "id": "UNECE-ADS-REG-2026",
+      "added": false,
+      "changedFields": [
+        "Archive_URL",
+        "Entry_into_force",
+        "Applicable_from",
+        "Exclusion_Reason"
+      ]
+    },
+    {
+      "sheet": "Instruments",
+      "row": 59,
+      "id": "CHRISTCHURCH-CALL-2019",
+      "added": true,
+      "changedFields": [
+        "Instrument_ID",
+        "Title",
+        "Issuing_Body",
+        "Actor and scope",
+        "Instrument_Type",
+        "Date_Issued",
+        "Language",
+        "URL",
+        "Archive_URL",
+        "Default_Force",
+        "Default_Status",
+        "Entry_into_force",
+        "Applicable_from",
+        "Included",
+        "Exclusion_Reason",
+        "Sweep_Status",
+        "Sweep_Date",
+        "Coder",
+        "N_RedLines",
+        "N_Verified",
+        "Notes"
+      ]
+    }
+  ]
+}

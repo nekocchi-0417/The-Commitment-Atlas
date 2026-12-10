@@ -8,10 +8,16 @@ const data=JSON.parse(fs.readFileSync(path.join(root,'data/atlas.json'),'utf8'))
 const institutional=JSON.parse(fs.readFileSync(path.join(root,'data/institutional-research.json'),'utf8'));
 institutional.crosswalk=JSON.parse(fs.readFileSync(path.join(root,'data/historical-institution-links.json'),'utf8')).links;
 const institutionalCounts=validateInstitutionalData(institutional,data);
-const allowedSectors=['01','02','03','06','07','10'];
-if(data.sectors.length!==6||data.sectors.some(s=>!allowedSectors.includes(s.id)))throw new Error('Only the six paper sectors may be published.');
-if(data.records.length!==32||new Set(data.records.map(r=>r.uid)).size!==32)throw new Error('Verified record count or unique keys changed. Review the dataset before publishing.');
-if(data.records.some(r=>r.verified!==true||!allowedSectors.includes(r.sector)))throw new Error('Unverified or out-of-scope record in the public dataset.');
+const historicalSource=JSON.parse(fs.readFileSync(path.join(root,'data/historical-source-2026-12-10.json'),'utf8'));
+const allowedSectors=data.meta.expectedSectors;
+if(data.records.length!==43||historicalSource.rows.length!==43||data.sectors.length!==7)throw new Error('Historical tracker coverage changed; review the source import.');
+if(new Set(data.records.map(r=>r.uid)).size!==43||new Set(data.records.map(r=>r.id)).size!==43)throw new Error('Duplicate historical identity.');
+if(data.records.some(r=>!allowedSectors.includes(r.sector)))throw new Error('Unmapped historical sector.');
+for(const row of historicalSource.rows){
+ const record=data.records.find(r=>r.uid===row.uid);
+ if(!record||record.id!==row.id||record.sourceRow!==row.row)throw new Error('Historical source identity mismatch');
+ for(const key of Object.keys(historicalSource.columns))if(record[key]!==row.values[key]||record.raw[key]!==row.values[key])throw new Error('Historical source field mismatch: '+row.uid+' '+key);
+}
 for(const s of data.sectors){
   if(s.count!==data.records.filter(r=>r.sector===s.id).length)throw new Error('Incorrect sector count: '+s.id);
   for(const uid of [...s.refs,...s.featured])if(!data.records.some(r=>r.uid===uid&&r.sector===s.id))throw new Error('Unresolved sector reference: '+uid);
@@ -31,8 +37,8 @@ const inlinePageChrome=html=>html.replace('<link rel="stylesheet" href="page-chr
 let html=fs.readFileSync(path.join(dist,'index.html'),'utf8');
 html=inlinePageChrome(html);
 html=html.replace('<link rel="stylesheet" href="styles.css?v=2.6.22">','<style>\n'+fs.readFileSync(path.join(dist,'styles.css'),'utf8')+'\n</style>');
-html=html.replace('<script src="data.js?v=2.6.11" defer></script>','').replace('<script src="app.js?v=2.7.1" defer></script>','');
-html=html.replace('<script src="institutional-data.js?v=2.6.13" defer></script>','');
+html=html.replace('<script src="data.js?v=2.8.1" defer></script>','').replace('<script src="app.js?v=2.8.1" defer></script>','');
+html=html.replace('<script src="institutional-data.js?v=2.8.1" defer></script>','');
 // Embed team photos in the portable HTML while keeping separate assets on the hosted site.
 const inlinePortraits=code=>code.replace(/photo:"(assets\/portraits\/[^"]+)"/g,(_,asset)=>{
   const mime={'.webp':'image/webp','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png'}[path.extname(asset).toLowerCase()];

@@ -5,13 +5,14 @@
     "reportUrl": "https://docs.google.com/document/d/1Dy3qgh0-cQTOYL6E_e3VyC_vHPw-aWnclB1T6V8EC7c/edit",
     "reportReadDate": "2026-12-09",
     "reportModified": "2026-11-02T21:21:54.576Z",
-    "sourceCommit": "ae4538862b4132615cf39e15db14b0cdfb9eedd5",
     "status": "Exploratory synthesis of the midterm report and selected dashboard records; no new outcome coding.",
     "frameworkNote": "Note: A transition from one stage to the next often marks a progression in how binding and verifiable a red-line is. Not all red-lines cover all stages.",
     "version": "2.1",
     "reviewStatus": "AI-assisted synthesis; separate human review not recorded.",
     "designNote": "Equal-sized segments represent stages, not measurements or ratings.",
-    "frameworkIntroduction": "Based on previous literatures, we proposed an integrative theoretical framework for analysing red lines, organised around five stages:"
+    "frameworkIntroduction": "Based on previous literatures, we proposed an integrative theoretical framework for analysing red lines, organised around five stages:",
+    "historicalSource": "https://docs.google.com/spreadsheets/d/1TUzO8nwQbe-9XPm_W4WxT9yAbb6cptCE/edit",
+    "historicalSourceUpdated": "2026-12-10"
   },
   "stages": [
     {
@@ -442,11 +443,11 @@
     },
     {
       "uid": "record-06",
-      "title": "IAEA significant quantities: reference amounts for safeguards detection goals",
+      "title": "Prohibits countries from holding 'significant quantity' of nuclear material: 8 kg Pu / 25 kg U-235 in HEU as the inspection-goal threshold",
       "citationLabel": "IAEA safeguards: significant quantities",
       "instrument": "IAEA Safeguards Glossary, 2001 Edition (International Nuclear Verification Series No. 3)",
       "source": "https://www-pub.iaea.org/MTCD/publications/PDF/nvs-3-cd/PDF/NVS3_prn.pdf",
-      "pinpoint": "IAEA Safeguards Glossary (2001 edition), Para. 3.14 (definition); Table II (values: Pu 8 kg; U-233 8 kg; HEU (U-235 >= 20%) 25 kg U-235; U (U-235 < 20%) 75 kg U-235; Th 20 t)",
+      "pinpoint": "Para. 3.14 (definition); Table II (values: Pu 8 kg; U-233 8 kg; HEU (U-235 >= 20%) 25 kg U-235; U (U-235 < 20%) 75 kg U-235; Th 20 t)",
       "status": "Superseded",
       "sector": "01"
     },
@@ -492,7 +493,7 @@
     },
     {
       "uid": "record-13",
-      "title": "No intervention aimed at modifying the genome of descendants",
+      "title": "No heritable (germline) modification of the human genome",
       "citationLabel": "Oviedo Convention: heritable genetic change",
       "instrument": "Convention for the Protection of Human Rights and Dignity of the Human Being with regard to the Application of Biology and Medicine: Convention on Human Rights and Biomedicine (Oviedo Convention), ETS No. 164",
       "source": "https://rm.coe.int/168007cf98",
@@ -516,7 +517,7 @@
       "citationLabel": "Declaration of Helsinki: consent",
       "instrument": "WMA Declaration of Helsinki - Ethical Principles for Medical Research Involving Human Participants (as amended by the 75th WMA General Assembly, Helsinki, October 2024)",
       "source": "https://www.wma.net/policies-post/wma-declaration-of-helsinki/",
-      "pinpoint": "Declaration of Helsinki (2024 revision), para 25, under 'Free and Informed Consent'",
+      "pinpoint": "Declaration of Helsinki (2024 revision), para 25 (full paragraph), under 'Informed Consent'",
       "status": "Active",
       "sector": "06"
     },
@@ -567,7 +568,7 @@
       "instrument": "Export Administration Regulations, 15 CFR Part 774, Supplement No. 1 (Commerce Control List), ECCN 3A090",
       "source": "https://www.govinfo.gov/content/pkg/FR-2025-02-14/html/2025-02655.htm",
       "pinpoint": "15 CFR Part 774, Supp. No. 1, ECCN 3A090, List of Items Controlled, Items para. a (a.1, a.2); as republished in 90 FR 9604 (14 Feb 2025), amendatory instruction 'Supplement no. 1 to part 774 is amended by revising ECCN 3A090 to read as follows'",
-      "status": "Historical provision: February 2025 text; current applicability not verified",
+      "status": "Active",
       "sector": "10"
     },
     {
