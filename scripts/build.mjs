@@ -55,5 +55,5 @@ console.log('Institutional collection:',institutionalCounts);
 
 // Preserve both pages in the portable build, including links back to its dashboard.
 const findings=fs.readFileSync(path.join(dist,'key-findings.html'),'utf8');
-fs.writeFileSync(path.join(root,'output/key-findings.html'),inlinePageChrome(findings).replaceAll('./index.html#','./red-lines-observatory.html#'));
+fs.writeFileSync(path.join(root,'output/key-findings.html'),inlinePageChrome(findings).replace('<link rel="stylesheet" href="ai-findings.css?v=1">','<style>'+fs.readFileSync(path.join(dist,'ai-findings.css'),'utf8')+'</style>').replace('<script src="institutional-data.js?v=2.8.1" defer></script>','<script>'+safeScript(fs.readFileSync(path.join(dist,'institutional-data.js'),'utf8'))+'</script>').replace('<script src="ai-findings.js?v=1" defer></script>','<script>'+safeScript(fs.readFileSync(path.join(dist,'ai-findings.js'),'utf8'))+'</script>').replaceAll('./index.html#','./red-lines-observatory.html#'));
 
