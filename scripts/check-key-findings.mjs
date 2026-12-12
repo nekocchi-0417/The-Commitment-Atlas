@@ -25,7 +25,7 @@ function env(hash='',storageFails=false){
  const overview=Object.assign(node(),{matches:sel=>sel!=='.finding'});
  const panels=['historical-findings','ai-findings','institution-findings'].map(id=>Object.assign(node(),{id}));
  const collectionLinks=panels.map(p=>node({href:'#'+p.id}));
- const ids={overview,'stage-data':{textContent:JSON.stringify(stages)}};
+ const ids={'findings-attribution':node(),overview,'stage-data':{textContent:JSON.stringify(stages)}};
  panels.forEach(p=>{ids[p.id]=p});
  stages.forEach((s,i)=>{ids[s.id]=sections[i];sections[i].matches=sel=>sel!=='.finding'});
  source.lessons.forEach((l,i)=>{ids[l.id]=Object.assign(node(),{matches:()=>true,querySelector:()=>details[i]})});
@@ -68,5 +68,16 @@ assert.deepEqual(JSON.parse(JSON.stringify(aiStats.features)),{a:54,e:42,c:13,d:
 assert.deepEqual(JSON.parse(JSON.stringify(aiStats.featureCounts)),{0:22,1:26,2:25,3:14,4:7});
 assert.equal(aiStats.force['1. Binding law with sanctions'],45);
 assert.equal(aiData.clauses.filter(r=>r.Same_As).length,7);
-assert.ok(html.includes('ai-findings.js?v=1'));
+assert.ok(html.includes('ai-findings.js?v=2'));
 console.log('AI findings: all 94 clauses, force counts, feature counts and repeat labels verified.');
+assert.equal(aiData.instruments.filter(r=>r.Included==='no').length,30);
+assert.equal(Object.keys(aiStats.issuer).length,17);
+const harmMatrix=aiContext.window.AI_FINDINGS.matrix(aiData.clauses,['Lethal autonomous weapons and military use','Discrimination and fundamental rights','uncertain']);
+assert.deepEqual(JSON.parse(JSON.stringify(harmMatrix.map(r=>r.counts))),[[0,2,10,0],[21,11,5,0],[4,2,0,0]]);
+assert.ok(!/midterm/i.test(html));
+for(const [id,author] of [['historical-findings','Zhang Yue & Shagufta Sen'],['ai-findings','Nnenna Mazi'],['institution-findings','Sakshi Chaubey']]){
+ e.loc.hash='#'+id;e.events.hashchange();assert.equal(e.ids['findings-attribution'].textContent,'Findings by: '+author);
+}
+const portable=fs.readFileSync(new URL('../output/key-findings.html',import.meta.url),'utf8');
+assert.ok(!portable.includes('src="ai-findings'));
+console.log('Artifact charts: grouped harm counts, near-miss workbook link, 30 exclusions, authors and portable assets verified.');

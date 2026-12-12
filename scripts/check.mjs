@@ -44,7 +44,8 @@ const about=route('#about');assert.equal(T.team.length,5);for(const person of T.
  if(marker){assert(card.includes(marker));assert(!card.includes('Biography to come.'));}
  else {
   const visibleCard=card.replace(/&(?:amp|lt|gt|quot|#39);/g,entity=>({'&amp;':'&','&lt;':'<','&gt;':'>','&quot;':'"','&#39;':"'"})[entity]);
-  assert(visibleCard.includes(person.bio||'Biography to come.'));
+  for(const paragraph of (person.bio||'Biography to come.').split('\n\n'))assert(visibleCard.includes(paragraph));
+  if(person.email)assert(card.includes('mailto:'+person.email));
 }
 }
 assert(about.includes('id="mentor-title">Mentor'));assert(!about.includes('team-role'));assert(about.indexOf('Zhang Yue')<about.indexOf('Shagufta Sen'));assert(about.indexOf('Sakshi Chaubey')<about.indexOf('Nnenna Mazi'));assert(about.includes('https://sparai.org/projects/f26/reciOUKjBN75LBbF2/'));
