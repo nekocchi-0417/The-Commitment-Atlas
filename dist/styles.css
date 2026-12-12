@@ -39,3 +39,6 @@
 /* Give the mentor the full width of the mentee grid below. */
 .mentor-grid{grid-template-columns:minmax(0,1fr)}
 .mentor-grid .portrait-placeholder,.mentor-grid .team-portrait{max-width:480px}
+
+.portrait-frame{aspect-ratio:4/3;overflow:hidden;border-radius:8px;background:var(--panel)}
+.portrait-frame .team-portrait{border-radius:0}
