@@ -35,3 +35,7 @@
 /* Keep all three dataset tabs visible on narrow screens. */
 .data-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.data-tabs a{display:flex;align-items:center;justify-content:center;text-align:center;min-width:0;line-height:1.4}.filter-bar.rule-filters{grid-template-columns:minmax(200px,1.7fr) minmax(140px,1fr)}.rule-filters .field:only-child{grid-column:1/-1}@media(max-width:700px){.data-tabs{gap:8px}.data-tabs a{font-size:.875rem}.filter-bar.rule-filters{grid-template-columns:1fr}.rule-filters .field{grid-column:1/-1}}
 @media print{.data-tabs{display:none}}
+
+/* Give the mentor the full width of the mentee grid below. */
+.mentor-grid{grid-template-columns:minmax(0,1fr)}
+.mentor-grid .portrait-placeholder,.mentor-grid .team-portrait{max-width:480px}
