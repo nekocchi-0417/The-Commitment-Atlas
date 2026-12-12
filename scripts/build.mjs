@@ -1,9 +1,14 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {buildInstitutionFindings} from './build-institution-findings.mjs';
 import {validateInstitutionalData} from './validate-institutions.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const dist=path.join(root,'dist');
+buildInstitutionFindings(root);
+const aiSource=JSON.parse(fs.readFileSync(path.join(root,'data/ai-findings-source.json'),'utf8'));
+if(aiSource.adjacentLanguage.length!==38)throw Error('Expected 38 near-miss records');
+fs.writeFileSync(path.join(dist,'ai-findings-source.js'),'window.AI_FINDINGS_SOURCE = '+JSON.stringify(aiSource)+';\n');
 const data=JSON.parse(fs.readFileSync(path.join(root,'data/atlas.json'),'utf8'));
 const institutional=JSON.parse(fs.readFileSync(path.join(root,'data/institutional-research.json'),'utf8'));
 institutional.crosswalk=JSON.parse(fs.readFileSync(path.join(root,'data/historical-institution-links.json'),'utf8')).links;
@@ -37,7 +42,7 @@ const inlinePageChrome=html=>html.replace('<link rel="stylesheet" href="page-chr
 let html=fs.readFileSync(path.join(dist,'index.html'),'utf8');
 html=inlinePageChrome(html);
 html=html.replace('<link rel="stylesheet" href="styles.css?v=2.6.23">','<style>\n'+fs.readFileSync(path.join(dist,'styles.css'),'utf8')+'\n</style>');
-html=html.replace('<script src="data.js?v=2.8.1" defer></script>','').replace('<script src="app.js?v=2.8.2" defer></script>','');
+html=html.replace('<script src="data.js?v=2.8.1" defer></script>','').replace('<script src="app.js?v=2.8.3" defer></script>','');
 html=html.replace('<script src="institutional-data.js?v=2.8.1" defer></script>','');
 // Embed team photos in the portable HTML while keeping separate assets on the hosted site.
 const inlinePortraits=code=>code.replace(/photo:"(assets\/portraits\/[^"]+)"/g,(_,asset)=>{
@@ -55,5 +60,5 @@ console.log('Institutional collection:',institutionalCounts);
 
 // Preserve both pages in the portable build, including links back to its dashboard.
 const findings=fs.readFileSync(path.join(dist,'key-findings.html'),'utf8');
-fs.writeFileSync(path.join(root,'output/key-findings.html'),inlinePageChrome(findings).replace('<link rel="stylesheet" href="ai-findings.css?v=2">','<style>'+fs.readFileSync(path.join(dist,'ai-findings.css'),'utf8')+'</style>').replace('<script src="institutional-data.js?v=2.8.1" defer></script>','<script>'+safeScript(fs.readFileSync(path.join(dist,'institutional-data.js'),'utf8'))+'</script>').replace('<script src="ai-findings.js?v=2" defer></script>','<script>'+safeScript(fs.readFileSync(path.join(dist,'ai-findings.js'),'utf8'))+'</script>').replaceAll('./index.html#','./red-lines-observatory.html#'));
+fs.writeFileSync(path.join(root,'output/key-findings.html'),inlinePageChrome(findings).replace('<link rel="stylesheet" href="ai-findings.css?v=3">','<style>'+fs.readFileSync(path.join(dist,'ai-findings.css'),'utf8')+'</style>').replace('<script src="institutional-data.js?v=2.8.1" defer></script>','<script>'+safeScript(fs.readFileSync(path.join(dist,'institutional-data.js'),'utf8'))+'</script>').replace('<script src="ai-findings.js?v=3" defer></script>','<script>'+safeScript(fs.readFileSync(path.join(dist,'ai-findings.js'),'utf8'))+'</script>').replace('<link rel="stylesheet" href="institution-findings.css?v=1">','<style>'+fs.readFileSync(path.join(dist,'institution-findings.css'),'utf8')+'</style>').replace('<script src="institution-findings.js?v=1" defer></script>','<script>'+safeScript(fs.readFileSync(path.join(dist,'institution-findings.js'),'utf8'))+'</script>').replace('<script src="ai-findings-source.js?v=1" defer></script>','<script>'+safeScript(fs.readFileSync(path.join(dist,'ai-findings-source.js'),'utf8'))+'</script>').replaceAll('./index.html#','./red-lines-observatory.html#'));
 

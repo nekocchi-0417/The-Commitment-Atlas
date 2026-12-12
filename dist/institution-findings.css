@@ -1,0 +1,155 @@
+@media (prefers-reduced-motion:reduce){#institution-findings *,#institution-findings *::before,#institution-findings *::after{animation:none!important;transition:none!important}
+}
+#institution-findings *{box-sizing:border-box;min-width:0}
+#institution-findings{margin:0;line-height:1.55;background:var(--bg);color:var(--ink)}
+#institution-findings h1,#institution-findings h2,#institution-findings h3,#institution-findings p{margin:0}
+#institution-findings h2,#institution-findings h3{letter-spacing:-.035em;line-height:1.1;text-wrap:balance}
+#institution-findings h2{font-size:clamp(2.1rem,3.6vw,3.4rem);font-weight:600}
+#institution-findings h3{font-size:1.2rem;font-weight:600;letter-spacing:-.02em;line-height:1.3}
+#institution-findings p{max-width:65ch}
+#institution-findings .muted{color:var(--muted)}
+#institution-findings .small{font-size:.85rem;color:var(--muted)}
+#institution-findings .wrap{max-width:1280px;margin:auto;padding:0 36px}
+#institution-findings .pv{max-width:1280px;margin:auto;padding:14px 36px;font-size:.8rem;color:var(--muted);border-bottom:1px solid var(--line)}
+#institution-findings .pv b{color:var(--accent);font-weight:600}
+#institution-findings section{padding:88px 0;border-bottom:1px solid var(--line)}
+#institution-findings section:last-of-type{border:0}
+#institution-findings .tag{display:inline-flex;align-items:center;gap:10px;color:var(--accent);font-weight:600;font-size:.95rem;margin-bottom:18px}
+#institution-findings .tag i{font-style:normal;width:32px;height:32px;border-radius:50%;background:var(--tint);display:grid;place-items:center;font-size:.85rem}
+#institution-findings .lead{font-size:1.18rem;color:var(--muted);line-height:1.6;margin-top:22px!important}
+#institution-findings .two{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:center}
+#institution-findings .d{display:inline-block;width:14px;height:14px;border-radius:50%;flex:none;vertical-align:middle}
+#institution-findings .d.Yes{background:var(--ink)}
+#institution-findings .d.Partly{background:linear-gradient(90deg,var(--ink) 50%,transparent 50%);box-shadow:inset 0 0 0 1.5px var(--ink)}
+#institution-findings .d.No{box-shadow:inset 0 0 0 1.5px #b9c3cb}
+#institution-findings .key{display:flex;gap:20px;flex-wrap:wrap;font-size:.82rem;color:var(--muted);margin:18px 0}
+#institution-findings .key span{display:inline-flex;gap:7px;align-items:center}
+
+#institution-findings .hero{padding-top:64px}
+#institution-findings .nums{display:flex;gap:40px;margin-top:34px;flex-wrap:wrap}
+#institution-findings .nums div{border-top:2px solid var(--ink);padding-top:10px;min-width:110px}
+#institution-findings .nums div:last-child{border-color:var(--accent)}
+#institution-findings .nums strong{display:block;font-size:2.6rem;font-weight:600;letter-spacing:-.04em;line-height:1}
+#institution-findings .nums div:last-child strong{color:var(--accent)}
+#institution-findings .nums span{font-size:.84rem;color:var(--muted);display:block;margin-top:6px;max-width:16ch;line-height:1.4}
+#institution-findings .sieve{display:grid;gap:16px}
+#institution-findings .sv-row{display:grid;grid-template-columns:128px minmax(0,1fr) 30px;gap:14px;align-items:center}
+#institution-findings .sv-label{text-align:right;font-size:.85rem;line-height:1.3;color:var(--muted)}
+#institution-findings .sv-label b{display:block;color:var(--ink);font-weight:600;font-size:.95rem}
+#institution-findings .sv-dots{display:flex;flex-wrap:wrap;gap:3px}
+#institution-findings .sv-dots i{width:9px;height:9px;border-radius:50%;background:var(--ink)}
+#institution-findings .sv-dots i.out{background:none;box-shadow:inset 0 0 0 1.5px var(--ghost)}
+#institution-findings .sv-dots i.end{background:var(--accent)}
+#institution-findings .sv-n{font-weight:600;font-size:1.05rem}
+#institution-findings .sv-names{grid-column:2/4;font-size:.85rem;color:var(--accent);font-weight:600;margin-top:-6px}
+#institution-findings .sv-foot{grid-column:2/4;font-size:.8rem;color:var(--muted)}
+
+#institution-findings .venn{display:flex;align-items:center;justify-content:center;gap:0;padding:10px 0}
+#institution-findings .circ{flex:none;width:320px;height:320px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px;gap:12px}
+#institution-findings .circ.a{background:var(--panel);box-shadow:inset 0 0 0 1.5px var(--line)}
+#institution-findings .circ.b{background:var(--tint);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--accent) 40%,transparent)}
+#institution-findings .circ h3{font-size:1.05rem}
+#institution-findings .circ .cn{font-size:2.6rem;font-weight:600;letter-spacing:-.04em;line-height:1}
+#institution-findings .pills{display:flex;flex-wrap:wrap;justify-content:center;gap:5px}
+#institution-findings .pill{font-size:.76rem;padding:3px 9px;border-radius:12px;background:var(--bg);border:1px solid var(--line);white-space:nowrap}
+#institution-findings .mid{width:118px;text-align:center;flex:none}
+#institution-findings .mid strong{display:block;font-size:3.4rem;font-weight:600;color:var(--accent);letter-spacing:-.04em;line-height:1}
+#institution-findings .mid span{font-size:.8rem;color:var(--muted);line-height:1.35;display:block;margin-top:6px}
+
+#institution-findings .cands{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:44px}
+#institution-findings .cand{border-top:2px solid var(--ink);padding-top:16px}
+#institution-findings .cand .sec{font-size:.78rem;color:var(--muted)}
+#institution-findings .cand h3{margin:4px 0 12px}
+#institution-findings .cand dt{font-size:.78rem;font-weight:600;margin-top:10px}
+#institution-findings .cand dd{margin:2px 0 0;font-size:.88rem;color:var(--muted);line-height:1.5}
+#institution-findings .cand dt.lim{color:var(--accent)}
+#institution-findings .split{display:grid;grid-template-columns:minmax(0,25fr) minmax(0,13fr);gap:4px;margin-top:52px;height:10px}
+#institution-findings .split i{border-radius:3px;background:var(--ink)}
+#institution-findings .split i+i{background:var(--ghost)}
+#institution-findings .split-l{display:grid;grid-template-columns:minmax(0,25fr) minmax(0,13fr);gap:4px;margin-top:10px;font-size:.85rem}
+#institution-findings .split-l b{display:block;font-size:1rem}
+#institution-findings .split-l p{font-size:.8rem;color:var(--muted);margin-top:4px!important;line-height:1.5}
+
+#institution-findings .mx-box{margin-top:36px;max-height:620px;overflow:auto;border-top:2px solid var(--ink)}
+#institution-findings table.mx{border-collapse:collapse;width:100%;font-size:.9rem}
+#institution-findings .mx th,#institution-findings .mx td{padding:9px 8px;text-align:center;border-bottom:1px solid var(--line)}
+#institution-findings .mx thead th{position:sticky;top:0;z-index:2;background:var(--bg);font-size:.78rem;font-weight:600;color:var(--muted);vertical-align:bottom;line-height:1.3}
+#institution-findings .mx th.n{text-align:left;font-weight:500}
+#institution-findings .mx thead th.n{font-weight:600}
+#institution-findings .mx tr.s th{text-align:left;font-size:.78rem;color:var(--accent);font-weight:600;padding-top:20px;border-bottom:0}
+#institution-findings .mx tr.r{cursor:pointer}
+#institution-findings .mx tr.r:hover>*{background:var(--panel)}
+#institution-findings .mx td.ai{border-left:1px solid var(--line)}
+#institution-findings .mx tr.dt td{text-align:left;background:var(--panel);padding:18px 20px}
+#institution-findings .dg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 28px;font-size:.84rem}
+#institution-findings .dg h4{margin:0 0 3px;font-size:.78rem;font-weight:600;color:var(--muted)}
+#institution-findings .dg p{white-space:pre-line}
+
+#institution-findings .reg{margin-top:40px;display:grid;gap:10px}
+#institution-findings .rg{display:grid;grid-template-columns:300px minmax(0,1fr);gap:18px;align-items:center;font-size:.88rem}
+#institution-findings .rg .l{text-align:right;color:var(--muted)}
+#institution-findings .rg .r{font-size:.8rem;color:var(--muted)}
+#institution-findings .rg .r b{color:var(--accent)}
+#institution-findings .rg .dots{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+#institution-findings .rg .dots i{width:13px;height:13px;border-radius:50%}
+#institution-findings .rg .dots i.b{background:var(--ink)}
+#institution-findings .rg .dots i.nb{box-shadow:inset 0 0 0 1.5px var(--ink)}
+#institution-findings .rgsep{border-top:1px dashed var(--line);margin:10px 0 6px;padding-top:6px;font-size:.78rem;color:var(--muted);text-align:left}
+
+#institution-findings .fds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 64px;margin-top:44px}
+#institution-findings .fd .tag{margin-bottom:12px}
+#institution-findings .fd h3{font-size:1.45rem;margin-bottom:12px}
+#institution-findings .fd p{color:var(--muted);line-height:1.65}
+#institution-findings .fd .ev{margin-top:12px!important;font-size:.82rem;color:var(--link)}
+#institution-findings details.m{margin-top:64px;border-top:1px solid var(--line);padding-top:18px}
+#institution-findings details.m summary{cursor:pointer;font-weight:600}
+#institution-findings details.m p{font-size:.88rem;color:var(--muted);margin-top:10px!important;max-width:110ch}
+#institution-findings table.log{border-collapse:collapse;width:100%;font-size:.8rem;margin-top:16px}
+#institution-findings table.log th,#institution-findings table.log td{text-align:left;border-bottom:1px solid var(--line);padding:8px;vertical-align:top}
+#institution-findings table.log td{white-space:pre-line}
+#institution-findings table.log th{color:var(--muted);font-weight:600}
+
+@media (max-width:1000px){#institution-findings .two{grid-template-columns:1fr;gap:44px}
+#institution-findings .cands{grid-template-columns:1fr 1fr}
+#institution-findings .fds{grid-template-columns:1fr}
+#institution-findings .dg{grid-template-columns:1fr}
+#institution-findings .rg{grid-template-columns:150px minmax(0,1fr) 70px}
+#institution-findings .circ{width:250px;height:250px;padding:26px}
+#institution-findings .mid{width:80px}
+}
+@media (max-width:600px){#institution-findings .wrap,#institution-findings .pv{padding:0 18px}
+#institution-findings .cands{grid-template-columns:1fr}
+#institution-findings .venn{flex-direction:column}
+#institution-findings .sv-row{grid-template-columns:1fr}
+#institution-findings .sv-label{text-align:left}
+#institution-findings .sv-names,#institution-findings .sv-foot{grid-column:1}
+#institution-findings .rg{grid-template-columns:1fr}
+#institution-findings .rg .l{text-align:left}
+}
+@media print{#institution-findings{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+#institution-findings section{padding:22px 0;border:0}
+#institution-findings h2,#institution-findings .tag,#institution-findings .lead,#institution-findings .key{break-after:avoid}
+#institution-findings .sieve,#institution-findings .venn,#institution-findings .cand,#institution-findings .fd,#institution-findings .rg,#institution-findings .split,#institution-findings .split-l,#institution-findings .nums{break-inside:avoid}
+#institution-findings .hero,#institution-findings .venn-sec{break-after:page}
+#institution-findings section.mxs{break-before:page}
+#institution-findings .mx-box{max-height:none;overflow:visible}
+#institution-findings .mx thead th{position:static}
+#institution-findings section.mxs{break-inside:auto}
+#institution-findings .mx tr{break-inside:avoid}
+#institution-findings .mx th,#institution-findings .mx td{padding:4px 8px}
+#institution-findings tr.dt{display:none!important}
+#institution-findings table.log tr{break-inside:avoid}
+}
+
+#institution-findings{--ghost:color-mix(in srgb,var(--ink) 12%,var(--bg));font:inherit}
+#institution-findings .wrap{max-width:1280px;padding:0 36px}
+#institution-findings h2{font-size:clamp(2.2rem,3.3vw,3.25rem)}
+#institution-findings .venn-sec .two{grid-template-columns:1fr;gap:40px}
+#institution-findings .venn{justify-content:center;gap:12px}
+#institution-findings .mx{min-width:740px}
+#institution-findings .m{overflow-x:auto}
+#institution-findings table.log{min-width:680px}
+#institution-findings .mx tr.r:focus-visible{outline:3px solid var(--focus);outline-offset:-3px}
+@media(max-width:1000px){#institution-findings .hero .two{grid-template-columns:1fr!important;gap:40px!important}}
+@media(max-width:800px){#institution-findings .wrap{padding:0 24px}#institution-findings section{padding:48px 0}#institution-findings .circ{width:240px;height:240px;padding:22px}#institution-findings .mid{width:70px}}
+@media(max-width:650px){#institution-findings .venn{flex-direction:column}#institution-findings .circ{width:280px;height:280px}}

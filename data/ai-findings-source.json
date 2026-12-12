@@ -1,0 +1,314 @@
+{
+  "meta": {
+    "source": "https://docs.google.com/spreadsheets/d/1qTCrK8NpIS77aPfqtmi0EjLPIqzYsCpj/edit",
+    "sheet": "Adjacent_Language",
+    "snapshot": "2026-12-10",
+    "workbookSha256": "4d8c33d284e18a1db28abaf424cfe8901ed7fdec74c5e1c6551555dad611f755"
+  },
+  "adjacentLanguage": [
+    {
+      "Instrument_ID": "BLETCHLEY-2023",
+      "Locator": "[P4]",
+      "Verbatim": "There is potential for serious, even catastrophic, harm, either deliberate or unintentional",
+      "Why_Excluded": "Risk statement; sets no limit.",
+      "Source_File": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023",
+      "sourceRow": 3
+    },
+    {
+      "Instrument_ID": "BLETCHLEY-2023",
+      "Locator": "[P4]",
+      "Verbatim": "Substantial risks may arise from potential intentional misuse or unintended issues of control",
+      "Why_Excluded": "Risk statement on loss of control; sets no limit.",
+      "Source_File": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023",
+      "sourceRow": 4
+    },
+    {
+      "Instrument_ID": "SEOUL-MIN-2024",
+      "Locator": "1.2",
+      "Verbatim": "identifying thresholds at which the risks posed by the design",
+      "Why_Excluded": "Commits to identify thresholds; no stop or prohibition attached.",
+      "Source_File": "https://www.gov.uk/government/publications/seoul-ministerial-statement-for-advancing-ai-safety-innovation-and-inclusivity-ai-seoul-summit-2024/seoul-ministerial-statement-for-advancing-ai-safety-innovation-and-inclusivity-ai-seoul-summit-2024",
+      "sourceRow": 5
+    },
+    {
+      "Instrument_ID": "SEOUL-MIN-2024",
+      "Locator": "1.3",
+      "Verbatim": "meaningfully assist non-state actors in advancing the development, production, acquisition or use of",
+      "Why_Excluded": "Names a CBRN capability of concern ('chemical or biological weapons'); recognition only, no limit.",
+      "Source_File": "https://www.gov.uk/government/publications/seoul-ministerial-statement-for-advancing-ai-safety-innovation-and-inclusivity-ai-seoul-summit-2024/seoul-ministerial-statement-for-advancing-ai-safety-innovation-and-inclusivity-ai-seoul-summit-2024",
+      "sourceRow": 6
+    },
+    {
+      "Instrument_ID": "SEOUL-MIN-2024",
+      "Locator": "1.4",
+      "Verbatim": "the potential model or system capability or propensity to evade human oversight",
+      "Why_Excluded": "Names a loss-of-control capability of concern; recognition only, no limit.",
+      "Source_File": "https://www.gov.uk/government/publications/seoul-ministerial-statement-for-advancing-ai-safety-innovation-and-inclusivity-ai-seoul-summit-2024/seoul-ministerial-statement-for-advancing-ai-safety-innovation-and-inclusivity-ai-seoul-summit-2024",
+      "sourceRow": 7
+    },
+    {
+      "Instrument_ID": "SEOUL-MIN-2024",
+      "Locator": "W3",
+      "Verbatim": "to identify thresholds at which the level of risk posed by",
+      "Why_Excluded": "Forward work on thresholds ahead of the France summit; no limit.",
+      "Source_File": "https://www.gov.uk/government/publications/seoul-ministerial-statement-for-advancing-ai-safety-innovation-and-inclusivity-ai-seoul-summit-2024/seoul-ministerial-statement-for-advancing-ai-safety-innovation-and-inclusivity-ai-seoul-summit-2024",
+      "sourceRow": 8
+    },
+    {
+      "Instrument_ID": "PARIS-STMT-2025",
+      "Locator": "Note [1]",
+      "Verbatim": "this Statement relates to civil applications and use of AI only",
+      "Why_Excluded": "Scope note; no limit.",
+      "Source_File": "https://www.elysee.fr/en/emmanuel-macron/2025/02/11/statement-on-inclusive-and-sustainable-artificial-intelligence-for-people-and-the-planet",
+      "sourceRow": 9
+    },
+    {
+      "Instrument_ID": "COE-FC-2024",
+      "Locator": "Art. 3(4)",
+      "Verbatim": "Matters relating to national defence do not fall within the scope of this Convention.",
+      "Why_Excluded": "Scope exclusion applying to all CoE red lines.",
+      "Source_File": "https://rm.coe.int/1680afae3c",
+      "sourceRow": 10
+    },
+    {
+      "Instrument_ID": "COE-FC-2024",
+      "Locator": "Art. 3(2)",
+      "Verbatim": "related to the protection of its national security interests",
+      "Why_Excluded": "National-security exclusion (Party not required to apply the Convention); applies to all CoE red lines.",
+      "Source_File": "https://rm.coe.int/1680afae3c",
+      "sourceRow": 11
+    },
+    {
+      "Instrument_ID": "UNESCO-REC-2021",
+      "Locator": "Para 26",
+      "Verbatim": "its use must not violate or abuse human rights",
+      "Why_Excluded": "General proportionality condition attached to AI method choice; overlaps with para 57 red line.",
+      "Source_File": "https://unesdoc.unesco.org/ark:/48223/pf0000381137",
+      "sourceRow": 12
+    },
+    {
+      "Instrument_ID": "COE-FC-2024",
+      "Locator": "Preamble",
+      "Verbatim": "opposing the use of such systems for repressive purposes in violation of international human rights law, including through arbitrary or unlawful surveillance and censorship practices",
+      "Why_Excluded": "Preambular, non-operative; closest CoE text to a use ban.",
+      "Source_File": "https://rm.coe.int/1680afae3c",
+      "sourceRow": 13
+    },
+    {
+      "Instrument_ID": "UNGA-78-265",
+      "Locator": "OP 6(b)",
+      "Verbatim": "prevention and mitigation of vulnerabilities and risks during the design and development and prior to the deployment and use of artificial intelligence systems",
+      "Why_Excluded": "'Encouraging' pre-deployment risk measures; hortatory, no limit.",
+      "Source_File": "https://digitallibrary.un.org/record/4043244",
+      "sourceRow": 14
+    },
+    {
+      "Instrument_ID": "SEOUL-MIN-2024",
+      "Locator": "1.4",
+      "Verbatim": "acknowledge the necessity of preventing the misuse or misalignment of such models or systems",
+      "Why_Excluded": "Acknowledges need to prevent misuse/misalignment; no limit or stop attached.",
+      "Source_File": "https://www.gov.uk/government/publications/seoul-ministerial-statement-for-advancing-ai-safety-innovation-and-inclusivity-ai-seoul-summit-2024/seoul-ministerial-statement-for-advancing-ai-safety-innovation-and-inclusivity-ai-seoul-summit-2024",
+      "sourceRow": 15
+    },
+    {
+      "Instrument_ID": "BLETCHLEY-2023",
+      "Locator": "[P7]",
+      "Verbatim": "in particular to prevent misuse and issues of control, and the amplification of other risks",
+      "Why_Excluded": "Encourages transparency on plans to measure, monitor and mitigate; no limit.",
+      "Source_File": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023",
+      "sourceRow": 16
+    },
+    {
+      "Instrument_ID": "UNGA-78-241",
+      "Locator": "PP 1",
+      "Verbatim": "Affirming that international law, in particular the Charter of the United Nations, international humanitarian law and international human rights law, applies to autonomous weapons systems,",
+      "Why_Excluded": "Affirms applicable law; no limit.",
+      "Source_File": "https://digitallibrary.un.org",
+      "sourceRow": 17
+    },
+    {
+      "Instrument_ID": "UNGA-79-62",
+      "Locator": "PP 14",
+      "Verbatim": "Stressing the importance of the role of humans in the use of force to ensure responsibility and accountability and for States to comply with international law,",
+      "Why_Excluded": "Preambular; human role stressed, no limit.",
+      "Source_File": "https://digitallibrary.un.org/record/4071100",
+      "sourceRow": 18
+    },
+    {
+      "Instrument_ID": "UNGA-79-175",
+      "Locator": "OP 7",
+      "Verbatim": "Stresses that remote biometric surveillance systems, including facial recognition, when used without proper and specific safeguards, raise serious concerns with regard to their proportionality,",
+      "Why_Excluded": "Concern statement; no limit.",
+      "Source_File": "https://digitallibrary.un.org/record/4071978",
+      "sourceRow": 19
+    },
+    {
+      "Instrument_ID": "HRC-54-21",
+      "Locator": "OP 11(k)",
+      "Verbatim": "including before commencing the design and development of applications and software that involve processing personal data, with a view to establishing a risk monitoring and management system",
+      "Why_Excluded": "Addressed to business; 'encourages' a risk system, no limit.",
+      "Source_File": "https://digitallibrary.un.org/record/4025243",
+      "sourceRow": 20
+    },
+    {
+      "Instrument_ID": "ICC-OTP-CYBER-2025",
+      "Locator": "Para 31",
+      "Verbatim": "the decision to deploy and use any AI technology must be consistent with the existing rules of IHL and international human rights law.",
+      "Why_Excluded": "Restates existing law in a prosecutorial policy; sets no new limit.",
+      "Source_File": "https://www.icc-cpi.int/news/icc-office-prosecutor-launches-policy-cyber-enabled-crimes-under-rome-statute-address",
+      "sourceRow": 21
+    },
+    {
+      "Instrument_ID": "SR-EJE-23-47",
+      "Locator": "Summary",
+      "Verbatim": "robots should not have the power of life and death over human beings",
+      "Why_Excluded": "Rationale statement in the summary; the operative recommendation is para 113.",
+      "Source_File": "https://digitallibrary.un.org",
+      "sourceRow": 22
+    },
+    {
+      "Instrument_ID": "ILO-C193-2026",
+      "Locator": "Art. 13(1)(a)",
+      "Verbatim": "the use of automated systems, based on algorithms or on similar methods, to monitor or evaluate work, or to generate decisions relating to work;",
+      "Why_Excluded": "Duty to inform workers before engagement; transparency, no limit.",
+      "Source_File": "https://normlex.ilo.org/dyn/nrmlx_en/f?p=NORMLEXPUB:12100:0::NO::P12100_INSTRUMENT_ID:4496059",
+      "sourceRow": 23
+    },
+    {
+      "Instrument_ID": "ILO-C193-2026",
+      "Locator": "Art. 14",
+      "Verbatim": "Each Member shall take appropriate measures to ensure responsible use of automated systems by digital labour platforms",
+      "Why_Excluded": "'Responsible use' undefined; no limit.",
+      "Source_File": "https://normlex.ilo.org/dyn/nrmlx_en/f?p=NORMLEXPUB:12100:0::NO::P12100_INSTRUMENT_ID:4496059",
+      "sourceRow": 24
+    },
+    {
+      "Instrument_ID": "ILO-C193-2026",
+      "Locator": "Art. 16(1)",
+      "Verbatim": "and not further processed in a manner that is incompatible with the rights and protections set out in this Convention.",
+      "Why_Excluded": "Data purpose-limitation; data protection, not AI-specific.",
+      "Source_File": "https://normlex.ilo.org/dyn/nrmlx_en/f?p=NORMLEXPUB:12100:0::NO::P12100_INSTRUMENT_ID:4496059",
+      "sourceRow": 25
+    },
+    {
+      "Instrument_ID": "UNGA-79-1-PACT-GDC",
+      "Locator": "Pact para 48(b)",
+      "Verbatim": "recognizing that international humanitarian law continues to apply fully to all weapons systems, including the potential development and use of lethal autonomous weapons systems;",
+      "Why_Excluded": "Affirms IHL applies to LAWS; calls for GGE discussions, no limit.",
+      "Source_File": "https://digitallibrary.un.org",
+      "sourceRow": 26
+    },
+    {
+      "Instrument_ID": "UNGA-79-1-PACT-GDC",
+      "Locator": "GDC para 3",
+      "Verbatim": "We recognize the need to identify and mitigate risks and to ensure human oversight of technology in ways that advance sustainable development and the full enjoyment of human rights.",
+      "Why_Excluded": "General human-oversight aim; no limit.",
+      "Source_File": "https://digitallibrary.un.org",
+      "sourceRow": 27
+    },
+    {
+      "Instrument_ID": "UNGA-79-1-PACT-GDC",
+      "Locator": "GDC para 55(d)",
+      "Verbatim": "(d) Promote transparency, accountability and robust human oversight of artificial intelligence systems in compliance with international law (all SDGs).",
+      "Why_Excluded": "'Promote' oversight; no limit.",
+      "Source_File": "https://digitallibrary.un.org",
+      "sourceRow": 28
+    },
+    {
+      "Instrument_ID": "UNGA-79-325",
+      "Locator": "Preamble",
+      "Verbatim": "the activities of the Panel and the Dialogue are limited to the non‑military domain and do not refer to artificial intelligence for military purposes,",
+      "Why_Excluded": "Scope note excluding military AI.",
+      "Source_File": "https://www.un.org/pga/wp-content/uploads/sites/110/2025/12/A_RES_79_325-EN.pdf",
+      "sourceRow": 29
+    },
+    {
+      "Instrument_ID": "AU-CAIS-2024",
+      "Locator": "Section 2.4.4",
+      "Verbatim": "as well as illegal surveillance, which threatens the credibility of democratic processes and increases violence in the continent.",
+      "Why_Excluded": "Risk identification; no limit.",
+      "Source_File": "https://au.int/sites/default/files/documents/44004-doc-EN-_Continental_AI_Strategy_July_2024.pdf",
+      "sourceRow": 30
+    },
+    {
+      "Instrument_ID": "G20-RIO-2024",
+      "Locator": "Para 77",
+      "Verbatim": "the protection of human rights, transparency and explainability, fairness, accountability, regulation, safety, appropriate human oversight, ethics, biases, privacy, data protection and data governance must be addressed.",
+      "Why_Excluded": "Issues to address; no limit.",
+      "Source_File": "https://www.gov.br/g20/en",
+      "sourceRow": 31
+    },
+    {
+      "Instrument_ID": "G20-NEWDELHI-2023",
+      "Locator": "Para 61",
+      "Verbatim": "the protection of human rights, transparency and explainability, fairness, accountability, regulation, safety, appropriate human oversight, ethics, biases, privacy, and data protection must be addressed.",
+      "Why_Excluded": "Issues to address; no limit.",
+      "Source_File": "https://www.mea.gov.in",
+      "sourceRow": 32
+    },
+    {
+      "Instrument_ID": "GPAI-NEWDELHI-2024",
+      "Locator": "Para 2",
+      "Verbatim": "Acknowledge the emerging risks and challenges posed by AI systems, particularly advanced AI systems, including those related to safety and security and potential malicious uses;",
+      "Why_Excluded": "Risk acknowledgement; no limit.",
+      "Source_File": "https://gpai.ai/gpai-new-delhi-declaration-2024.pdf",
+      "sourceRow": 33
+    },
+    {
+      "Instrument_ID": "UNGGE-A-70-174",
+      "Locator": "Para 13(f)",
+      "Verbatim": "(f) A State should not conduct or knowingly support ICT activity contrary to its obligations under international law that intentionally damages critical infrastructure or otherwise impairs the use and operation of critical infrastructure to provide services to the public;",
+      "Why_Excluded": "ICT-general: cyber norm, not AI-specific (agreed scope rule).",
+      "Source_File": "https://digitallibrary.un.org",
+      "sourceRow": 34
+    },
+    {
+      "Instrument_ID": "UNGGE-A-76-135",
+      "Locator": "Norm 13(f)",
+      "Verbatim": "A State should not conduct or knowingly support ICT activity contrary to its obligations under international law that intentionally damages critical infrastructure or otherwise impairs the use and operation of critical infrastructure to provide services to the public.",
+      "Why_Excluded": "ICT-general: restates 2015 norm 13(f); not AI-specific.",
+      "Source_File": "https://digitallibrary.un.org/record/3934214",
+      "sourceRow": 35
+    },
+    {
+      "Instrument_ID": "CHRISTCHURCH-CALL-2019",
+      "Locator": "C2",
+      "Verbatim": "Develop effective interventions, based on trusted information sharing about the effects of algorithmic and other processes, to redirect users from terrorist and violent extremist content.",
+      "Why_Excluded": "Collective commitment to develop interventions; no limit.",
+      "Source_File": "https://www.diplomatie.gouv.fr/IMG/pdf/christchurch_call_english_cle05b5b3.pdf",
+      "sourceRow": 36
+    },
+    {
+      "Instrument_ID": "FATF-AI-DEEPFAKES-2026",
+      "Locator": "Conclusion",
+      "Verbatim": "To effectively counter the growing threat of AI-enabled deepfakes, financial institutions and law enforcement agencies must not only strengthen detection capabilities but also embrace AI as a proactive tool.",
+      "Why_Excluded": "Good-practice statement; no limit on AI.",
+      "Source_File": "https://acd.mlaw.gov.sg/files/Horizon_Scan_AI_and_Deepfakes.pdf",
+      "sourceRow": 37
+    },
+    {
+      "Instrument_ID": "UNECE-GTR26-2026",
+      "Locator": "Final report para 139",
+      "Verbatim": "this regulation would not prohibit the use and further development of this technology.",
+      "Why_Excluded": "States the GTR regulates rather than prohibits ADS.",
+      "Source_File": "https://globalautoregs.com/documents/42373",
+      "sourceRow": 38
+    },
+    {
+      "Instrument_ID": "UNECE-R171-2024",
+      "Locator": "Introduction para 2",
+      "Verbatim": "DCAS support shall not adversely impact road safety and driver control over the vehicle behaviour.",
+      "Why_Excluded": "Introductory statement of intent, not an operative requirement.",
+      "Source_File": "https://unece.org/transport/vehicle-regulations",
+      "sourceRow": 39
+    },
+    {
+      "Instrument_ID": "UNECE-R157-2021",
+      "Locator": "Introduction",
+      "Verbatim": "In a first step, the original text of this Regulation limits the operational speed to 60 km/h maximum.",
+      "Why_Excluded": "Historical note on the original speed cap (now 130 km/h, para 5.2.3.1).",
+      "Source_File": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20XI/XI-B-16-157.en.pdf",
+      "sourceRow": 40
+    }
+  ]
+}
