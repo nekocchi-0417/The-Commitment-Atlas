@@ -68,7 +68,7 @@ assert.deepEqual(JSON.parse(JSON.stringify(aiStats.features)),{a:54,e:42,c:13,d:
 assert.deepEqual(JSON.parse(JSON.stringify(aiStats.featureCounts)),{0:22,1:26,2:25,3:14,4:7});
 assert.equal(aiStats.force['1. Binding law with sanctions'],45);
 assert.equal(aiData.clauses.filter(r=>r.Same_As).length,7);
-assert.ok(html.includes('ai-findings.js?v=3'));
+assert.ok(html.includes('ai-findings.js?v=4'));
 console.log('AI findings: all 94 clauses, force counts, feature counts and repeat labels verified.');
 assert.equal(aiData.instruments.filter(r=>r.Included==='no').length,30);
 assert.equal(Object.keys(aiStats.issuer).length,17);
