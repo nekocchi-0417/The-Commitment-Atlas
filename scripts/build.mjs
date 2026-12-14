@@ -42,7 +42,7 @@ const inlinePageChrome=html=>html.replace('<link rel="stylesheet" href="page-chr
 let html=fs.readFileSync(path.join(dist,'index.html'),'utf8');
 html=inlinePageChrome(html);
 html=html.replace('<link rel="stylesheet" href="styles.css?v=2.6.24">','<style>\n'+fs.readFileSync(path.join(dist,'styles.css'),'utf8')+'\n</style>');
-html=html.replace('<script src="data.js?v=2.8.1" defer></script>','').replace('<script src="app.js?v=2.8.8" defer></script>','');
+html=html.replace('<script src="data.js?v=2.8.1" defer></script>','').replace('<script src="app.js?v=2.8.9" defer></script>','');
 html=html.replace('<script src="institutional-data.js?v=2.8.1" defer></script>','');
 // Embed team photos in the portable HTML while keeping separate assets on the hosted site.
 const inlinePortraits=code=>code.replace(/photo:"(assets\/portraits\/[^"]+)"/g,(_,asset)=>{
